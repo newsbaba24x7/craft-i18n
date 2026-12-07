@@ -16,7 +16,7 @@
 	  — {n} characters from another font	  — வேறு எழுத்துருவிலிருந்து {n} எழுத்துகள்
 	 a pin to warp  |  	 வளைக்க ஒரு முள்  |  
 	 a point to edit it  |  	 அதைத் திருத்த ஒரு புள்ளி  |  
-	 a stroke to add a width point  |  	 அகலப் புள்ளி சேர்க்க ஒரு கோடு  |  
+	 a stroke to add a width point  |  	 அகலப் புள்ளி சேர்க்க ஒரு தீற்று  |  
 	 across a selected object to set the gradient direction	 தேர்ந்தெடுத்த பொருளின் குறுக்கே, சாய்வின் திசையை அமைக்க
 	 across paths to push them along  |  	 பாதைகளின் குறுக்கே அவற்றைத் தள்ள  |  
 	 an anchor or path segment to select it  |  	 அதைத் தேர்ந்தெடுக்க ஒரு நங்கூரம் அல்லது பாதைப் பகுதி  |  
@@ -187,7 +187,7 @@
 @msg	a layer couldn't be read	ஓர் அடுக்கைப் படிக்க முடியவில்லை
 	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	பழைய .ai கோப்பில் ஒரு ஆர்ட்போர்டு உள்ளது: நீங்கள் குறிக்கும் ஒவ்வொரு ஆர்ட்போர்டும் தனிக் கோப்பாகச் சேமிக்கப்படும்.
 @msg	a linked image can't become a gradient mesh: embed it first	இணைக்கப்பட்ட படத்தை சாய்வு வலையாக மாற்ற முடியாது: முதலில் அதை உட்பொதிக்கவும்
-	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	குறைந்த மதிப்பு கோட்டை நெருக்கமாகப் பின்தொடரும்; அதிக மதிப்பு குறைவான புள்ளிகளையும் மென்மையான வளைவுகளையும் தரும்.
+	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	குறைந்த மதிப்பு தீற்றை நெருக்கமாகப் பின்தொடரும்; அதிக மதிப்பு குறைவான புள்ளிகளையும் மென்மையான வளைவுகளையும் தரும்.
 @msg	a mask has more than one art block	ஒரு முகமூடியில் ஒன்றுக்கு மேற்பட்ட ஓவியத் தொகுதி உள்ளது
 	A new preset starting from the selected one	தேர்ந்தெடுத்ததிலிருந்து தொடங்கும் ஒரு புதிய முன்னமைவு
 @msg	a page is missing	ஒரு பக்கம் காணவில்லை
@@ -243,7 +243,7 @@
 	Add New	புதியதைச் சேர்
 	Add New Effect	புதிய விளைவைச் சேர்
 	Add New Fill	புதிய நிரப்பைச் சேர்
-	Add New Stroke	புதிய கோட்டைச் சேர்
+	Add New Stroke	புதிய தீற்றைச் சேர்
 	Add Selected Artwork (Alt: as one asset)	தேர்ந்த ஓவியத்தைச் சேர் (Alt: ஒரே சொத்தாக)
 	Add Selected Artwork as Multiple Assets	தேர்ந்த ஓவியத்தை பல சொத்துகளாகச் சேர்
 	Add Selected Artwork as One Asset	தேர்ந்த ஓவியத்தை ஒரு சொத்தாகச் சேர்
@@ -269,10 +269,10 @@
 @msg	aiVersion 7 writes legacy .ai files; a .ait template is always PDF-compatible	aiVersion 7 பழைய .ai கோப்புகளை எழுதும்; .ait வார்ப்புரு எப்போதும் PDF-உடன் இணக்கமானது
 	Align Objects:	பொருட்களை சீரமை:
 	Align On:	இதில் சீரமை:
-	Align Stroke to Center	கோட்டை மையத்திற்கு சீரமை
-	Align Stroke to Inside	கோட்டை உட்புறத்திற்கு சீரமை
-	Align Stroke to Outside	கோட்டை வெளிப்புறத்திற்கு சீரமை
-	Align Stroke:	கோட்டை சீரமை:
+	Align Stroke to Center	தீற்றை மையத்திற்கு சீரமை
+	Align Stroke to Inside	தீற்றை உட்புறத்திற்கு சீரமை
+	Align Stroke to Outside	தீற்றை வெளிப்புறத்திற்கு சீரமை
+	Align Stroke:	தீற்றை சீரமை:
 	Align to Artboard	ஆர்ட்போர்டுக்கு ஏற்ப சீரமை
 	Align to Glyph Bounds	குறியெழுத்து எல்லைகளுக்கு ஏற்ப சீரமை
 	Align to Key Object	முக்கியப் பொருளுக்கு ஏற்ப சீரமை
@@ -319,8 +319,8 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Anchor/Path Labels	நங்கூரம்/பாதை லேபிள்கள்
 	Anchors	நங்கூரங்கள்
 	Anchors:	நங்கூரங்கள்:
-	Angled Strokes	கோணக் கோடுகள்
-	Angled Strokes…	கோண கோடுகள்…
+	Angled Strokes	கோணக் தீற்றுகள்
+	Angled Strokes…	கோண தீற்றுகள்…
 	Angles	கோணங்கள்
 @msg	Angles require two straight segments	கோணங்களுக்கு இரண்டு நேர் பகுதிகள் தேவை
 	Animated Zoom	அனிமேஷன் பெரிதாக்கல்
@@ -375,6 +375,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Art Brush Options	ஓவியத் தூரிகை விருப்பங்கள்
 	Art Optimized	ஓவியத்திற்கு உகந்தது
 	Art using a deleted global swatch keeps its colour.	நீக்கப்பட்ட பொது வண்ண மாதிரியைப் பயன்படுத்தும் ஓவியம் அதன் நிறத்தைத் தக்கவைக்கும்.
+	Artboard	ஆர்ட்போர்டு
 	Artboard Options	ஆர்ட்போர்டு விருப்பங்கள்
 	Artboard Options…	ஆர்ட்போர்டு விருப்பங்கள்…
 	Artboard or Item Name	ஆர்ட்போர்டு அல்லது உருப்படியின் பெயர்
@@ -383,6 +384,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Artboard {number}	ஆர்ட்போர்டு {number}
 	Artboard {n} of {total}	ஆர்ட்போர்டு {n} / {total}
 	Artboard:	ஆர்ட்போர்டு:
+	Artboards	ஆர்ட்போர்டுகள்
 	Artboards: {n}	ஆர்ட்போர்டுகள்: {n}
 	Artwork Colors	ஓவிய நிறங்கள்
 	As Multiple Assets	பல சொத்துகளாக
@@ -396,10 +398,10 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Assign:	ஒதுக்கு:
 @msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	இந்த அளவில் வரைபடம் {w} × {h} pt; கேன்வாஸ் தாங்குவதை விட பெரியது: சிறிய அளவைத் தேர்ந்தெடுக்கவும் அல்லது ஆர்ட்போர்டுக்கு ஏற்ப பொருத்தவும்
 	Attach to Active Plane	செயலில் உள்ள தளத்தில் இணை
-	Attributes	பண்புகள்
+	Attributes	பண்புக்கூறுகள்
 	Author Title:	ஆசிரியர் பதவி:
 	Auto Grouping	தானியங்கு குழுவாக்கம்
-	Auto Leading:	தானியங்கு வரி இடைவெளி:
+	Auto Leading:	தானியங்கு வரியிடைவெளி:
 	Auto Size	தானியங்கு அளவு
 	Auto Size New Area Type	புதிய பரப்பு உரையைத் தானியங்கு அளவாக்கு
 	Auto Spell Check	தானியங்கு எழுத்துப்பிழை சரிபார்ப்பு
@@ -434,7 +436,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	bad page tree	தவறான பக்க மரம்
 @msg	bad shortcut	தவறான குறுக்குவழி
 @msg	bad stream length	தவறான ஓட்ட நீளம்
-@msg	bad trailer	தவறான முன்னோட்டம்
+@msg	bad trailer	தவறான இறுதிப்பகுதி
 @msg	balance must be between 0 and 100	சமநிலை 0 மற்றும் 100 இடையே இருக்க வேண்டும்
 	Bar Graph Tool	பட்டை வரைபடக் கருவி
 	Barbed	முட்கள் போன்ற
@@ -448,6 +450,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Begin Recording	பதிவைத் தொடங்கு
 	Begin Undo Group	செயல்தவிர் குழுவைத் தொடங்கு
 @msg	below and above must name a panel floating in another group	below மற்றும் above மற்றொரு குழுவில் மிதக்கும் ஒரு பலகத்தின் பெயர்களாக இருக்க வேண்டும்
+	Bend:	வளை:
 	Best	சிறந்தது
 	Between Line and Object	கோட்டிற்கும் பொருளுக்கும் இடையில்
 	Bevel	சரிவு
@@ -484,7 +487,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Bottom Left:	கீழ் இடது:
 	Bottom Right:	கீழ் வலது:
 	Bottom to Top	கீழிருந்து மேல்
-	Bottom-to-Bottom Leading	கீழிருந்து கீழ் வரை இடைவெளி
+	Bottom-to-Bottom Leading	கீழிருந்து கீழ் வரை வரியிடைவெளி
 	Bounding Box	எல்லைப்பெட்டி
 	Bounds	எல்லைகள்
 	Bounds (Fill Proportionally)	எல்லைகள் (விகிதப்படி நிரப்பு)
@@ -497,14 +500,14 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Brick by Column	நெடுவரிசை வாரியாக செங்கல் அமைப்பு
 	Brick by Row	வரிசை வாரியாக செங்கல் அமைப்பு
 	Brick Offset:	செங்கல் ஈடுசெய்தல்:
-@msg	brightness must be dark|mediumDark|mediumLight|light	பிரகாசம் dark|mediumDark|mediumLight|light ஆக இருக்க வேண்டும்
+@msg	brightness must be dark|mediumDark|mediumLight|light	ஒளிர்வு dark|mediumDark|mediumLight|light ஆக இருக்க வேண்டும்
 	Brightness/Contrast…	ஒளிர்வு/மாறுபாடு…
 	Brightness:	பிரகாசம்:
 	Brights	பிரகாசமானவை
 	Bring All to Front	அனைத்தையும் முன்னுக்குக் கொண்டுவா
 	Bristle	முட்கள்
 	Bristle Brush Options	முட்கள் தூரிகை விருப்பங்கள்
-	Bristle Brush Strokes	முட்கள் தூரிகைக் கோடுகள்
+	Bristle Brush Strokes	முட்கள் தூரிகைக் தீற்றுகள்
 	Bristle Density:	முட்களின் அடர்த்தி:
 	Bristle Length:	முட்களின் நீளம்:
 	Bristle Thickness:	முட்களின் தடிமன்:
@@ -746,7 +749,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Control	கட்டுப்பாடு
 @msg	control must be fillStroke, coloring, drawMode or screenMode	control fillStroke, coloring, drawMode அல்லது screenMode ஆக இருக்க வேண்டும்
 	Convert All Spot Colors to Process	அனைத்துப் புள்ளி நிறங்களையும் செயல்முறை நிறங்களாக மாற்று
-	Convert All Strokes to Outlines	அனைத்துக் கோடுகளையும் வெளிரேகைகளாக மாற்று
+	Convert All Strokes to Outlines	அனைத்துக் தீற்றுகளையும் வெளிரேகைகளாக மாற்று
 	Convert All Text to Outlines	அனைத்து உரையையும் வெளிரேகைகளாக மாற்று
 	Convert Anchor Point	நங்கூரப் புள்ளியை மாற்று
 	Convert Anchor Points	நங்கூரப் புள்ளிகளை மாற்று
@@ -871,9 +874,9 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Cutout…	வெட்டுப்பகுதி…
 @msg	damaged	சேதமடைந்தது
 	Dark Intensity	கருமை தீவிரம்
-	Dark Strokes…	இருண்ட கோடுகள்…
-	dash	கோடு
-	Dash Pattern	கீற்று வடிவமாதிரி
+	Dark Strokes…	இருண்ட தீற்றுகள்…
+	dash	துண்டு
+	Dash Pattern	துண்டு வடிவமாதிரி
 	Dashed Line	கோடிட்ட வரி
 	Data Recovery	தரவு மீட்பு
 @msg	Data Recovery has nowhere to keep copies: set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	தரவு மீட்புக்கு நகல்களை வைக்க இடம் இல்லை: விருப்பத்தேர்வுகள் → கோப்பு கையாளுதல் → தரவு மீட்பு → கோப்புறை (recoveryFolder) ஐ அமைக்கவும்
@@ -884,13 +887,13 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	De-Interlace…	இடைப்பின்னலை நீக்கு…
 	Decimal-Justified Tab	தசமம் சீரமைக்கப்பட்ட தாவல்
 	Decimal:	தசமம்:
-@msg	decimals must be {_1}–{_2} (got {_3})	தசமங்கள் {_1}–{_2} ஆக இருக்க வேண்டும் (பெறப்பட்டது {_3})
+@msg	decimals must be {_1}–{_2} (got {_3})	தசம இலக்கங்கள் {_1}–{_2} ஆக இருக்க வேண்டும் ({_3} கொடுக்கப்பட்டது)
 	Decorative	அலங்காரம்
 	Decrease Font Size by Five Steps	எழுத்துரு அளவை ஐந்து படிகள் குறை
 	Default Actions	இயல்புநிலைச் செயல்கள்
 	Default Figure	இயல்புநிலை உருவம்
-	Default Fill and Stroke	இயல்புநிலை நிரப்பு மற்றும் கோடு
-	Default Fill and Stroke (D)	இயல்புநிலை நிரப்பு மற்றும் கோடு (D)
+	Default Fill and Stroke	இயல்புநிலை நிரப்பு மற்றும் தீற்று
+	Default Fill and Stroke (D)	இயல்புநிலை நிரப்பு மற்றும் தீற்று (D)
 	Default Graphic Style	இயல்புநிலை வரைகலை பாணி
 	Default Language	இயல்புநிலை மொழி
 	Default Printer	இயல்புநிலை அச்சுப்பொறி
@@ -1064,9 +1067,9 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Drag rings to rotate. Shift snaps to 15°.	சுழற்ற வளையங்களை இழுக்கவும். Shift 15° படிகளுக்கு பொருந்தும்.
 	Drag the art to move it on the paper	காகிதத்தில் நகர்த்த ஓவியத்தை இழுக்கவும்
 	Drag the light, or its rings. Shift snaps to 15°.	ஒளியையோ அதன் வளையங்களையோ இழுக்கவும். Shift 15° படிகளுக்கு பொருந்தும்.
-	Drag to float as a toolbar	கருவிப் பட்டையாக மிதக்க இழுக்கவும்
+	Drag to float as a toolbar	கருவிப்பட்டியாக மிதக்க இழுக்கவும்
 	Drag to float the panel group	பலகக் குழுவை மிதக்க இழுக்கவும்
-	Drag to float the toolbar	கருவிப் பட்டையை மிதக்க இழுக்கவும்
+	Drag to float the toolbar	கருவிப்பட்டியை மிதக்க இழுக்கவும்
 	Drag to move	நகர்த்த இழுக்கவும்
 	Drag to move out of the set	தொகுப்பிலிருந்து வெளியே நகர்த்த இழுக்கவும்
 	Drag to the window's left edge to dock	பொருத்த சாளரத்தின் இடது விளிம்புக்கு இழுக்கவும்
@@ -1166,7 +1169,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	Embedded {n} image(s)	{n} படம்(கள்) உட்பொதிக்கப்பட்டன
 	Embedded {n} image(s); {missing} missing: relink them first	{n} படம்(கள்) உட்பொதிக்கப்பட்டன; {missing} காணவில்லை: முதலில் அவற்றை மீண்டும் இணைக்கவும்
 @msg	Embedded {n} image(s); {missing} missing: relink them first	{n} படம்(கள்) உட்பொதிக்கப்பட்டன; {missing} காணவில்லை: முதலில் அவற்றை மீண்டும் இணைக்கவும்
-@msg	empty brush stroke	வெற்றுத் தூரிகைக் கோடு
+@msg	empty brush stroke	வெற்றுத் தூரிகைக் தீற்று
 @msg	empty cutter	வெற்று வெட்டி
 @msg	empty path	வெற்றுப் பாதை
 	Emulsion:	பால்மம்:
@@ -1215,7 +1218,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Every option matches {base}.	எல்லா விருப்பங்களும் {base} உடன் பொருந்துகின்றன.
 @msg	every search thread stopped on an internal error (please report this bug)	எல்லா தேடல் இழைகளும் ஓர் உள் பிழையால் நின்றுவிட்டன (இந்தப் பிழையைத் தெரிவிக்கவும்)
 	Every-line Composer	ஒவ்வொரு வரி அமைப்பான்
-	Exact dash lengths	துல்லியமான கோட்டு நீளங்கள்
+	Exact dash lengths	துல்லியமான துண்டு நீளங்கள்
 	Example: {name}	எடுத்துக்காட்டு: {name}
 	Exceptions (comma separated)	விதிவிலக்குகள் (காற்புள்ளியால் பிரிக்கப்பட்டவை)
 	Exclude	விலக்கு
@@ -1224,7 +1227,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	Expand Appearance: the selection has a basic appearance	தோற்றத்தை விரிவாக்கு: தேர்வுக்கு அடிப்படைத் தோற்றம் உள்ளது
 	Expand applies to compound shapes (Alt-click a shape mode) — on the roadmap	விரிவாக்கம் கூட்டு வடிவங்களுக்குப் பொருந்தும் (வடிவ பயன்முறையில் Alt+சொடுக்கு) — வழித்திட்டத்தில் உள்ளது
 	Expand Blend	கலப்பை விரிவாக்கு
-	Expand Brush Strokes	தூரிகைக் கோடுகளை விரிவாக்கு
+	Expand Brush Strokes	தூரிகைக் தீற்றுகளை விரிவாக்கு
 	Expand Compound Shape	கூட்டு வடிவத்தை விரிவாக்கு
 	Expand Envelope	உறையை விரிவாக்கு
 	Expand Gradient Mesh	சாய்வு வலையை விரிவாக்கு
@@ -1238,7 +1241,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Expand Shape	வடிவத்தை விரிவாக்கு
 	Expand Shaper Group	Shaper குழுவை விரிவாக்கு
 	Expand:	விரிவாக்கு:
-@msg	Expand: no brush strokes selected	விரிவாக்கு: தூரிகைக் கோடுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
+@msg	Expand: no brush strokes selected	விரிவாக்கு: தூரிகைக் தீற்றுகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
 @msg	Expand: no gradient fills	விரிவாக்கு: சாய்வு நிரப்புகள் இல்லை
 @msg	Expand: nothing to expand	விரிவாக்கு: விரிவாக்க எதுவும் இல்லை
 	Expanded Patterns	விரிவாக்கப்பட்ட வடிவமாதிரிகள்
@@ -1314,13 +1317,13 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	File › Place… brings in an image, linked or embedded.	கோப்பு › இடு… ஒரு படத்தை இணைக்கப்பட்ட அல்லது உட்பொதிக்கப்பட்ட நிலையில் கொண்டுவருகிறது.
 	Files of a PDF standard can't be password-protected.	PDF தரநிலைக் கோப்புகளை கடவுச்சொல்லால் பாதுகாக்க முடியாது.
 	Files of this standard tag their colours with ICC profiles.	இந்தத் தரநிலைக் கோப்புகள் அவற்றின் நிறங்களை ICC சுயவிவரங்களுடன் குறியிடுகின்றன.
-	Fill & Stroke	நிரப்பு மற்றும் கோடு
+	Fill & Stroke	நிரப்பு மற்றும் தீற்று
 	Fill (X), double-click for the Color Picker	நிரப்பு (X), நிறத் தேர்விக்கு இருமுறை சொடுக்கு
-	Fill and Stroke	நிரப்பு மற்றும் கோடு
-	Fill and Stroke Controls	நிரப்பு மற்றும் கோடுக் கட்டுப்பாடுகள்
+	Fill and Stroke	நிரப்பு மற்றும் தீற்று
+	Fill and Stroke Controls	நிரப்பு மற்றும் தீற்றுக் கட்டுப்பாடுகள்
 	Fill Color	நிரப்பு நிறம்
 	Fill Grid	கட்டத்தை நிரப்பு
-	Fill new strokes	புதிய கோடுகளை நிரப்பு
+	Fill new strokes	புதிய தீற்றுகளை நிரப்பு
 	Fill New Type Objects With Placeholder Text	புதிய உரைப் பொருட்களை மாதிரி உரையால் நிரப்பு
 	Fill Rule	நிரப்பு விதி
 	Fill with Placeholder Text	மாதிரி உரையால் நிரப்பு
@@ -1350,7 +1353,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Fit All	அனைத்தையும் பொருத்து
 	Fit All in Window	சாளரத்தில் அனைத்தையும் பொருத்து
 	Fit Artboard in Window	சாளரத்தில் ஆர்ட்போர்டைப் பொருத்து
-	Fit dashes to corners and ends	கோடுகளை மூலைகளுக்கும் முனைகளுக்கும் பொருத்து
+	Fit dashes to corners and ends	துண்டுகளை மூலைகளுக்கும் முனைகளுக்கும் பொருத்து
 	Fit Headline	தலைப்பைப் பொருத்து
 	Fit in Window	சாளரத்தில் பொருத்து
 	Fit on Screen	திரைக்குப் பொருத்து
@@ -1388,7 +1391,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Float Panel	பலகத்தை மிதக்கவிடு
 	Float Tool Group	கருவிக் குழுவை மிதக்கவிடு
 	Focal Fill	மைய நிரப்பு
-	Focal Stroke	மையக் கோடு
+	Focal Stroke	மையக் தீற்று
 	Folder Name:	கோப்புறைப் பெயர்:
 	Folders:	கோப்புறைகள்:
 	Font Family	எழுத்துரு குடும்பம்
@@ -1396,7 +1399,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Font Family, Style & Size	எழுத்துரு குடும்பம், பாணி மற்றும் அளவு
 	Font Family:	எழுத்துரு குடும்பம்:
 	Font List	எழுத்துரு பட்டியல்
-	Font Preview Size	எழுத்துரு முன்னோட்ட அளவு
+	Font Preview Size	எழுத்துரு முன்காட்சி அளவு
 	Font Style:	எழுத்துரு பாணி:
 	Fonts in Document	ஆவணத்தில் உள்ள எழுத்துருக்கள்
 	Fonts in Document: {count}	ஆவணத்தில் உள்ள எழுத்துருக்கள்: {count}
@@ -1464,15 +1467,15 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	GPU Performance	GPU செயல்திறன்
 	Grab bag	கலவைப் பை
 	Gradient (.)	சாய்வு (.)
-	Gradient across stroke	கோட்டின் குறுக்கே சாய்வு
-	Gradient along stroke	கோட்டின் நீளத்தில் சாய்வு
+	Gradient across stroke	தீற்றின் குறுக்கே சாய்வு
+	Gradient along stroke	தீற்றின் நீளத்தில் சாய்வு
 	Gradient and Mesh Resolution:	சாய்வு மற்றும் வலைத் தெளிவுத்திறன்:
 	Gradient Fill: click to apply, drag onto art	சாய்வு நிரப்பு: பயன்படுத்த சொடுக்கு, ஓவியத்தின் மேல் இழுக்கவும்
 	Gradient Finishes	சாய்வு முடிவுகள்
 	Gradient Mesh	சாய்வு வலை
 	Gradient swatches	சாய்வு வண்ண மாதிரிகள்
 	Gradient Vector	சாய்வு திசையன்
-	Gradient within stroke	கோட்டுக்குள் சாய்வு
+	Gradient within stroke	தீற்றுக்குள் சாய்வு
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	சாய்வு “{name}” கோப்பில் வரையறுக்கப்படவில்லை: அதற்குப் பதிலாக ஒரு திட நிறம் பயன்படுத்தப்படுகிறது
 	Grain…	தானியம்…
 	Graph	வரைபடம்
@@ -1695,7 +1698,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 @msg	invalid PDF setting: {0}	PDF அமைப்பு தவறு: {0}
 @msg	Invalid real scale	உண்மை அளவு தவறு
 @msg	invalid restored panel group	மீட்டமைக்கப்பட்ட பலகக் குழு தவறு
-@msg	invalid stroke widths	கோட்டு அகலங்கள் தவறு
+@msg	invalid stroke widths	தீற்று அகலங்கள் தவறு
 	Inverse	தலைகீழ்
 	Invert Colors	நிறங்களைத் தலைகீழாக்கு
 	Invert Pie	பை வடிவத்தைத் தலைகீழாக்கு
@@ -1765,7 +1768,7 @@ mark-style	Japanese	ஜப்பானிய
 	Keep this row's colors (exclude)	இந்த வரிசையின் நிறங்களை வைத்திரு (விலக்கு)
 	Keep visible surfaces only when expanding	விரிவாக்கும்போது தெரியும் மேற்பரப்புகளை மட்டும் வைத்திரு
 	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	ஆவணத்தைத் திருத்தக்கூடியதாக வைத்திருக்கிறது: VectorCraft PDF ஐ எதையும் இழக்காமல் மீண்டும் திறக்கும். மீண்டும் திருத்தப் போகும் கோப்புகளுக்கு.
-	Kerning (0 = Auto)	எழுத்து இடைவெளி (0 = தானியங்கு)
+	Kerning (0 = Auto)	எழுத்திடைவெளி (0 = தானியங்கு)
 	Key Color:	முக்கிய நிறம்:
 	Keyboard Increment	விசைப்பலகை அதிகரிப்பு
 	Keyboard Shortcut Conflicts	விசைப்பலகை குறுக்குவழி முரண்பாடுகள்
@@ -1883,7 +1886,7 @@ lighting	Light	ஒளி
 	List Workspaces	பணியிடங்களைப் பட்டியலிடு
 	Live Paint	நேரடி வண்ணம்
 	Live Paint Bucket	நேரடி வண்ண வாளி
-	Live Paint Bucket (Stroke)	நேரடி வண்ண வாளி (கோடு)
+	Live Paint Bucket (Stroke)	நேரடி வண்ண வாளி (தீற்று)
 	Live Paint Info	நேரடி வண்ணத் தகவல்
 @msg	Live Paint Merge: select a Live Paint group and the paths to add	நேரடி வண்ண இணைப்பு: ஒரு நேரடி வண்ணக் குழுவையும் சேர்க்க வேண்டிய பாதைகளையும் தேர்ந்தெடுக்கவும்
 	Live Paint Selection Tool	நேரடி வண்ணத் தேர்வுக் கருவி
@@ -1982,7 +1985,7 @@ lighting	Light	ஒளி
 	Medium Gaps	நடுத்தர இடைவெளிகள்
 	Medium Light	நடுத்தர ஒளி
 	Medium Resolution	நடுத்தர தெளிவுத்திறன்
-	Medium Strokes	நடுத்தரத் தூரிகைக் கோடுகள்
+	Medium Strokes	நடுத்தரத் தூரிகைக் தீற்றுகள்
 	Medium Thumbnail View	நடுத்தர சிறுபடக் காட்சி
 	Medium Thumbnails	நடுத்தர சிறுபடங்கள்
 	Menu Commands	மெனு கட்டளைகள்
@@ -2333,7 +2336,7 @@ lighting	Light	ஒளி
 	Number of Recent Fonts	சமீபத்திய எழுத்துருக்களின் எண்ணிக்கை
 	Number:	எண்:
 	Numbers Without Units Are Points	அலகுகள் இல்லாத எண்கள் புள்ளிகள்
-@msg	object has no weighted stroke	பொருளில் சரியான தடிமனுடன் கோடு இல்லை
+@msg	object has no weighted stroke	பொருளில் சரியான தடிமனுடன் தீற்று இல்லை
 	Object Highlighting	பொருள் முன்னிலைப்படுத்தல்
 @msg	object ids are non-negative integers, not {v}	பொருள் அடையாளங்கள் எதிர்மறையற்ற முழு எண்கள், {v} அல்ல
 	Object IDs:	பொருள் அடையாளங்கள்:
@@ -2347,7 +2350,7 @@ lighting	Light	ஒளி
 	Objects	பொருட்கள்
 @msg	objects can't be nested more than 32 deep	பொருட்களை 32 நிலைகளுக்கு மேல் உள்ளமைக்க முடியாது
 	Objects using them keep their look but are no longer linked.	அவற்றைப் பயன்படுத்தும் பொருட்கள் தங்கள் தோற்றத்தை வைத்திருக்கும், ஆனால் இனி இணைக்கப்பட்டிருக்காது.
-@msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	பல நிரப்புகள் அல்லது கோடுகள், விளைவுகள் அல்லது தூரிகைகள் கொண்ட பொருட்கள் வரையப்பட்ட தோற்றத்துடன் வந்தன ({_1}): அவற்றின் தோற்றம் இன்னும் திருத்த முடியாது
+@msg	objects with several fills or strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	பல நிரப்புகள் அல்லது தீற்றுகள், விளைவுகள் அல்லது தூரிகைகள் கொண்ட பொருட்கள் வரையப்பட்ட தோற்றத்துடன் வந்தன ({_1}): அவற்றின் தோற்றம் இன்னும் திருத்த முடியாது
 	Ocean Ripple	கடல் அலை
 	Ocean Ripple…	கடல் அலை…
 	of	இல்
@@ -2466,10 +2469,10 @@ lighting	Light	ஒளி
 imageTrace	Outline	வெளிரேகை
 	Outline Object	பொருளை வெளிரேகையாக்கு
 	Outline Others	பிறவற்றை வெளிரேகையாக்கு
-	Outline Stroke	கோட்டை வெளிரேகையாக்கு
-@msg	Outline Stroke: no stroked paths selected	கோட்டை வெளிரேகையாக்கு: கோடுள்ள பாதைகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
+	Outline Stroke	தீற்றை வெளிரேகையாக்கு
+@msg	Outline Stroke: no stroked paths selected	தீற்றை வெளிரேகையாக்கு: தீற்றுள்ள பாதைகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
 	Outline Text	உரையை வெளிரேகையாக்கு
-	Outlined Strokes	வெளிரேகையாக்கப்பட்ட கோடுகள்
+	Outlined Strokes	வெளிரேகையாக்கப்பட்ட தீற்றுகள்
 	Outlined Text	வெளிரேகையாக்கப்பட்ட உரை
 	Outlines	வெளிரேகைகள்
 	Outlines and Rules	வெளிரேகைகளும் கோடுகளும்
@@ -2492,7 +2495,7 @@ imageTrace	Outline	வெளிரேகை
 	Overprint Fill	நிரப்பை மேல்அச்சு
 	Overprint Preview	மேல்அச்சு முன்காட்சி
 	Overprint Preview (separations)	மேல்அச்சு முன்காட்சி (பிரிப்புகள்)
-	Overprint Stroke	கோட்டை மேல்அச்சு
+	Overprint Stroke	தீற்றை மேல்அச்சு
 	Overprint:	மேல்அச்சு:
 	Overprints:	மேல்அச்சுகள்:
 	Override Character Color	எழுத்து நிறத்தை மேலெழுது
@@ -2674,6 +2677,7 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 	Presets you save with the Save Preset button appear here.	முன்னமைவு சேமி பொத்தானால் நீங்கள் சேமிக்கும் முன்னமைவுகள் இங்கே தோன்றும்.
 	Press 	அழுத்து 
 	Press a key…	ஒரு விசையை அழுத்தவும்…
+	Preview	முன்காட்சி
 	Preview (1 inch on the page)	முன்காட்சி (பக்கத்தில் 1 அங்குலம்)
 	Preview All Layers	அனைத்து அடுக்குகளையும் முன்காட்சி காண்
 	Preview in Browser	உலாவியில் முன்காட்சி காண்
@@ -2723,7 +2727,7 @@ file-filter	Print presets	அச்சு முன்னமைவுகள்
 	Puppet Warp Pins	பொம்மை சிதைவு முள்கள்
 	Puppet Warp Tool	பொம்மை சிதைவுக் கருவி
 	Put back in the dock	பலகப் பகுதியில் மீண்டும் வை
-	Put back in the toolbar	கருவிப் பட்டையில் மீண்டும் வை
+	Put back in the toolbar	கருவிப்பட்டியில் மீண்டும் வை
 	Quality {quality}	தரம் {quality}
 	Quality:	தரம்:
 	Quarter Space	கால் இடைவெளி
@@ -2864,7 +2868,7 @@ gradient-kind	Radial	ஆரச்சார்ந்த
 	Remove Anchor Points	நங்கூரப் புள்ளிகளை அகற்று
 	Remove Asset	சொத்தை அகற்று
 	Remove blank lines between paragraphs	பத்திகளுக்கு இடையேயுள்ள வெற்று வரிகளை அகற்று
-	Remove Brush Stroke	தூரிகைக் கோட்டை அகற்று
+	Remove Brush Stroke	தூரிகைக் தீற்றை அகற்று
 	Remove Color Profile…	நிற சுயவிவரத்தை அகற்று…
 	Remove Effect	விளைவை அகற்று
 	Remove Guide	வழிகாட்டியை அகற்று
@@ -2932,7 +2936,7 @@ diagnostics	render	காட்சியாக்கு
 	Reset to default	இயல்புநிலைக்கு மீட்டமை
 	Reset to Defaults	இயல்புநிலைகளுக்கு மீட்டமை
 	Reset to White, Black	வெள்ளை, கறுப்புக்கு மீட்டமை
-	Reset Tracking and Kerning	இடைவெளியையும் எழுத்து இடைவெளியையும் மீட்டமை
+	Reset Tracking and Kerning	எழுத்துவரிசை இடைவெளியையும் எழுத்திடைவெளியையும் மீட்டமை
 	Reset with Mesh	வலையுடன் மீட்டமை
 	Reset with Mesh…	வலையுடன் மீட்டமை…
 	Reset with Warp	சிதைவுடன் மீட்டமை
@@ -2969,7 +2973,7 @@ diagnostics	render	காட்சியாக்கு
 	Reverse Triangle	தலைகீழ் முக்கோணம்
 	Revert to the saved version of “{name}”?	“{name}” இன் சேமித்த பதிப்புக்குத் திரும்பவா?
 	Revolve angle	சுழற்சிக் கோணம்
-	Revolve…	சுழற்று…
+	Revolve…	சுழற்றி உருவாக்கு…
 	Ridges per segment:	ஒரு பகுதிக்கான முகடுகள்:
 	Right Complement	வலது நிரப்பு நிறம்
 	Right Grid:	வலது கட்டம்:
@@ -3123,7 +3127,7 @@ diagnostics	render	காட்சியாக்கு
 @msg	Saved {path}	{path} சேமிக்கப்பட்டது
 @msg	Saved {path} with {_1} note(s): {first}	{_1} குறிப்பு(கள்) உடன் {path} சேமிக்கப்பட்டது: {first}
 	Saved {path} with {} note(s): {first}	{} குறிப்பு(கள்) உடன் {path} சேமிக்கப்பட்டது: {first}
-	Saves the current bars, toolbar and panel layout.	தற்போதைய பட்டைகள், கருவிப் பட்டை மற்றும் பலக அமைப்பைச் சேமிக்கும்.
+	Saves the current bars, toolbar and panel layout.	தற்போதைய பட்டைகள், கருவிப்பட்டி மற்றும் பலக அமைப்பைச் சேமிக்கும்.
 	Saving	சேமிக்கப்படுகிறது
 @msg	Saving	சேமிக்கப்படுகிறது
 	Saving Poster.vectorcraft	Poster.vectorcraft ஐச் சேமிக்கிறது
@@ -3136,13 +3140,13 @@ diagnostics	render	காட்சியாக்கு
 	Scale Cursor Proportional to UI	இடைமுகத்திற்கு ஏற்ப சுட்டியை அளவிடு
 	Scale Design	வடிவமைப்பை அளவிடு
 	Scale in Perspective	முன்னோக்கில் அளவிடு
-	Scale Lineweights	கோட்டு தடிமன்களை அளவிடு
-@msg	scale must be a number from {_1} to {_2}, not {_3}	அளவுகோல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {_3} அல்ல
-@msg	scale must be a number from {_1} to {_2}, not {s}	அளவுகோல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {s} அல்ல
+	Scale Lineweights	கோட்டுத் தடிமன்களை அளவிடு
+@msg	scale must be a number from {_1} to {_2}, not {_3}	அளவிடல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {_3} அல்ல
+@msg	scale must be a number from {_1} to {_2}, not {s}	அளவிடல் {_1} முதல் {_2} வரையிலான எண்ணாக இருக்க வேண்டும், {s} அல்ல
 @msg	Scale must be drawing:real, for example 1:10	அளவுகோல் வரைதல்:உண்மை வடிவில் இருக்க வேண்டும், எடுத்துக்காட்டாக 1:10
 	Scale Proportionately	விகிதப்படி அளவிடு
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	அளவு விகிதம் 1:1000000 மற்றும் 1000000:1 இடையே இருக்க வேண்டும்
-	Scale Strokes & Effects	கோடுகளையும் விளைவுகளையும் அளவிடு
+	Scale Strokes & Effects	தீற்றுகளையும் விளைவுகளையும் அளவிடு
 	Scale Tints	நிழல்களை அளவிடு
 	Scale to Fit Artboard	ஆர்ட்போர்டில் பொருந்துமாறு அளவிடு
 	Scale Tool	அளவிடும் கருவி
@@ -3181,7 +3185,7 @@ diagnostics	render	காட்சியாக்கு
 @msg	select a linked image: an embedded one has no file	இணைக்கப்பட்ட ஒரு படத்தைத் தேர்ந்தெடுக்கவும்: உட்பொதிக்கப்பட்டதற்குக் கோப்பு இல்லை
 @msg	select a Live Paint group	ஒரு நேரடி வண்ணக் குழுவைத் தேர்ந்தெடுக்கவும்
 @msg	select a repeat	ஒரு மீள்செய்கையைத் தேர்ந்தெடுக்கவும்
-@msg	select a stroke with a variable width	மாறும் அகலமுள்ள ஒரு கோட்டைத் தேர்ந்தெடுக்கவும்
+@msg	select a stroke with a variable width	மாறும் அகலமுள்ள ஒரு தீற்றைத் தேர்ந்தெடுக்கவும்
 @msg	select a symbol instance	ஒரு சின்ன நிகழ்வைத் தேர்ந்தெடுக்கவும்
 	Select a text object	ஓர் உரைப் பொருளைத் தேர்ந்தெடுக்கவும்
 	Select a text object to edit its character attributes.	அதன் எழுத்துப் பண்புகளைத் திருத்த ஓர் உரைப் பொருளைத் தேர்ந்தெடுக்கவும்.
@@ -3393,8 +3397,8 @@ diagnostics	render	காட்சியாக்கு
 	Single-line Composer	ஒற்றை வரி அமைப்பான்
 	Sixth Space	ஆறில் ஒரு இடைவெளி
 	Size Tile to Art	ஓடின் அளவை ஓவியத்திற்கு ஏற்ப மாற்று
-	Size/Leading	அளவு/வரி இடைவெளி
-	Size: {size}  Tracking: {tracking}	அளவு: {size}  இடைவெளி: {tracking}
+	Size/Leading	அளவு/வரியிடைவெளி
+	Size: {size}  Tracking: {tracking}	அளவு: {size}  எழுத்துவரிசை இடைவெளி: {tracking}
 	Sketched Art	வரைபட ஓவியம்
 	Skew:	சாய்வு:
 	Skin Tone Ramps	தோல் நிறப் படிகள்
@@ -3472,8 +3476,8 @@ diagnostics	render	காட்சியாக்கு
 	spot	புள்ளி
 	Spot Colors	புள்ளி நிறங்கள்
 	Spot Colors…	புள்ளி நிறங்கள்…
-	Sprayed Strokes	தெளித்த கோடுகள்
-	Sprayed Strokes…	தெளித்த கோடுகள்…
+	Sprayed Strokes	தெளித்த தீற்றுகள்
+	Sprayed Strokes…	தெளித்த தீற்றுகள்…
 	Spread:	பரவல்:
 	Sprinkles	தூவல்கள்
 	Square (open)	சதுரம் (திறந்த)
@@ -3508,18 +3512,16 @@ diagnostics	render	காட்சியாக்கு
 	Stray Points	தனிப் புள்ளிகள்
 	Stretch Between Guides	வழிகாட்டிகளுக்கு இடையே நீட்டு
 	Stretch to fit	பொருத்த நீட்டு
-	Stretch to Fit Stroke Length	கோட்டு நீளத்திற்குப் பொருந்துமாறு நீட்டு
+	Stretch to Fit Stroke Length	தீற்று நீளத்திற்குப் பொருந்துமாறு நீட்டு
 	String not closed	சரம் மூடப்படவில்லை
-	Stroke (X), double-click for the Color Picker	கோடு (X), நிறத் தேர்விக்கு இருமுறை சொடுக்கு
-	Stroke Color	கோடு நிறம்
-	Stroke Direction	கோட்டுத் திசை
-	Stroke Length	கோட்டு நீளம்
-	Stroke options	கோட்டு விருப்பங்கள்
-	Stroke Pressure	கோட்டு அழுத்தம்
-	Stroke Weight	கோட்டு எடை
+	Stroke (X), double-click for the Color Picker	தீற்று (X), நிறத் தேர்விக்கு இருமுறை சொடுக்கு
+	Stroke Direction	தீற்றுத் திசை
+	Stroke options	தீற்று விருப்பங்கள்
+	Stroke Pressure	தீற்று அழுத்தம்
+	Stroke Weight	தீற்று எடை
 	Stroke Width	தூரிகை அகலம்
-	Stroke: click for swatches, Shift-click for the color mixer	கோடு: வண்ண மாதிரிகளுக்குச் சொடுக்கு, வண்ணக் கலவைக்கு Shift+சொடுக்கு
-	Strokes	கோடுகள்
+	Stroke: click for swatches, Shift-click for the color mixer	தீற்று: வண்ண மாதிரிகளுக்குச் சொடுக்கு, வண்ணக் கலவைக்கு Shift+சொடுக்கு
+	Strokes	தீற்றுகள்
 	Style Attributes	பாணிப் பண்புகள்
 	Style Attributes (Entity References)	பாணிப் பண்புகள் (நிறுவனக் குறிப்புகள்)
 	Style Name:	பாணியின் பெயர்:
@@ -3541,8 +3543,8 @@ file-filter	SVG Compressed	அழுத்தப்பட்ட SVG
 @msg	SVG parse error: {0}	SVG பகுப்பாய்வுப் பிழை: {0}
 	SVG Profile:	SVG சுயவிவரம்:
 	Swallowtail	பறவை வால்
-	Swap Fill and Stroke	நிரப்பையும் கோட்டையும் மாற்று
-	Swap Fill and Stroke (Shift+X)	நிரப்பையும் கோட்டையும் மாற்று (Shift+X)
+	Swap Fill and Stroke	நிரப்பையும் தீற்றையும் மாற்று
+	Swap Fill and Stroke (Shift+X)	நிரப்பையும் தீற்றையும் மாற்று (Shift+X)
 	Swap start and end arrowheads	தொடக்க மற்றும் முடிவு அம்புத் தலைகளை மாற்று
 	Swap the selected object for the file, keeping its place and transform	தேர்ந்த பொருளை கோப்புடன் மாற்று, அதன் இடத்தையும் உருமாற்றத்தையும் வைத்திருக்கவும்
 	Swash	அலங்கார எழுத்து
@@ -3615,7 +3617,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Text Fill Color	உரை நிரப்பு நிறம்
 	Text Import Options	உரை இறக்குமதி விருப்பங்கள்
 	Text Orientation	உரை நோக்குநிலை
-	Text Stroke Color	உரைக் கோட்டு நிறம்
+	Text Stroke Color	உரைக் தீற்று நிறம்
 	Text Wrap	உரை சுற்றல்
 	Text Wrap Options	உரை சுற்றல் விருப்பங்கள்
 	Text Wrap Options…	உரை சுற்றல் விருப்பங்கள்…
@@ -3689,7 +3691,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the object already has an opacity mask	பொருளுக்கு ஏற்கனவே ஒளிபுகாநிலை முகமூடி உள்ளது
 @msg	the object has no geometry	பொருளுக்கு வடிவியல் இல்லை
 @msg	the object has no opacity mask	பொருளுக்கு ஒளிபுகாநிலை முகமூடி இல்லை
-@msg	the object has no stroke	பொருளுக்குக் கோடு இல்லை
+@msg	the object has no stroke	பொருளுக்குக் தீற்று இல்லை
 @msg	the object is beyond the plane's horizon	பொருள் தளத்தின் அடிவானத்திற்கு அப்பால் உள்ளது
 @msg	the object isn't in perspective	பொருள் முன்னோக்கில் இல்லை
 @msg	the object isn't on a perspective plane	பொருள் முன்னோக்குத் தளத்தில் இல்லை
@@ -3718,12 +3720,12 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the search couldn't start: try again in a moment	தேடலைத் தொடங்க முடியவில்லை: சிறிது நேரம் கழித்து மீண்டும் முயலவும்
 	The search stopped at its limit: search a smaller folder.	தேடல் அதன் வரம்பில் நின்றது: சிறிய கோப்புறையில் தேடவும்.
 	The selected objects have no CSS of their own (see below).	தேர்ந்த பொருட்களுக்கு அவற்றின் சொந்த CSS இல்லை (கீழே காண்க).
-@msg	the selected stroke's profile is already listed as {_1}	தேர்ந்த கோட்டின் சுயவிவரம் ஏற்கனவே {_1} எனப் பட்டியலிடப்பட்டுள்ளது
+@msg	the selected stroke's profile is already listed as {_1}	தேர்ந்த தீற்றின் சுயவிவரம் ஏற்கனவே {_1} எனப் பட்டியலிடப்பட்டுள்ளது
 @msg	the selection has no URL (or they differ)	தேர்வுக்கு URL இல்லை (அல்லது அவை வேறுபடுகின்றன)
 @msg	the selection isn't in perspective	தேர்வு முன்னோக்கில் இல்லை
 @msg	The shape is too complex for a 3D effect	வடிவம் 3D விளைவுக்கு மிகவும் சிக்கலானது
 @msg	the spine has no segments	முதுகெலும்பில் பகுதிகள் இல்லை
-@msg	the stroke has no weight	கோட்டுக்கு எடை இல்லை
+@msg	the stroke has no weight	தீற்றுக்கு எடை இல்லை
 @msg	the SVG's elements are nested more than {0} deep	SVG இன் கூறுகள் {0} நிலைகளுக்கு மேல் உள்ளமைக்கப்பட்டுள்ளன
 	The system's settings of this printer	இந்த அச்சுப்பொறியின் கணினி அமைப்புகள்
 @msg	the target layer is locked or hidden	இலக்கு அடுக்கு பூட்டப்பட்டுள்ளது அல்லது மறைக்கப்பட்டுள்ளது
@@ -3783,7 +3785,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Tip on the end point	முடிவுப் புள்ளியில் நுனி
 	Title Case	தலைப்பு எழுத்து
 	to	முதல்
-	Toggle Fill/Stroke Focus	நிரப்பு/கோடு கவனத்தை மாற்று
+	Toggle Fill/Stroke Focus	நிரப்பு/தீற்று கவனத்தை மாற்று
 	Toggle Selection	தேர்வை மாற்று
 	Toggle single/double column	ஒற்றை/இரட்டை நெடுவரிசையை மாற்று
 	Too large to check	சரிபார்க்க மிகப் பெரியது
@@ -3792,18 +3794,18 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Tool Option	கருவி விருப்பம்
 	Tool Options…	கருவி விருப்பங்கள்…
 @msg	tool shortcuts must be a single key (optionally with Shift)	கருவி குறுக்குவழிகள் ஒரே ஒரு விசையாக இருக்க வேண்டும் (விருப்பமாக Shift உடன்)
-	Toolbar: Add Tool	கருவிப் பட்டை: கருவியைச் சேர்
-	Toolbar: Advanced / Basic	கருவிப் பட்டை: மேம்பட்ட / அடிப்படை
-	Toolbar: Remove Tool	கருவிப் பட்டை: கருவியை அகற்று
-	Toolbar: Reset	கருவிப் பட்டை: மீட்டமை
-	Toolbar: Show Controls	கருவிப் பட்டை: கட்டுப்பாடுகளைக் காட்டு
-	Toolbar: Single/Double Column	கருவிப் பட்டை: ஒற்றை/இரட்டை நெடுவரிசை
+	Toolbar: Add Tool	கருவிப்பட்டி: கருவியைச் சேர்
+	Toolbar: Advanced / Basic	கருவிப்பட்டி: மேம்பட்ட / அடிப்படை
+	Toolbar: Remove Tool	கருவிப்பட்டி: கருவியை அகற்று
+	Toolbar: Reset	கருவிப்பட்டி: மீட்டமை
+	Toolbar: Show Controls	கருவிப்பட்டி: கட்டுப்பாடுகளைக் காட்டு
+	Toolbar: Single/Double Column	கருவிப்பட்டி: ஒற்றை/இரட்டை நெடுவரிசை
 	Tools take a single key (optionally with Shift)	கருவிகள் ஒரே ஒரு விசையை ஏற்கும் (விருப்பமாக Shift உடன்)
 	Top in Front	மேல் முன்னால்
 	Top Left:	மேல் இடது:
 	Top Right:	மேல் வலது:
 	Top to Bottom	மேலிருந்து கீழ்
-	Top-to-Top Leading	மேலிருந்து மேல் வரை இடைவெளி
+	Top-to-Top Leading	மேலிருந்து மேல் வரை வரியிடைவெளி
 	Total Width:	மொத்த அகலம்:
 	Touch Type	தொடு உரை
 	Touch Type Tool	தொடு உரைக் கருவி
@@ -3868,7 +3870,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Two Point Perspective Preset 4	இரண்டு புள்ளி முன்னோக்கு முன்னமைவு 4
 	Two Point Perspective Preset 5	இரண்டு புள்ளி முன்னோக்கு முன்னமைவு 5
 	Type	உரை
-	Type becomes outlines, and strokes a CAD line can't draw become filled shapes.	உரை வெளிரேகைகளாக மாறும், CAD கோடு வரைய முடியாத கோடுகள் நிரப்பப்பட்ட வடிவங்களாக மாறும்.
+	Type becomes outlines, and strokes a CAD line can't draw become filled shapes.	உரை வெளிரேகைகளாக மாறும், CAD கோடு வரைய முடியாத தீற்றுகள் நிரப்பப்பட்ட வடிவங்களாக மாறும்.
 	Type Object Selection by Path Only	பாதை மூலம் மட்டும் உரைப் பொருள் தேர்வு
 	Type on a Path	பாதையில் உரை
 	Type on a Path Options	பாதையில் உரை விருப்பங்கள்
@@ -3876,7 +3878,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Type on a Path Tool	பாதையில் உரைக் கருவி
 	Type Optimized	உரைக்கு உகப்பாக்கப்பட்டது
 	Type Orientation	உரை நோக்குநிலை
-	Type stays text, and every stroke is a line with its lineweight and dashes.	உரை உரையாகவே இருக்கும், ஒவ்வொரு கோடும் அதன் தடிமன் மற்றும் கோடுகளுடன் ஒரு வரியாக இருக்கும்.
+	Type stays text, and every stroke is a line with its lineweight and dashes.	உரை உரையாகவே இருக்கும், ஒவ்வொரு தீற்றும் அதன் கோட்டுத் தடிமன் மற்றும் துண்டுகளுடன் ஒரு வரியாக இருக்கும்.
 diagnostics	ui	இடைமுகம்
 	UI Brightness	இடைமுகப் பிரகாசம்
 	UI Scaling	இடைமுக அளவாக்கம்
@@ -4183,7 +4185,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 @plural	{n} PR|{n} PRs	{n} PR|{n} PR-கள்
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} குறுக்குவழி ஒன்றுக்கு மேற்பட்ட முறை ஒதுக்கப்பட்டுள்ளது|{n} குறுக்குவழிகள் ஒன்றுக்கு மேற்பட்ட முறை ஒதுக்கப்பட்டுள்ளன
 @plural	{n} star|{n} stars	{n} நட்சத்திரம்|{n} நட்சத்திரங்கள்
-@plural	{n} stroke|{n} strokes	{n} கோடு|{n} கோடுகள்
+@plural	{n} stroke|{n} strokes	{n} தீற்று|{n} தீற்றுகள்
 	{pages} in all, {count} per copy	மொத்தம் {pages}, ஒரு நகலுக்கு {count}
 	{page} of {count}	{count} இல் {page}
 @msg	{path} can't be found: relink it first	{path} கண்டறிய முடியவில்லை: முதலில் அதை மீண்டும் இணைக்கவும்
@@ -4198,7 +4200,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	{shortcut} with the tool sizes the brush	கருவியுடன் {shortcut} தூரிகையின் அளவை மாற்றும்
 @msg	{status} ({e})	{status} ({e})
 	{title} (selection)	{title} (தேர்வு)
-@msg	{tool} isn't in a toolbar group of several tools	{tool} பல கருவிகள் கொண்ட கருவிப் பட்டைக் குழுவில் இல்லை
+@msg	{tool} isn't in a toolbar group of several tools	{tool} பல கருவிகள் கொண்ட கருவிப்பட்டிக் குழுவில் இல்லை
 	{tool} Options	{tool} விருப்பங்கள்
 	{tool} Tool Options	{tool} கருவி விருப்பங்கள்
 	{warning}: click to correct to the closest color ({hex})	{warning}: அருகிலுள்ள நிறத்திற்குத் திருத்த சொடுக்கவும் ({hex})

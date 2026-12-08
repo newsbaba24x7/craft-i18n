@@ -28,7 +28,7 @@
 	 from center  |  	 மையத்திலிருந்து  |  
 	 keeps its proportions)	 அதன் விகிதங்களைப் பராமரிக்கும்)
 	 near a selected pin to rotate  |  	 சுழற்ற தேர்ந்தெடுத்த முள் அருகில்  |  
-	 on the canvas to create one	 ஒன்றை உருவாக்க கேன்வாஸில்
+	 on the canvas to create one	 ஒன்றை உருவாக்க வரைபரப்பில்
 	 out from a highlighted edge to place its dimension  |  	 அதன் அளவீட்டை வைக்க, சிறப்பிக்கப்பட்ட விளிம்பிலிருந்து வெளியே  |  
 	 over paths to roughen their outlines  |  	 அவற்றின் வெளிரேகைகளை கரடுமுரடாக்க பாதைகளின் மேல்  |  
 	 over paths, and hold still to keep going  |  	 பாதைகளின் மேல்; தொடர அசையாமல் பிடித்திருக்கவும்  |  
@@ -60,7 +60,7 @@
 	 to sample a color	 ஒரு நிறத்தை மாதிரி எடுக்க
 	 to scale in perspective	 முன்னோக்கில் அளவிட
 	 to search every command	 எந்தக் கட்டளையையும் தேட
-	 to select an artboard  |  	 ஒரு ஆர்ட்போர்டைத் தேர்ந்தெடுக்க  |  
+	 to select an artboard  |  	 ஒரு கலைப்பலகையைத் தேர்ந்தெடுக்க  |  
 	 to select more pins  |  	 மேலும் முள்களைத் தேர்ந்தெடுக்க  |  
 	 to select more points  |  	 மேலும் புள்ளிகளைத் தேர்ந்தெடுக்க  |  
 	 to select multiple objects  |  	 பல பொருட்களைத் தேர்ந்தெடுக்க  |  
@@ -80,7 +80,7 @@
 	1 bit	1 bit
 	1 Color Job	1 வண்ண வேலை
 	1 Color Job…	1 வண்ண வேலை…
-	1 {unit} on the artboard stands for {real} {unit} in the scene.	ஆர்ட்போர்டில் உள்ள 1 {unit} என்பது காட்சியில் {real} {unit} ஐக் குறிக்கும்.
+	1 {unit} on the artboard stands for {real} {unit} in the scene.	கலைப்பலகையில் உள்ள 1 {unit} என்பது காட்சியில் {real} {unit} ஐக் குறிக்கும்.
 	16 bits/pixel	16 bits/பிக்சல்
 	16 Colors	16 நிறங்கள்
 	2 Color Job	2 வண்ண வேலை
@@ -174,7 +174,7 @@
 @msg	A browser with WebGPU or WebGL2 is required.	WebGPU அல்லது WebGL2 ஆதரவுள்ள உலாவி தேவை.
 @msg	a colour index is 0 to {_1}, not {n}	வண்ணக் குறியீடு 0 முதல் {_1} வரை இருக்கும், {n} அல்ல
 @msg	a colour is an index, #rrggbb or a preset name, not {v}	ஒரு நிறம் என்பது குறியீடு, #rrggbb அல்லது முன்னமைவுப் பெயர்; {v} அல்ல
-@msg	a document needs at least one artboard	ஓர் ஆவணத்திற்கு குறைந்தது ஒரு ஆர்ட்போர்டு தேவை
+@msg	a document needs at least one artboard	ஓர் ஆவணத்திற்கு குறைந்தது ஒரு கலைப்பலகை தேவை
 @msg	a document needs at least one layer	ஓர் ஆவணத்திற்கு குறைந்தது ஒரு அடுக்கு தேவை
 	A file dialog is open: choose there first	கோப்பு உரையாடல் பெட்டி திறந்துள்ளது: முதலில் அங்கே தேர்ந்தெடுக்கவும்
 	A File per Object	ஒரு பொருளுக்கு ஒரு கோப்பு
@@ -185,7 +185,7 @@
 @msg	a key object sits on that point	அந்தப் புள்ளியில் ஒரு முக்கியப் பொருள் உள்ளது
 	A later row takes this shortcut	பின்வரும் வரிசை இந்தக் குறுக்குவழியைப் பயன்படுத்துகிறது
 @msg	a layer couldn't be read	ஓர் அடுக்கைப் படிக்க முடியவில்லை
-	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	பழைய .ai கோப்பில் ஒரு ஆர்ட்போர்டு உள்ளது: நீங்கள் குறிக்கும் ஒவ்வொரு ஆர்ட்போர்டும் தனிக் கோப்பாகச் சேமிக்கப்படும்.
+	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	பழைய .ai கோப்பில் ஒரு கலைப்பலகை உள்ளது: நீங்கள் குறிக்கும் ஒவ்வொரு கலைப்பலகையும் தனிக் கோப்பாகச் சேமிக்கப்படும்.
 @msg	a linked image can't become a gradient mesh: embed it first	இணைக்கப்பட்ட படத்தை சாய்வு வலையாக மாற்ற முடியாது: முதலில் அதை உட்பொதிக்கவும்
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	குறைந்த மதிப்பு தீற்றை நெருக்கமாகப் பின்தொடரும்; அதிக மதிப்பு குறைவான புள்ளிகளையும் மென்மையான வளைவுகளையும் தரும்.
 @msg	a mask has more than one art block	ஒரு முகமூடியில் ஒன்றுக்கு மேற்பட்ட ஓவியத் தொகுதி உள்ளது
@@ -273,7 +273,7 @@
 	Align Stroke to Inside	தீற்றை உட்புறத்திற்கு சீரமை
 	Align Stroke to Outside	தீற்றை வெளிப்புறத்திற்கு சீரமை
 	Align Stroke:	தீற்றை சீரமை:
-	Align to Artboard	ஆர்ட்போர்டுக்கு ஏற்ப சீரமை
+	Align to Artboard	கலைப்பலகைக்கு ஏற்ப சீரமை
 	Align to Glyph Bounds	குறியெழுத்து எல்லைகளுக்கு ஏற்ப சீரமை
 	Align to Key Object	முக்கியப் பொருளுக்கு ஏற்ப சீரமை
 	Align to Page	பக்கத்திற்கு ஏற்ப சீரமை
@@ -285,7 +285,7 @@
 	All Artwork Above	மேலுள்ள அனைத்து ஓவியங்களும்
 	All colours are within the CMYK gamut	அனைத்து நிறங்களும் CMYK வரம்பிற்குள் உள்ளன
 	All in One Folder	அனைத்தும் ஒரே கோப்புறையில்
-	All on Active Artboard	செயலில் உள்ள ஆர்ட்போர்டில் அனைத்தும்
+	All on Active Artboard	செயலில் உள்ள கலைப்பலகையில் அனைத்தும்
 	All on Same Layers	ஒரே அடுக்குகளில் அனைத்தும்
 file-filter	All placeable files	வைக்கக்கூடிய அனைத்துக் கோப்புகளும்
 	All printer's marks	அனைத்து அச்சுப்பொறி குறிகளும்
@@ -375,17 +375,15 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Art Brush Options	ஓவியத் தூரிகை விருப்பங்கள்
 	Art Optimized	ஓவியத்திற்கு உகந்தது
 	Art using a deleted global swatch keeps its colour.	நீக்கப்பட்ட பொது வண்ண மாதிரியைப் பயன்படுத்தும் ஓவியம் அதன் நிறத்தைத் தக்கவைக்கும்.
-	Artboard	ஆர்ட்போர்டு
-	Artboard Options	ஆர்ட்போர்டு விருப்பங்கள்
-	Artboard Options…	ஆர்ட்போர்டு விருப்பங்கள்…
-	Artboard or Item Name	ஆர்ட்போர்டு அல்லது உருப்படியின் பெயர்
-	Artboard Tool	ஆர்ட்போர்டு கருவி
-@msg	artboard {0} does not exist	ஆர்ட்போர்டு {0} இல்லை
-	Artboard {number}	ஆர்ட்போர்டு {number}
-	Artboard {n} of {total}	ஆர்ட்போர்டு {n} / {total}
-	Artboard:	ஆர்ட்போர்டு:
-	Artboards	ஆர்ட்போர்டுகள்
-	Artboards: {n}	ஆர்ட்போர்டுகள்: {n}
+	Artboard Options	கலைப்பலகை விருப்பங்கள்
+	Artboard Options…	கலைப்பலகை விருப்பங்கள்…
+	Artboard or Item Name	கலைப்பலகை அல்லது உருப்படியின் பெயர்
+	Artboard Tool	கலைப்பலகைக் கருவி
+@msg	artboard {0} does not exist	கலைப்பலகை {0} இல்லை
+	Artboard {number}	கலைப்பலகை {number}
+	Artboard {n} of {total}	கலைப்பலகை {n} / {total}
+	Artboard:	கலைப்பலகை:
+	Artboards: {n}	கலைப்பலகைகள்: {n}
 	Artwork Colors	ஓவிய நிறங்கள்
 	As Multiple Assets	பல சொத்துகளாக
 	As Single Asset	ஒரே சொத்தாக
@@ -396,7 +394,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Asset Export Settings	சொத்து ஏற்றுமதி அமைப்புகள்
 	Assets	சொத்துகள்
 	Assign:	ஒதுக்கு:
-@msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	இந்த அளவில் வரைபடம் {w} × {h} pt; கேன்வாஸ் தாங்குவதை விட பெரியது: சிறிய அளவைத் தேர்ந்தெடுக்கவும் அல்லது ஆர்ட்போர்டுக்கு ஏற்ப பொருத்தவும்
+@msg	at this scale the drawing is {w} × {h} pt, more than the canvas holds: choose a smaller scale or fit it to the artboard	இந்த அளவில் வரைபடம் {w} × {h} pt; வரைபரப்பு தாங்குவதை விட பெரியது: சிறிய அளவைத் தேர்ந்தெடுக்கவும் அல்லது கலைப்பலகைக்கு ஏற்ப பொருத்தவும்
 	Attach to Active Plane	செயலில் உள்ள தளத்தில் இணை
 	Attributes	பண்புக்கூறுகள்
 	Author Title:	ஆசிரியர் பதவி:
@@ -406,7 +404,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Auto Size New Area Type	புதிய பரப்பு உரையைத் தானியங்கு அளவாக்கு
 	Auto Spell Check	தானியங்கு எழுத்துப்பிழை சரிபார்ப்பு
 	Auto-Collapse Iconic Panels	சின்னப் பலகங்களைத் தானாகச் சுருக்கு
-	Auto-Rotate (turn the paper to each artboard)	தானாகச் சுழற்று (ஒவ்வொரு ஆர்ட்போர்டுக்கும் காகிதத்தைத் திருப்பு)
+	Auto-Rotate (turn the paper to each artboard)	தானாகச் சுழற்று (ஒவ்வொரு கலைப்பலகைக்கும் காகிதத்தைத் திருப்பு)
 	Automatic flatness	தானியங்கு தட்டைத்தன்மை
 	Automatically Save Recovery Data	மீட்பு தரவை தானாகச் சேமி
 @msg	automation filesystem access is not granted: read authority is absent: {path}	தானியக்கத்திற்கு கோப்பு முறைமை அணுகல் வழங்கப்படவில்லை: படிக்கும் அனுமதி இல்லை: {path}
@@ -527,7 +525,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Business Card 3.5 × 2 in	வணிக அட்டை 3.5 × 2 அங்குலம்
 	Business Card 85 × 55 mm	வணிக அட்டை 85 × 55 mm
 	Butt Cap	மழுங்கிய முனை
-	By Artboard or Item	ஆர்ட்போர்டு அல்லது உருப்படி வாரியாக
+	By Artboard or Item	கலைப்பலகை அல்லது உருப்படி வாரியாக
 	By Format	வடிவம் வாரியாக
 	By Item, Then Format	உருப்படி, பிறகு வடிவம் வாரியாக
 	By Layer	அடுக்கு வாரியாக
@@ -552,17 +550,18 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 @msg	cannot distort a zero-size bounding box	பூஜ்ஜிய அளவு எல்லைப்பெட்டியை சிதைக்க முடியாது
 @msg	cannot read PDF: {0}	PDF ஐப் படிக்க முடியவில்லை: {0}
 @msg	cannot split an open path at its end point	திறந்த பாதையை அதன் முடிவுப் புள்ளியில் பிரிக்க முடியாது
-	Canvas Color	கேன்வாஸ் நிறம்
+	Canvas	வரைபரப்பு
+	Canvas Color	வரைபரப்பு நிறம்
 	Cap	முனை
 3d	Cap	மூடி
 	Cap Height	பெரிய எழுத்து உயரம்
 	Cap:	முனை:
 	Capture Data Set	தரவுத் தொகுப்பைப் பிடி
 	Center Artwork	ஓவியத்தை மையப்படுத்து
-	Center on Artboard	ஆர்ட்போர்டில் மையப்படுத்து
+	Center on Artboard	கலைப்பலகையில் மையப்படுத்து
 	Center-Justified Tab	மையம் சீரமைக்கப்பட்ட தாவல்
 	Change Screen Mode (F)	திரைப் பயன்முறையை மாற்று (F)
-	Change to Artboard Rulers	ஆர்ட்போர்டு அளவுகோல்களுக்கு மாற்று
+	Change to Artboard Rulers	கலைப்பலகை அளவுகோல்களுக்கு மாற்று
 	Change to Global Rulers	பொது அளவுகோல்களுக்கு மாற்று
 	Change to Left-to-Right Layout	இடமிருந்து வலமாக அமைப்புக்கு மாற்று
 	Change to Right-to-Left Layout	வலமிருந்து இடமாக அமைப்புக்கு மாற்று
@@ -584,7 +583,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Character Style Options	எழுத்து பாணி விருப்பங்கள்
 	Character:	எழுத்து:
 @msg	check a layer to export	ஏற்றுமதி செய்ய ஓர் அடுக்கைக் குறிக்கவும்
-	Check an artboard to save.	சேமிக்க ஓர் ஆர்ட்போர்டைக் குறிக்கவும்.
+	Check an artboard to save.	சேமிக்க ஒரு கலைப்பலகையைக் குறிக்கவும்.
 @msg	check an asset to export	ஏற்றுமதி செய்ய ஒரு சொத்தைக் குறிக்கவும்
 	Check Links	இணைப்புகளைச் சரிபார்
 	Check Script	ஸ்கிரிப்டைச் சரிபார்
@@ -635,7 +634,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Clip Complex Regions	சிக்கலான பகுதிகளைக் வெட்டு
 	Clip Group	வெட்டுக் குழு
 	Clip to Art	ஓவியத்திற்கு வெட்டு
-	Clip to Artboard	ஆர்ட்போர்டுக்கு வெட்டு
+	Clip to Artboard	கலைப்பலகைக்கு வெட்டு
 	Clip to Bounding Box	எல்லைப்பெட்டிக்கு வெட்டு
 	Clipboard as PDF	கிளிப்போர்டு PDF ஆக
 	Clipboard as PNG	கிளிப்போர்டு PNG ஆக
@@ -760,8 +759,8 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Convert Selected Anchor Points to Smooth	தேர்ந்த நங்கூரப் புள்ளிகளை மென்மையாக மாற்று
 	Convert text to outlines	உரையை வெளிரேகைகளாக மாற்று
 	Convert To Area Type	பரப்பு உரையாக மாற்று
-	Convert to Artboards	ஆர்ட்போர்டுகளாக மாற்று
-@msg	Convert to Artboards: selection has no area	ஆர்ட்போர்டுகளாக மாற்று: தேர்வுக்கு பரப்பு இல்லை
+	Convert to Artboards	கலைப்பலகைகளாக மாற்று
+@msg	Convert to Artboards: selection has no area	கலைப்பலகைகளாக மாற்று: தேர்வுக்கு பரப்பு இல்லை
 	Convert to CMYK	CMYK ஆக மாற்று
 	Convert to destination	இலக்குக்கு மாற்று
 	Convert to destination (preserve numbers)	இலக்குக்கு மாற்று (எண்களைப் பாதுகாக்க)
@@ -781,7 +780,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Copy All Objects	அனைத்துப் பொருட்களையும் நகலெடு
 	Copy All Styles	அனைத்து பாணிகளையும் நகலெடு
 	Copy Appearance	தோற்றத்தை நகலெடு
-	Copy Artboard	ஆர்ட்போர்டை நகலெடு
+	Copy Artboard	கலைப்பலகையை நகலெடு
 	Copy Color Value (Hex)	நிற மதிப்பை நகலெடு (Hex)
 	Copy Fonts Used in the Document	ஆவணத்தில் பயன்படுத்திய எழுத்துருக்களை நகலெடு
 	Copy Guide	வழிகாட்டியை நகலெடு
@@ -823,7 +822,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Create Dimension	அளவீடு உருவாக்கு
 	Create Document	ஆவணம் உருவாக்கு
 	Create from Guides	வழிகாட்டிகளிலிருந்து உருவாக்கு
-@msg	Create from Guides: the document has no artboard	வழிகாட்டிகளிலிருந்து உருவாக்கு: ஆவணத்தில் ஆர்ட்போர்டு இல்லை
+@msg	Create from Guides: the document has no artboard	வழிகாட்டிகளிலிருந்து உருவாக்கு: ஆவணத்தில் கலைப்பலகை இல்லை
 @msg	Create from Guides: the guides make more than {MAX_PIECES} slices	வழிகாட்டிகளிலிருந்து உருவாக்கு: வழிகாட்டிகள் {MAX_PIECES} க்கும் மேற்பட்ட துண்டுகளை உருவாக்குகின்றன
 	Create from Selection	தேர்விலிருந்து உருவாக்கு
 @msg	Create from Selection: the selection has no area	தேர்விலிருந்து உருவாக்கு: தேர்வுக்கு பரப்பு இல்லை
@@ -865,9 +864,9 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Current Colors	தற்போதைய நிறங்கள்
 	Current Colors ({total})	தற்போதைய நிறங்கள் ({total})
 	Current Symbol	தற்போதைய குறியீடு
-	Curvature Tool	வளைவு கருவி
+	Curvature Tool	வளைவுத்தன்மைக் கருவி
 	Custom Scale	தனிப்பயன் அளவு
-	Cut Artboard	ஆர்ட்போர்டை வெட்டு
+	Cut Artboard	கலைப்பலகையை வெட்டு
 	Cut Path	பாதையை வெட்டு
 	Cut Path at Selected Anchor Points	தேர்ந்த நங்கூரப் புள்ளிகளில் பாதையை வெட்டு
 	Cutout	வெட்டுருவம்
@@ -907,13 +906,13 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Delete Anchor Point	நங்கூரப் புள்ளியை நீக்கு
 	Delete Anchor Point Tool	நங்கூரப் புள்ளி நீக்கும் கருவி
 	Delete Anchor Points	நங்கூரப் புள்ளிகளை நீக்கு
-	Delete Artboard	ஆர்ட்போர்டை நீக்கு
-	Delete Artboards	ஆர்ட்போர்டுகளை நீக்கு
+	Delete Artboard	கலைப்பலகையை நீக்கு
+	Delete Artboards	கலைப்பலகைகளை நீக்கு
 	Delete Character Style	எழுத்து பாணியை நீக்கு
 	Delete Data Set	தரவுத் தொகுப்பை நீக்கு
 	Delete Data Sets	தரவுத் தொகுப்புகளை நீக்கு
 	Delete Design	வடிவமைப்பை நீக்கு
-	Delete Empty Artboards	காலியான ஆர்ட்போர்டுகளை நீக்கு
+	Delete Empty Artboards	காலியான கலைப்பலகைகளை நீக்கு
 	Delete Export Preset	ஏற்றுமதி முன்னமைவை நீக்கு
 	Delete Freeform Point	கட்டற்ற புள்ளியை நீக்கு
 	Delete Graphic Style	வரைகலை பாணியை நீக்கு
@@ -974,10 +973,10 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Dim Copies to:	நகல்களை இதற்கு மங்கலாக்கு:
 	Dim Images to:	படங்களை இதற்கு மங்கலாக்கு:
 	Dimension	அளவீடு
-@msg	Dimension point is outside the canvas	அளவீட்டுப் புள்ளி கேன்வாஸுக்கு வெளியே உள்ளது
+@msg	Dimension point is outside the canvas	அளவீட்டுப் புள்ளி வரைபரப்புக்கு வெளியே உள்ளது
 @msg	Dimension size is outside its supported range	அளவீட்டின் அளவு ஆதரிக்கப்படும் வரம்புக்கு வெளியே உள்ளது
-	Dimension Tool	அளவீட்டுக் கருவி
-	Dimension Tool Options	அளவீட்டுக் கருவி விருப்பங்கள்
+	Dimension Tool	பரிமாணக் கருவி
+	Dimension Tool Options	பரிமாணக் கருவி விருப்பங்கள்
 	Direct Selection	நேரடித் தேர்வு
 @msg	direct-select anchor points to cut at (not the end points of open paths)	வெட்ட வேண்டிய நங்கூரப் புள்ளிகளை நேரடித் தேர்வால் தேர்ந்தெடுக்கவும் (திறந்த பாதைகளின் முனைப் புள்ளிகள் அல்ல)
 	Direction Handles	திசைக் கைப்பிடிகள்
@@ -1086,8 +1085,8 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Drop	விடு
 	Duotone Gradients	இருவண்ண சாய்வுகள்
 	Duplicate and Offset 10 pt	நகலெடுத்து 10 pt ஈடுசெய்
-	Duplicate Artboard	ஆர்ட்போர்டை நகலெடு
-	Duplicate Artboards	ஆர்ட்போர்டுகளை நகலெடு
+	Duplicate Artboard	கலைப்பலகையை நகலெடு
+	Duplicate Artboards	கலைப்பலகைகளை நகலெடு
 	Duplicate Brush	தூரிகையை நகலெடு
 	Duplicate Character Style	எழுத்து பாணியை நகலெடு
 	Duplicate Effect	விளைவை நகலெடு
@@ -1114,7 +1113,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	East Asian Type	கிழக்கு ஆசிய உரை
 	Edge Fidelity	விளிம்பு துல்லியம்
 	Edge Thickness	விளிம்பு தடிமன்
-	Edit Artboards	ஆர்ட்போர்டுகளைத் திருத்து
+	Edit Artboards	கலைப்பலகைகளைத் திருத்து
 	Edit Clipping Path	வெட்டி எடுத்தல் பாதையைத் திருத்து
 	Edit Color Group	வண்ணக் குழுவைத் திருத்து
 	Edit Colors	நிறங்களைத் திருத்து
@@ -1232,7 +1231,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Expand Envelope	உறையை விரிவாக்கு
 	Expand Gradient Mesh	சாய்வு வலையை விரிவாக்கு
 	Expand Gradient To	சாய்வை இதற்கு விரிவாக்கு
-	Expand Image Trace	படக் கண்டறிதலை விரிவாக்கு
+	Expand Image Trace	படத் தடமறிதலை விரிவாக்கு
 	Expand Layers Panel Rows	அடுக்குகள் பலக வரிசைகளை விரிவாக்கு
 	Expand Live Paint	நேரடி வண்ணத்தை விரிவாக்கு
 	Expand Options	விரிவாக்க விருப்பங்கள்
@@ -1248,7 +1247,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Expand…	விரிவாக்கு…
 	Export All…	அனைத்தையும் ஏற்றுமதி செய்…
 	Export and Clipboard Transparency Flattener Settings	ஏற்றுமதி மற்றும் கிளிப்போர்டு வெளிப்படைத்தன்மை தட்டையாக்கி அமைப்புகள்
-	Export Artboard	ஆர்ட்போர்டை ஏற்றுமதி செய்
+	Export Artboard	கலைப்பலகையை ஏற்றுமதி செய்
 	Export As PNG…	PNG ஆக ஏற்றுமதி செய்…
 	Export As SVG…	SVG ஆக ஏற்றுமதி செய்…
 	Export Asset	சொத்தை ஏற்றுமதி செய்
@@ -1333,6 +1332,10 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Film & Video	திரைப்படம் & வீடியோ
 	Film Grain…	திரைப்பட  தானியம்…
 	Filter Layers Panel Rows	அடுக்குகள் பலக வரிசைகளை வடிகட்டு
+	Find	கண்டுபிடி
+	Find and Replace	கண்டுபிடித்து மாற்று
+	Find Next	அடுத்ததைக் கண்டுபிடி
+	Find:	கண்டுபிடி:
 	Find and Replace…	கண்டுபிடித்து மாற்று…
 	Find Font	எழுத்துருவைக் கண்டுபிடி
 	Find Font Files	எழுத்துரு கோப்புகளைக் கண்டுபிடி
@@ -1343,7 +1346,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Find Linked Files	இணைக்கப்பட்ட கோப்புகளைக் கண்டுபிடி
 	Find Linked Files in Folder…	கோப்புறையில் இணைக்கப்பட்ட கோப்புகளைக் கண்டுபிடி…
 	Find Objects	பொருட்களைக் கண்டுபிடி
-	First Artboard	முதல் ஆர்ட்போர்டு
+	First Artboard	முதல் கலைப்பலகை
 	First Baseline	முதல் அடிக்கோடு
 @msg	First measured segment no longer exists	முதல் அளவிடப்பட்ட பகுதி இனி இல்லை
 	First Page	முதல் பக்கம்
@@ -1352,7 +1355,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Fish…	மீன்…
 	Fit All	அனைத்தையும் பொருத்து
 	Fit All in Window	சாளரத்தில் அனைத்தையும் பொருத்து
-	Fit Artboard in Window	சாளரத்தில் ஆர்ட்போர்டைப் பொருத்து
+	Fit Artboard in Window	சாளரத்தில் கலைப்பலகையைப் பொருத்து
 	Fit dashes to corners and ends	துண்டுகளை மூலைகளுக்கும் முனைகளுக்கும் பொருத்து
 	Fit Headline	தலைப்பைப் பொருத்து
 	Fit in Window	சாளரத்தில் பொருத்து
@@ -1460,7 +1463,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Glowing Edges…	ஒளிரும் ஓரங்கள்…
 	Glyph Scaling:	குறியெழுத்து அளவாக்கம்:
 	glyph {id}	குறியெழுத்து {id}
-	Go to Artboard	ஆர்ட்போர்டுக்குச் செல்
+	Go to Artboard	கலைப்பலகைக்குச் செல்
 	Go to Conflict	முரண்பாட்டுக்குச் செல்
 	Go To Link	இணைப்புக்குச் செல்
 	GPL palettes keep solid colours only, as RGB.	GPL தட்டுகள் திட நிறங்களை மட்டுமே RGB ஆக வைத்திருக்கும்.
@@ -1538,7 +1541,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Hexagon (open)	அறுகோணம் (திறந்த)
 	Hidden Layer	மறைக்கப்பட்ட அடுக்கு
 	Hidden Objects:	மறைக்கப்பட்ட பொருட்கள்:
-	Hide Artboards	ஆர்ட்போர்டுகளை மறை
+	Hide Artboards	கலைப்பலகைகளை மறை
 	Hide Bar	பட்டையை மறை
 	Hide Bounding Box	எல்லைப்பெட்டியை மறை
 	Hide Code	குறியீட்டை மறை
@@ -1603,7 +1606,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	ICF Top/Right	ICF மேல்/வலது
 	Identify Objects By	பொருட்களை இதன் மூலம் அடையாளம் காண்
 	If a drawing tablet's pen doesn't draw, choose an X11 (XWayland) option.	வரைதல் டேப்லெட்டின் பேனா வரையவில்லை என்றால், X11 (XWayland) விருப்பத்தைத் தேர்ந்தெடுக்கவும்.
-	Ignore Artboards (all the art as one page)	ஆர்ட்போர்டுகளைப் புறக்கணி (அனைத்து ஓவியங்களும் ஒரே பக்கமாக)
+	Ignore Artboards (all the art as one page)	கலைப்பலகைகளைப் புறக்கணி (அனைத்து ஓவியங்களும் ஒரே பக்கமாக)
 	Ignore Color	நிறத்தைப் புறக்கணி
 	Ignore White	வெள்ளையைப் புறக்கணி
 @msg	image '{key}' has no pixels and was left out	படம் '{key}' இல் பிக்சல்கள் இல்லை, அது விடப்பட்டது
@@ -1611,12 +1614,12 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Image Info	படத் தகவல்
 @msg	image is empty	படம் காலியாக உள்ளது
 	Image Map:	பட வரைபடம்:
-	Image Trace	படக் கண்டறிதல்
-	Image Trace (Make and Expand)	படக் கண்டறிதல் (உருவாக்கி விரிவாக்கு)
-	Image Trace Presets	படக் கண்டறிதல் முன்னமைவுகள்
-	Image Trace View	படக் கண்டறிதல் காட்சி
-@msg	Image Trace: the traced image is missing	படக் கண்டறிதல்: கண்டறியப்பட்ட படம் இல்லை
-	Image Tracing	படக் கண்டறிதல் பொருள்
+	Image Trace	படத் தடமறிதல்
+	Image Trace (Make and Expand)	படத் தடமறிதல் (உருவாக்கி விரிவாக்கு)
+	Image Trace Presets	படத் தடமறிதல் முன்னமைவுகள்
+	Image Trace View	படத் தடமறிதல் காட்சி
+@msg	Image Trace: the traced image is missing	படத் தடமறிதல்: தடமறியப்பட்ட படம் இல்லை
+	Image Tracing	படத் தடமறிதல் பொருள்
 @msg	image would be too large; lower the resolution	படம் மிகப் பெரியதாக இருக்கும்; தெளிவுத்திறனைக் குறைக்கவும்
 	Image:	படம்:
 	Images Only	படங்கள் மட்டும்
@@ -1715,7 +1718,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 @msg	it decompresses to more than {_1} MB	விரிவடைந்தால் {_1} MB க்கு மேல் ஆகும்
 @msg	it ends inside a layer	அது ஓர் அடுக்கிற்குள் முடிகிறது
 @msg	it has art outside its layers	அதன் அடுக்குகளுக்கு வெளியே ஓவியங்கள் உள்ளன
-@msg	it has more than one artboard	அதில் ஒன்றுக்கு மேற்பட்ட ஆர்ட்போர்டுகள் உள்ளன
+@msg	it has more than one artboard	அதில் ஒன்றுக்கு மேற்பட்ட கலைப்பலகைகள் உள்ளன
 @msg	it has more than {MAX_NODES} objects	அதில் {MAX_NODES} க்கு மேற்பட்ட பொருட்கள் உள்ளன
 @msg	it has no layers	அதில் அடுக்குகள் இல்லை
 @msg	it has no page	அதில் பக்கம் இல்லை
@@ -1726,7 +1729,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை VectorCraft இன் PostScript படிப்பான் அறியாது
 @msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை VectorCraft இன் PostScript படிப்பான் அறியாது, {procs} இல்
 @msg	its editing data doesn't say where its art is	அதன் திருத்தத் தரவு அதன் ஓவியம் எங்குள்ளது என்று சொல்லவில்லை
-@msg	its editing data doesn't say where its artboard is	அதன் திருத்தத் தரவு அதன் ஆர்ட்போர்டு எங்குள்ளது என்று சொல்லவில்லை
+@msg	its editing data doesn't say where its artboard is	அதன் திருத்தத் தரவு அதன் கலைப்பலகை எங்குள்ளது என்று சொல்லவில்லை
 @msg	its editing data has no layers	அதன் திருத்தத் தரவில் அடுக்குகள் இல்லை
 @msg	its editing data is damaged	அதன் திருத்தத் தரவு சேதமடைந்துள்ளது
 @msg	its editing data is for a different page	அதன் திருத்தத் தரவு வேறு பக்கத்திற்கானது
@@ -1793,7 +1796,7 @@ mark-style	Japanese	ஜப்பானிய
 	Large Thumbnails	பெரிய சிறுபடங்கள்
 @msg	larger than 256 MB	256 MB ஐ விடப் பெரியது
 	Largest:	பெரியது:
-	Last Artboard	கடைசி ஆர்ட்போர்டு
+	Last Artboard	கடைசிக் கலைப்பலகை
 	Last Effect: {name}	கடைசி விளைவு: {name}
 	Last Effect: {}	கடைசி விளைவு: {}
 	Last Effect…	கடைசி விளைவு…
@@ -1871,7 +1874,7 @@ lighting	Light	ஒளி
 	Linked File	இணைக்கப்பட்ட கோப்பு
 	Linked File Not Found	இணைக்கப்பட்ட கோப்பு கிடைக்கவில்லை
 	Linked Files	இணைக்கப்பட்ட கோப்புகள்
-@msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	கோப்புகள் கண்டறியப்படும் வரை இணைக்கப்பட்ட படங்கள் கோப்பில் சேமிக்கப்பட்ட குறைந்த தெளிவுத்திறன் முன்காட்சியைக் காட்டும்: இணைப்புகள் பலகத்தில் அவற்றை மீண்டும் இணைக்கவும்
+@msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	கோப்புகள் கண்டுபிடிக்கப்படும் வரை இணைக்கப்பட்ட படங்கள் கோப்பில் சேமிக்கப்பட்ட குறைந்த தெளிவுத்திறன் முன்காட்சியைக் காட்டும்: இணைப்புகள் பலகத்தில் அவற்றை மீண்டும் இணைக்கவும்
 	Linux Display Server	Linux காட்சி சேவையகம்
 	Liquify	திரவமாக்கு
 	List Data Sets	தரவுத் தொகுப்புகளைப் பட்டியலிடு
@@ -1908,7 +1911,7 @@ lighting	Light	ஒளி
 @msg	Loading VectorCraft…	VectorCraft ஏற்றப்படுகிறது…
 	Loads native code	சொந்தக் குறியீட்டை ஏற்றுகிறது
 	Local Libraries	உள்ளூர் நூலகங்கள்
-	Locate Object	பொருளைக் கண்டறி
+	Locate Object	பொருளின் இருப்பிடத்தைக் கண்டறி
 	Lock (⌘2)	பூட்டு (⌘2)
 	Lock Grid	கட்டத்தைப் பூட்டு
 	Lock Others	மற்றவற்றைப் பூட்டு
@@ -2045,9 +2048,9 @@ lighting	Light	ஒளி
 	Move All Objects	அனைத்துப் பொருட்களையும் நகர்த்து
 	Move Anchors	நங்கூரங்களை நகர்த்து
 	Move Appearance	தோற்றத்தை நகர்த்து
-	Move Artboard	ஆர்ட்போர்டை நகர்த்து
-	Move Artboard Up/Down	ஆர்ட்போர்டை மேல்/கீழ் நகர்த்து
-	Move Artwork with Artboard	ஆர்ட்போர்டுடன் ஓவியத்தை நகர்த்து
+	Move Artboard	கலைப்பலகையை நகர்த்து
+	Move Artboard Up/Down	கலைப்பலகையை மேல்/கீழ் நகர்த்து
+	Move Artwork with Artboard	கலைப்பலகையுடன் ஓவியத்தை நகர்த்து
 	Move Direction Handle	திசைக் கைப்பிடியை நகர்த்து
 	Move Effect	விளைவை நகர்த்து
 	Move Envelope Mesh Point	உறை வலைப் புள்ளியை நகர்த்து
@@ -2057,7 +2060,7 @@ lighting	Light	ஒளி
 	Move Guide to Layer	வழிகாட்டியை அடுக்குக்கு நகர்த்து
 	Move in Perspective	முன்னோக்கில் நகர்த்து
 	Move Library Item to Group	நூலக உருப்படியைக் குழுவிற்கு நகர்த்து
-	Move Locked and Hidden Artwork with Artboard	பூட்டப்பட்ட மற்றும் மறைக்கப்பட்ட ஓவியத்தை ஆர்ட்போர்டுடன் நகர்த்து
+	Move Locked and Hidden Artwork with Artboard	பூட்டப்பட்ட மற்றும் மறைக்கப்பட்ட ஓவியத்தைக் கலைப்பலகையுடன் நகர்த்து
 	Move Mesh Point	வலைப் புள்ளியை நகர்த்து
 	Move Plane	தளத்தை நகர்த்து
 	Move Plane and Copy Objects	தளத்தை நகர்த்தி பொருட்களை நகலெடு
@@ -2106,8 +2109,8 @@ lighting	Light	ஒளி
 	New Art Appearance	புதிய ஓவியத் தோற்றம்
 	New Art Brush from Selection	தேர்விலிருந்து புதிய ஓவியத் தூரிகை
 	New Art Has Basic Appearance	புதிய ஓவியத்தில் அடிப்படைத் தோற்றம் உள்ளது
-	New Artboard	புதிய ஆர்ட்போர்டு
-	New Artboard Options…	புதிய ஆர்ட்போர்டு விருப்பங்கள்…
+	New Artboard	புதிய கலைப்பலகை
+	New Artboard Options…	புதிய கலைப்பலகை விருப்பங்கள்…
 	New Bristle Brush	புதிய முட்கள் தூரிகை
 	New Brush…	புதிய தூரிகை…
 	New Calligraphic Brush	புதிய அழகெழுத்துத் தூரிகை
@@ -2144,7 +2147,7 @@ lighting	Light	ஒளி
 	New View	புதிய காட்சி
 	New View…	புதிய காட்சி…
 	New {kind} Style…	புதிய {kind} பாணி…
-	Next Artboard	அடுத்த ஆர்ட்போர்டு
+	Next Artboard	அடுத்த கலைப்பலகை
 	Next Data Set	அடுத்த தரவுத் தொகுப்பு
 	Next Library	அடுத்த நூலகம்
 	Next Object Above	மேலுள்ள அடுத்த பொருள்
@@ -2154,10 +2157,10 @@ lighting	Light	ஒளி
 @msg	no active perspective plane	செயலில் உள்ள முன்னோக்குத் தளம் இல்லை
 @msg	no anchor points selected	நங்கூரப் புள்ளிகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
 @msg	no app to open files here	இங்கே கோப்புகளைத் திறக்க பயன்பாடு இல்லை
-@msg	no artboard	ஆர்ட்போர்டு இல்லை
-@msg	no artboard {i} (0-based; the document has {_1})	ஆர்ட்போர்டு {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {_1} உள்ளது)
-@msg	no artboard {i} (0-based; the document has {count})	ஆர்ட்போர்டு {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {count} உள்ளது)
-@msg	no artboards named	பெயரிடப்பட்ட ஆர்ட்போர்டுகள் எதுவும் குறிப்பிடப்படவில்லை
+@msg	no artboard	கலைப்பலகை இல்லை
+@msg	no artboard {i} (0-based; the document has {_1})	கலைப்பலகை {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {_1} உள்ளது)
+@msg	no artboard {i} (0-based; the document has {count})	கலைப்பலகை {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {count} உள்ளது)
+@msg	no artboards named	பெயரிடப்பட்ட கலைப்பலகைகள் எதுவும் குறிப்பிடப்படவில்லை
 @msg	no artwork	ஓவியம் இல்லை
 	No assets	சொத்துகள் இல்லை
 	No assets yet. Collect art with Object › Collect for Export, or drag it into the Asset Export panel.	இன்னும் சொத்துகள் இல்லை. பொருள் › ஏற்றுமதிக்காக சேகரி மூலம் ஓவியங்களைச் சேகரிக்கவும், அல்லது சொத்து ஏற்றுமதி பலகத்தில் இழுக்கவும்.
@@ -2254,7 +2257,7 @@ lighting	Light	ஒளி
 	No Slices	துண்டுகள் இல்லை
 @msg	no such action	அப்படிச் செயல் இல்லை
 @msg	no such anchor	அப்படி நங்கூரப் புள்ளி இல்லை
-@msg	no such artboard	அப்படி ஆர்ட்போர்டு இல்லை
+@msg	no such artboard	அப்படி கலைப்பலகை இல்லை
 @msg	no such document	அப்படி ஆவணம் இல்லை
 @msg	no such layer or object	அப்படி அடுக்கு அல்லது பொருள் இல்லை
 @msg	no such object {0}	பொருள் {0} இல்லை
@@ -2317,7 +2320,7 @@ lighting	Light	ஒளி
 @msg	nothing selected	எதுவும் தேர்ந்தெடுக்கப்படவில்லை
 @msg	nothing to align	சீரமைக்க எதுவும் இல்லை
 @msg	nothing to distort	சிதைக்க எதுவும் இல்லை
-@msg	nothing to export: the document has no visible art (or turn on Use Artboards)	ஏற்றுமதி செய்ய எதுவும் இல்லை: ஆவணத்தில் தெரியும் ஓவியம் இல்லை (அல்லது ஆர்ட்போர்டுகளைப் பயன்படுத்து என்பதை இயக்கவும்)
+@msg	nothing to export: the document has no visible art (or turn on Use Artboards)	ஏற்றுமதி செய்ய எதுவும் இல்லை: ஆவணத்தில் தெரியும் ஓவியம் இல்லை (அல்லது கலைப்பலகைகளைப் பயன்படுத்து என்பதை இயக்கவும்)
 @msg	nothing to preview	முன்காட்சி காட்ட எதுவும் இல்லை
 	Nothing to print	அச்சிட எதுவும் இல்லை
 @msg	nothing to print	அச்சிட எதுவும் இல்லை
@@ -2329,7 +2332,7 @@ lighting	Light	ஒளி
 	Nudge	சிறு நகர்வு
 	Nudge in Perspective	முன்னோக்கில் சிறு நகர்வு
 	Number (####)	எண் (####)
-	Number of Artboards:	ஆர்ட்போர்டுகளின் எண்ணிக்கை:
+	Number of Artboards:	கலைப்பலகைகளின் எண்ணிக்கை:
 	Number of Colors:	நிறங்களின் எண்ணிக்கை:
 	Number of Decimals:	தசமங்களின் எண்ணிக்கை:
 	Number of Recent Files to Display	காட்ட வேண்டிய சமீபத்திய கோப்புகளின் எண்ணிக்கை
@@ -2377,8 +2380,8 @@ lighting	Light	ஒளி
 	On Screen	திரையில்
 	On: one locked object showing the document, updated when it changes.	இயக்கப்பட்டது: ஆவணத்தைக் காட்டும் ஒரு பூட்டப்பட்ட பொருள், அது மாறும்போது புதுப்பிக்கப்படும்.
 	One File of the Selection	தேர்வின் ஒரு கோப்பு
-	One file per artboard: <name>-<artboard>.{ext}	ஒரு ஆர்ட்போர்டுக்கு ஒரு கோப்பு: <பெயர்>-<ஆர்ட்போர்டு>.{ext}
-	One page per artboard.	ஒரு ஆர்ட்போர்டுக்கு ஒரு பக்கம்.
+	One file per artboard: <name>-<artboard>.{ext}	ஒரு கலைப்பலகைக்கு ஒரு கோப்பு: <பெயர்>-<கலைப்பலகை>.{ext}
+	One page per artboard.	ஒரு கலைப்பலகைக்கு ஒரு பக்கம்.
 	One Point	ஒரு புள்ளி
 	One Point Perspective	ஒரு புள்ளி முன்னோக்கு
 	One Point Perspective Preset 1	ஒரு புள்ளி முன்னோக்கு முன்னமைவு 1
@@ -2401,7 +2404,7 @@ lighting	Light	ஒளி
 	Open a document to navigate it.	அதில் வழிசெல்ல ஓர் ஆவணத்தைத் திறக்கவும்.
 	Open a document to preview its flattening.	அதன் தட்டையாக்கலை முன்காட்சி காண ஓர் ஆவணத்தைத் திறக்கவும்.
 	Open a document to preview its pages	அதன் பக்கங்களை முன்காட்சி காண ஓர் ஆவணத்தைத் திறக்கவும்
-	Open a document to see its artboards.	அதன் ஆர்ட்போர்டுகளைக் காண ஓர் ஆவணத்தைத் திறக்கவும்.
+	Open a document to see its artboards.	அதன் கலைப்பலகைகளைக் காண ஓர் ஆவணத்தைத் திறக்கவும்.
 	Open a document to see its graphic styles.	அதன் வரைகலை பாணிகளைக் காண ஓர் ஆவணத்தைத் திறக்கவும்.
 	Open a document to see its history.	அதன் வரலாற்றைக் காண ஓர் ஆவணத்தைத் திறக்கவும்.
 	Open a document to see its swatches.	அதன் வண்ண மாதிரிகளைக் காண ஓர் ஆவணத்தைத் திறக்கவும்.
@@ -2529,7 +2532,7 @@ imageTrace	Outline	வெளிரேகை
 	Paste in Front	முன்புறத்தில் ஒட்டு
 	Paste in Place	அதே இடத்தில் ஒட்டு
 	Paste Offset	ஒட்டும் ஈடுசெய்தல்
-	Paste on All Artboards	அனைத்து ஆர்ட்போர்டுகளிலும் ஒட்டு
+	Paste on All Artboards	அனைத்துக் கலைப்பலகைகளிலும் ஒட்டு
 	Paste Remembers Layers	ஒட்டும்போது அடுக்குகளை நினைவில் வை
 @msg	paste unavailable	ஒட்டுதல் கிடைக்கவில்லை
 	Paste without Formatting	வடிவமைப்பு இல்லாமல் ஒட்டு
@@ -2627,7 +2630,7 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 @msg	plug-in exceeded its {0}	செருகுநிரல் அதன் {0} ஐ மீறியது
 @msg	plug-in failed: {0}	செருகுநிரல் தோல்வியடைந்தது: {0}
 	Plug-in Info	செருகுநிரல் தகவல்
-@msg	plug-in manifest: {0}	செருகுநிரல் மேனிஃபெஸ்ட்: {0}
+@msg	plug-in manifest: {0}	செருகுநிரல் விவரப் பட்டியல்: {0}
 @msg	plug-in output: {0}	செருகுநிரல் வெளியீடு: {0}
 @msg	plug-in parameters: {0}	செருகுநிரல் அளவுருக்கள்: {0}
 @msg	plug-in trapped: {0}	செருகுநிரல் பிழையுடன் நின்றது: {0}
@@ -2685,7 +2688,7 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 @msg	Preview in Browser needs the desktop app (the web downloads files instead)	உலாவியில் முன்காட்சிக்கு டெஸ்க்டாப் பயன்பாடு தேவை (இணையத்தில் கோப்புகள் பதிவிறக்கப்படும்)
 	Preview Mode	முன்காட்சிப் பயன்முறை
 	Preview the document as it is now	ஆவணத்தை இப்போது உள்ளபடியே முன்காட்சி காண்
-	Previous Artboard	முந்தைய ஆர்ட்போர்டு
+	Previous Artboard	முந்தைய கலைப்பலகை
 	Previous Data Set	முந்தைய தரவுத் தொகுப்பு
 	Previous Library	முந்தைய நூலகம்
 	Primary	முதன்மை
@@ -2764,9 +2767,9 @@ gradient-kind	Radial	ஆரச்சார்ந்த
 	Real World:	உண்மை உலகு:
 	Real-time Drawing and Editing	நேரடி வரைதல் மற்றும் திருத்துதல்
 	Rearrange All	அனைத்தையும் மறுஒழுங்கமை
-	Rearrange All Artboards	அனைத்து ஆர்ட்போர்டுகளையும் மறுஒழுங்கமை
-	Rearrange All Artboards…	அனைத்து ஆர்ட்போர்டுகளையும் மறுஒழுங்கமை…
-	Rearrange Artboards	ஆர்ட்போர்டுகளை மறுஒழுங்கமை
+	Rearrange All Artboards	அனைத்துக் கலைப்பலகைகளையும் மறுஒழுங்கமை
+	Rearrange All Artboards…	அனைத்துக் கலைப்பலகைகளையும் மறுஒழுங்கமை…
+	Rearrange Artboards	கலைப்பலகைகளை மறுஒழுங்கமை
 	Recall Selection	தேர்வை மீட்டெடு
 	RECENT	சமீபத்தியவை
 	Recent File	சமீபத்திய கோப்பு
@@ -2836,7 +2839,7 @@ gradient-kind	Radial	ஆரச்சார்ந்த
 	Release Envelope	உறையை விடுவி
 	Release Guides	வழிகாட்டிகளை விடுவி
 @msg	Release Guides: no guides	வழிகாட்டிகளை விடுவி: வழிகாட்டிகள் இல்லை
-	Release Image Trace	படக் கண்டறிதலை விடுவி
+	Release Image Trace	படத் தடமறிதலை விடுவி
 	Release Intertwine	பின்னிப்பிணைப்பை விடுவி
 	Release Live Paint	நேரடி வண்ணத்தை விடுவி
 	Release Opacity Mask	ஒளிபுகாநிலை முகமூடியை விடுவி
@@ -2899,7 +2902,7 @@ diagnostics	render	காட்சியாக்கு
 	Reorder	மறுவரிசைப்படுத்து
 	Reorder Appearance	தோற்றத்தை மறுவரிசைப்படுத்து
 	Reorder Appearance Item	தோற்ற உருப்படியை மறுவரிசைப்படுத்து
-	Reorder Artboards	ஆர்ட்போர்டுகளை மறுவரிசைப்படுத்து
+	Reorder Artboards	கலைப்பலகைகளை மறுவரிசைப்படுத்து
 	Repeat Options	மீள்செய்கை விருப்பங்கள்
 	Repeat Pathfinder	வழிகாட்டியை மீண்டும் செய்
 	Repeat Tab	தாவலை மீண்டும் செய்
@@ -2951,7 +2954,7 @@ diagnostics	render	காட்சியாக்கு
 	Reshape Tool	மறுவடிவக் கருவி
 	Reshape Type Area	உரைப் பரப்பை மறுவடிவமை
 	Resize	அளவை மாற்று
-	Resize Artboard	ஆர்ட்போர்டின் அளவை மாற்று
+	Resize Artboard	கலைப்பலகையின் அளவை மாற்று
 	Resize Slice	துண்டின் அளவை மாற்று
 	Resize Type Area	உரைப் பரப்பின் அளவை மாற்று
 @msg	resolutions must be between 1 and 2400 ppi	தெளிவுத்திறன்கள் 1 முதல் 2400 ppi வரை இருக்க வேண்டும்
@@ -2962,7 +2965,7 @@ diagnostics	render	காட்சியாக்கு
 @msg	Restored {_1} recovered document(s): save them to keep them	{_1} மீட்கப்பட்ட ஆவணம்(கள்) மீட்டெடுக்கப்பட்டன: வைத்திருக்க அவற்றைச் சேமிக்கவும்
 	Restored {} recovered document(s): save them to keep them	{} மீட்கப்பட்ட ஆவணம்(கள்) மீட்டெடுக்கப்பட்டன: வைத்திருக்க அவற்றைச் சேமிக்கவும்
 	Restrict printing, editing and other tasks	அச்சிடுதல், திருத்துதல் மற்றும் பிற பணிகளைக் கட்டுப்படுத்து
-@msg	result would exceed the canvas (coordinates out of range)	முடிவு கேன்வாஸைத் தாண்டும் (ஆயத்தொலைவுகள் வரம்பிற்கு வெளியே)
+@msg	result would exceed the canvas (coordinates out of range)	முடிவு வரைபரப்பைத் தாண்டும் (ஆயத்தொலைவுகள் வரம்பிற்கு வெளியே)
 	Reverse Front to Back	முன்னிருந்து பின்னுக்குத் தலைகீழாக்கு
 	Reverse Gradient	சாய்வைத் தலைகீழாக்கு
 	Reverse Order	வரிசையைத் தலைகீழாக்கு
@@ -3039,7 +3042,7 @@ diagnostics	render	காட்சியாக்கு
 	Save Colors as Swatches	நிறங்களை வண்ண மாதிரிகளாகச் சேமி
 	Save Document	ஆவணத்தைச் சேமி
 	Save Document Info…	ஆவணத் தகவலைச் சேமி…
-	Save each artboard to a separate file	ஒவ்வொரு ஆர்ட்போர்டையும் தனிக் கோப்பாகச் சேமி
+	Save each artboard to a separate file	ஒவ்வொரு கலைப்பலகையையும் தனிக் கோப்பாகச் சேமி
 	Save Export Preset	ஏற்றுமதி முன்னமைவைச் சேமி
 	Save for Office Documents	Office ஆவணங்களுக்காகச் சேமி
 	Save for Office Documents…	Office ஆவணங்களுக்காகச் சேமி…
@@ -3135,7 +3138,7 @@ diagnostics	render	காட்சியாக்கு
 	Saving recovery data for {}	{} க்கான மீட்புத் தரவு சேமிக்கப்படுகிறது
 @msg	Saving {_1}	{_1} சேமிக்கப்படுகிறது
 	Saving {}	{} சேமிக்கப்படுகிறது
-	Scale Artwork with Artboard	ஆர்ட்போர்டுடன் ஓவியத்தை அளவிடு
+	Scale Artwork with Artboard	கலைப்பலகையுடன் ஓவியத்தை அளவிடு
 	Scale Corners	மூலைகளை அளவிடு
 	Scale Cursor Proportional to UI	இடைமுகத்திற்கு ஏற்ப சுட்டியை அளவிடு
 	Scale Design	வடிவமைப்பை அளவிடு
@@ -3148,8 +3151,8 @@ diagnostics	render	காட்சியாக்கு
 @msg	Scale ratio must be between 1:1000000 and 1000000:1	அளவு விகிதம் 1:1000000 மற்றும் 1000000:1 இடையே இருக்க வேண்டும்
 	Scale Strokes & Effects	தீற்றுகளையும் விளைவுகளையும் அளவிடு
 	Scale Tints	நிழல்களை அளவிடு
-	Scale to Fit Artboard	ஆர்ட்போர்டில் பொருந்துமாறு அளவிடு
-	Scale Tool	அளவிடும் கருவி
+	Scale to Fit Artboard	கலைப்பலகையில் பொருந்துமாறு அளவிடு
+	Scale Tool	அளவுமாற்றுக் கருவி
 	Scale…	அளவிடு…
 	Scaling:	அளவிடுதல்:
 	Scallop	அலை விளிம்பு
@@ -3200,8 +3203,8 @@ diagnostics	render	காட்சியாக்கு
 @msg	select an envelope	ஓர் உறையைத் தேர்ந்தெடுக்கவும்
 @msg	select an image	ஒரு படத்தைத் தேர்ந்தெடுக்கவும்
 	Select an image to see its Link Info.	அதன் இணைப்புத் தகவலைக் காண ஒரு படத்தைத் தேர்ந்தெடுக்கவும்.
-	Select an image to trace	கண்டறிய ஒரு படத்தைத் தேர்ந்தெடுக்கவும்
-@msg	select an Image Trace object	ஒரு படக் கண்டறிதல் பொருளைத் தேர்ந்தெடுக்கவும்
+	Select an image to trace	தடமறிய ஒரு படத்தைத் தேர்ந்தெடுக்கவும்
+@msg	select an Image Trace object	ஒரு படத் தடமறிதல் பொருளைத் தேர்ந்தெடுக்கவும்
 @msg	select an Intertwine group	ஒரு பின்னிப்பிணைப்புக் குழுவைத் தேர்ந்தெடுக்கவும்
 @msg	select an object in perspective	முன்னோக்கில் உள்ள ஒரு பொருளைத் தேர்ந்தெடுக்கவும்
 	Select Anchors	நங்கூரங்களைத் தேர்ந்தெடு
@@ -3319,7 +3322,7 @@ diagnostics	render	காட்சியாக்கு
 	Show All Swatches	அனைத்து வண்ண மாதிரிகளையும் காட்டு
 	Show and print from the Lab definition; PDF files carry it as the ink's alternate color.	Lab வரையறையிலிருந்து காட்டி அச்சிடு; PDF கோப்புகள் அதை மையின் மாற்று நிறமாகக் கொண்டிருக்கும்.
 	Show and separate through the working CMYK space, as in older documents.	பழைய ஆவணங்களைப் போல, பணி CMYK இடத்தின் வழியாகக் காட்டி பிரி.
-	Show Artboards	ஆர்ட்போர்டுகளைக் காட்டு
+	Show Artboards	கலைப்பலகைகளைக் காட்டு
 	Show axis	அச்சைக் காட்டு
 	Show Bounding Box	எல்லைப்பெட்டியைக் காட்டு
 	Show Brush Size	தூரிகை அளவைக் காட்டு
@@ -3402,7 +3405,7 @@ diagnostics	render	காட்சியாக்கு
 	Sketched Art	வரைபட ஓவியம்
 	Skew:	சாய்வு:
 	Skin Tone Ramps	தோல் நிறப் படிகள்
-	Skip Blank Artboards	வெற்று ஆர்ட்போர்டுகளைத் தவிர்
+	Skip Blank Artboards	வெற்றுக் கலைப்பலகைகளைத் தவிர்
 	Sky Gradients	வானச் சாய்வுகள்
 	Slash	சாய்கோடு
 	Slice Selection Tool	துண்டுத் தேர்வுக் கருவி
@@ -3635,7 +3638,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the art is too light for any dots	ஓவியம் எந்தப் புள்ளிகளுக்கும் மிகவும் வெளிச்சமாக உள்ளது
 @msg	the art on them differs from the page's in {_1}% of it	அவற்றின் ஓவியம் பக்கத்தின் ஓவியத்திலிருந்து அதன் {_1}% இல் வேறுபடுகிறது
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	அவற்றின் ஓவியம் பக்கத்தின் ஓவியத்திலிருந்து அதன் {_1}% இல் வேறுபடுகிறது: இருந்தாலும் அவை அதன் திருத்தத் தரவிலிருந்தே வருகின்றன
-@msg	the artboard to fit must be a positive size up to {_1} pt	பொருத்த வேண்டிய ஆர்ட்போர்டு {_1} pt வரையிலான நேர்மறை அளவாக இருக்க வேண்டும்
+@msg	the artboard to fit must be a positive size up to {_1} pt	பொருத்த வேண்டிய கலைப்பலகை {_1} pt வரையிலான நேர்மறை அளவாக இருக்க வேண்டும்
 @msg	the background worker stopped	பின்னணிச் செயலி நின்றுவிட்டது
 @msg	the blend has no spine	கலப்பில் முதுகெலும்பு இல்லை
 	The bounds of the visible art.	தெரியும் ஓவியத்தின் எல்லைகள்.
@@ -3645,8 +3648,8 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the compressed file unpacks to more than {_1} MB	அழுத்தப்பட்ட கோப்பு விரிவடைந்தால் {_1} MB க்கு மேல் ஆகும்
 	The dialog was closed before its file dialog answered	அதன் கோப்பு உரையாடல் பதிலளிப்பதற்கு முன்பே உரையாடல் பெட்டி மூடப்பட்டது
 @msg	the document has never been saved	ஆவணம் ஒருபோதும் சேமிக்கப்படவில்லை
-@msg	the document has no artboard	ஆவணத்தில் ஆர்ட்போர்டு இல்லை
-@msg	the document has no artboards	ஆவணத்தில் ஆர்ட்போர்டுகள் இல்லை
+@msg	the document has no artboard	ஆவணத்தில் கலைப்பலகை இல்லை
+@msg	the document has no artboards	ஆவணத்தில் கலைப்பலகைகள் இல்லை
 	The document has no colour swatches.	ஆவணத்தில் வண்ண மாதிரிகள் இல்லை.
 @msg	the document has no patterns	ஆவணத்தில் வடிவமாதிரிகள் இல்லை
 @msg	the document has no slices	ஆவணத்தில் துண்டுகள் இல்லை
@@ -3677,9 +3680,9 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the guide is on a hidden or locked layer	வழிகாட்டி மறைக்கப்பட்ட அல்லது பூட்டப்பட்ட அடுக்கில் உள்ளது
 @msg	the image can't be read as a texture	படத்தை அமைப்பாகப் படிக்க முடியாது
 @msg	the image has no usable size or position	படத்திற்குப் பயன்படுத்தக்கூடிய அளவோ நிலையோ இல்லை
-@msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	படம் {_1} × {_2} பிக்சல்கள், ஒரு பக்கத்தில் {LARGE_TRACE_SIDE} க்கு மேல்: அது கண்டறியப்படும், ஆனால் மெதுவாக. குறைந்த நம்பகத்தன்மை முன்னமைவு அல்லது படத்தின் சிறிய நகல் வேகமாகக் கண்டறியும்.
-@msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	படம் {width} × {height} பிக்சல்கள், படக் கண்டறிதல் ஏற்கும் அளவை ({max} மெகாபிக்சல்கள்) விட அதிகம்
-@msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	படம் {_3} × {_4} இலிருந்து குறைக்கப்பட்டு {_1} × {_2} பிக்சல்களில் கண்டறியப்பட்டது (அதிகபட்சம் {_5} மெகாபிக்சல்கள்).
+@msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	படம் {_1} × {_2} பிக்சல்கள், ஒரு பக்கத்தில் {LARGE_TRACE_SIDE} க்கு மேல்: அது தடமறியப்படும், ஆனால் மெதுவாக. குறைந்த நம்பகத்தன்மை முன்னமைவு அல்லது படத்தின் சிறிய நகல் வேகமாகத் தடமறியும்.
+@msg	the image is {width} × {height} pixels, more than Image Trace takes ({max} megapixels)	படம் {width} × {height} பிக்சல்கள், படத் தடமறிதல் ஏற்கும் அளவை ({max} மெகாபிக்சல்கள்) விட அதிகம்
+@msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	படம் {_3} × {_4} இலிருந்து குறைக்கப்பட்டு {_1} × {_2} பிக்சல்களில் தடமறியப்பட்டது (அதிகபட்சம் {_5} மெகாபிக்சல்கள்).
 @msg	the image's pixels can't be read	படத்தின் பிக்சல்களைப் படிக்க முடியவில்லை
 @msg	the image's pixels don't match its size	படத்தின் பிக்சல்கள் அதன் அளவுடன் பொருந்தவில்லை
 @msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	சாளரம் தோன்றுவதற்கு முன் VectorCraft இன் கடைசித் தொடக்கம் {name} இல் முடிந்தது, எனவே அது {summary} இல் தொடங்கியது. அந்த வரைகலைச் செயலியை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
@@ -3742,7 +3745,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	This document already has a swatch named “{name}” with another color.	இந்த ஆவணத்தில் ஏற்கனவே வேறு நிறத்துடன் “{name}” என்ற வண்ண மாதிரி உள்ளது.
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	இந்தக் கோப்பு PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்டது, அதன் திருத்தத் தரவைப் படிக்க முடியவில்லை ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	இந்தக் கோப்பின் PostScript ஐப் படிக்க முடியவில்லை ({why}): {what}
-@msg	this format holds one artboard: export several as PDF or with document.exportForScreens	இந்த வடிவம் ஒரு ஆர்ட்போர்டை மட்டுமே வைத்திருக்கும்: பலவற்றை PDF ஆகவோ document.exportForScreens மூலமாகவோ ஏற்றுமதி செய்யவும்
+@msg	this format holds one artboard: export several as PDF or with document.exportForScreens	இந்த வடிவம் ஒரு கலைப்பலகையை மட்டுமே வைத்திருக்கும்: பலவற்றை PDF ஆகவோ document.exportForScreens மூலமாகவோ ஏற்றுமதி செய்யவும்
 @msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	இது DWG வரைபடம், இதைப் படிக்க முடியாது: CAD பயன்பாட்டிலிருந்து ASCII DXF ஆகச் சேமித்து அதைத் திறக்கவும்
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	இது ஒரு PostScript கோப்பு (பழைய வடிவத்தில் அல்லது PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்ட .ai, அல்லது ஒரு EPS கோப்பு), PDF அல்ல: கோப்பு › திற மற்றும் கோப்பு › இடு ஆகியவை அதை EPS ஆகப் படிக்கும்
 @msg	this is not a PostScript file	இது ஒரு PostScript கோப்பு அல்ல
@@ -3754,7 +3757,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	This shortcut file is in a form VectorCraft can't read.	இந்தக் குறுக்குவழிக் கோப்பு VectorCraft படிக்க முடியாத வடிவில் உள்ளது.
 	This system has no screen color sampler	இந்த அமைப்பில் திரை நிற மாதிரி எடுப்பான் இல்லை
 @msg	this system has no screen color sampler	இந்த அமைப்பில் திரை நிற மாதிரி எடுப்பான் இல்லை
-@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	இந்தக் கண்டறிதல் {max} க்கு மேற்பட்ட நங்கூரப் புள்ளிகளை உருவாக்கும், ஆவணம் சீராகக் காட்டக்கூடியதை விட அதிகம்: இரைச்சலை உயர்த்தவும், பாதைகள் அல்லது நிறங்களைக் குறைக்கவும், அல்லது குறைந்த நம்பகத்தன்மை முன்னமைவைத் தேர்ந்தெடுக்கவும்
+@msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	இந்தத் தடமறிதல் {max} க்கு மேற்பட்ட நங்கூரப் புள்ளிகளை உருவாக்கும், ஆவணம் சீராகக் காட்டக்கூடியதை விட அதிகம்: இரைச்சலை உயர்த்தவும், பாதைகள் அல்லது நிறங்களைக் குறைக்கவும், அல்லது குறைந்த நம்பகத்தன்மை முன்னமைவைத் தேர்ந்தெடுக்கவும்
 	Thread Text	இணைப்பு உரை
 	Threaded Text	இணைக்கப்பட்ட உரை
 	Threads	இழைகள்
@@ -3809,11 +3812,11 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Total Width:	மொத்த அகலம்:
 	Touch Type	தொடு உரை
 	Touch Type Tool	தொடு உரைக் கருவி
-	Trace	கண்டறி
-	Trace the image with the Default preset	இயல்புநிலை முன்னமைவுடன் படத்தைக் கண்டறி
-	Tracing Presets	கண்டறிதல் முன்னமைவுகள்
-	Tracing Result	கண்டறிதல் முடிவு
-	Tracing Result with Outlines	வெளிரேகைகளுடன் கண்டறிதல் முடிவு
+	Trace	தடமறி
+	Trace the image with the Default preset	இயல்புநிலை முன்னமைவுடன் படத்தைத் தடமறி
+	Tracing Presets	தடமறிதல் முன்னமைவுகள்
+	Tracing Result	தடமறிதல் முடிவு
+	Tracing Result with Outlines	வெளிரேகைகளுடன் தடமறிதல் முடிவு
 	Trackpad Gesture to Rotate View	காட்சியைச் சுழற்ற டிராக்பேட் சைகை
 	Trademark Symbol	வணிகக் குறியீடு
 	Transform Again	மீண்டும் உருமாற்று
@@ -3860,7 +3863,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 	Turn off Data Recovery for complex documents	சிக்கலான ஆவணங்களுக்கான தரவு மீட்பை முடக்கு
 	Tweak…	சரிசெய்…
 	Twirl Rate:	சுழற்சி வேகம்:
-	Twirl Tool	சுழற்றும் கருவி
+	Twirl Tool	சுழல் கருவி
 	Twist…	முறுக்கு…
 	Two Point	இரண்டு புள்ளி
 	Two Point Perspective	இரண்டு புள்ளி முன்னோக்கு
@@ -3895,8 +3898,8 @@ diagnostics	ui	இடைமுகம்
 	Unicode (UTF-8)	Unicode (UTF-8)
 	Uniformly Scaled	சீராக அளவிடப்பட்டது
 	Unique	தனித்துவமான
-	Unite	ஒன்றிணை
-	Unite and Simplify	ஒன்றிணைத்து எளிமையாக்கு
+	Unite	ஒன்றாக்கு
+	Unite and Simplify	ஒன்றாக்கி எளிமையாக்கு
 	Units:	அலகுகள்:
 	Units: {units}	அலகுகள்: {units}
 @msg	unknown command `{0}`	அறியப்படாத கட்டளை `{0}`
@@ -3956,7 +3959,7 @@ diagnostics	ui	இடைமுகம்
 	Updated {} image(s)	{} படம்(கள்) புதுப்பிக்கப்பட்டன
 	URL:	URL:
 	Use 	பயன்படுத்து 
-	Use Artboards	ஆர்ட்போர்டுகளைப் பயன்படுத்து
+	Use Artboards	கலைப்பலகைகளைப் பயன்படுத்து
 	Use Black Point Compensation	கருப்புப் புள்ளி ஈடுசெய்தலைப் பயன்படுத்து
 	Use Compression	அழுத்தத்தைப் பயன்படுத்து
 	Use document bleed settings	ஆவணத்தின் வெட்டு விளிம்பு அமைப்புகளைப் பயன்படுத்து
@@ -4059,7 +4062,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	Vertically Scaled	செங்குத்தாக அளவிடப்பட்டது
 	Video Banner 2560×1440	வீடியோ பேனர் 2560×1440
 	Video Thumbnail 1280×720	வீடியோ சிறுபடம் 1280×720
-	View Artboard Only	ஆர்ட்போர்டை மட்டும் காட்டு
+	View Artboard Only	கலைப்பலகையை மட்டும் காட்டு
 	View Opacity Mask	ஒளிபுகாநிலை முகமூடியைக் காட்டு
 	View PDF after saving	சேமித்த பிறகு PDF ஐக் காட்டு
 	View {n}	காட்சி {n}
@@ -4146,7 +4149,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	{count} linked image(s) changed on disk. Show the new versions?	வட்டில் {count} இணைக்கப்பட்ட படம்(கள்) மாறின. புதிய பதிப்புகளைக் காட்டவா?
 	{count} linked image(s) changed since this document was saved. Show the new versions?	இந்த ஆவணம் சேமிக்கப்பட்டதிலிருந்து {count} இணைக்கப்பட்ட படம்(கள்) மாறின. புதிய பதிப்புகளைக் காட்டவா?
 	{count} more rules: Export writes every one.	மேலும் {count} விதிகள்: ஏற்றுமதி ஒவ்வொன்றையும் எழுதும்.
-	{count} of {total} artboards	{total} இல் {count} ஆர்ட்போர்டுகள்
+	{count} of {total} artboards	{total} இல் {count} கலைப்பலகைகள்
 	{count} unnamed objects left out: name them, or turn on Unnamed Objects in the panel menu.	பெயரிடப்படாத {count} பொருட்கள் விடப்பட்டன: அவற்றுக்குப் பெயரிடவும், அல்லது பலகக் மெனுவில் பெயரிடப்படாத பொருட்களை இயக்கவும்.
 @msg	{C}: no effect at index {from}	{C}: குறியீடு {from} இல் விளைவு இல்லை
 @msg	{depth}-bit PSD files in this colour mode can't be read	இந்த நிறப் பயன்முறையில் {depth}-பிட் PSD கோப்புகளைப் படிக்க முடியாது
@@ -4188,7 +4191,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 @plural	{n} stroke|{n} strokes	{n} தீற்று|{n} தீற்றுகள்
 	{pages} in all, {count} per copy	மொத்தம் {pages}, ஒரு நகலுக்கு {count}
 	{page} of {count}	{count} இல் {page}
-@msg	{path} can't be found: relink it first	{path} கண்டறிய முடியவில்லை: முதலில் அதை மீண்டும் இணைக்கவும்
+@msg	{path} can't be found: relink it first	{path} கண்டுபிடிக்க முடியவில்லை: முதலில் அதை மீண்டும் இணைக்கவும்
 @msg	{path} is not a folder	{path} ஒரு கோப்புறை அல்ல
 @msg	{path}: no file system here (pass dataBase64 to open; omit the path to get dataBase64)	{path}: இங்கே கோப்பு முறைமை இல்லை (திறக்க dataBase64 ஐக் கொடுக்கவும்; dataBase64 பெற பாதையை விடவும்)
 @msg	{path}: not a file	{path}: கோப்பு அல்ல

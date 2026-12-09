@@ -2885,3 +2885,105 @@ review-suggestion	Replacement text	மாற்றீட்டு உரை
 	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	தூசி, வருடியின் இரைச்சல் போன்ற தனித்த இருண்ட புள்ளிகளை நீக்கும். கருப்பு வெள்ளை வருடிய படங்களுக்குப் பொருந்தும் ஒரே வடிகட்டி இதுதான்.
 @plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} படம் உள்ளபடியே விடப்பட்டது (பக்கம் {p}: {why}).|{n} படங்கள் உள்ளபடியே விடப்பட்டன (பக்கம் {p}: {why}, …).
 @plural	{n} page is not a scan.|{n} pages are not scans.	{n} பக்கம் வருடிய பக்கம் அல்ல.|{n} பக்கங்கள் வருடிய பக்கங்கள் அல்ல.
+	Add a page from template {name}	{name} வார்ப்புருவிலிருந்து ஒரு பக்கத்தைச் சேர்
+	Bottom left	கீழ் இடது
+	Bottom right	கீழ் வலது
+	Hide template {name}	{name} வார்ப்புருவை மறை
+	Show template {name}	{name} வார்ப்புருவைக் காட்டு
+	Top left	மேல் இடது
+	Top right	மேல் வலது
+	About {app}	{app} பற்றி
+	Bring All to Front	அனைத்தையும் முன்னுக்குக் கொண்டுவா
+	Close Window	சாளரத்தை மூடு
+	Custom size	தனிப்பயன் அளவு
+	Hide {app}	{app} மறை
+	Last page	கடைசிப் பக்கம்
+	Opening {name}…	{name} ஐத் திறக்கிறது…
+	Quit {app}	{app} வெளியேறு
+	Show form field reminder	படிவப் புல நினைவூட்டலைக் காட்டு
+	Try again	மீண்டும் முயலவும்
+	Couldn't rename {name}: {e}	{name} ஐ மறுபெயரிட இயலவில்லை: {e}
+	Rename “{name}”	“{name}” ஐ மறுபெயரிடு
+	Renamed to {name}	{name} என மறுபெயரிடப்பட்டது
+	Save and Rename	சேமித்து மறுபெயரிடு
+	This document has unsaved changes. They are saved first, then the file is renamed.	இந்த ஆவணத்தில் சேமிக்கப்படாத மாற்றங்கள் உள்ளன. முதலில் அவை சேமிக்கப்படும், பின்னர் கோப்பு மறுபெயரிடப்படும்.
+	{name} (you)	{name} (நீங்கள்)
+	{why} ({n})	{why} ({n})
+	Compact	நெருக்கமான
+	Executive	எக்ஸிக்யூட்டிவ்
+	Paste field	புலத்தை ஒட்டு
+	Paste fields	புலங்களை ஒட்டு
+	Retry	மீண்டும் முயல்
+	Sepia	செபியா
+	Show art, trim and bleed boxes	கலைப் பெட்டி, வெட்டுப் பெட்டி, வெட்டு விளிம்புப் பெட்டிகளைக் காட்டு
+	Show/Hide	காட்டு/மறை
+	Signers	கையொப்பமிட்டவர்கள்
+	US Letter	US லெட்டர்
+	Close other tabs	பிற தாவல்களை மூடு
+	Close tabs to the right	வலப்புறத் தாவல்களை மூடு
+	Night	இரவு
+	Sending…	அனுப்புகிறது…
+	Show in Finder	Finder-இல் காட்டு
+	Paper size	காகித அளவு
+	Searching…	தேடுகிறது…
+	Image resolution	படத் தெளிவுத்திறன்
+	Line width	கோட்டு அகலம்
+	Rule	விதி
+	Snap	பொருத்து
+	{font}, {size} pt	{font}, {size} pt
+	Decimal	தசமம்
+	Degrees	பாகைகள்
+	Centimetres	சென்டிமீட்டர்
+	Grey	சாம்பல்
+	Millimetres	மில்லிமீட்டர்
+	Snap to grid	கட்டத்துடன் பொருத்து
+	A CMap maps a character code to a CID above 65535	ஒரு CMap ஓர் எழுத்துக் குறியீட்டை 65535-க்கு மேற்பட்ட CID-க்கு மாற்றுகிறது
+	A graphics state has a halftone phase (HTP)	ஒரு வரைகலை நிலையில் அரைத்தொனி இடப்பெயர்ச்சி (HTP) உள்ளது
+	A graphics state has a rendering intent that isn't a name	ஒரு வரைகலை நிலையின் காட்சியாக்க நோக்கம் ஒரு பெயர் அல்ல
+	A graphics state has a transfer function (TR)	ஒரு வரைகலை நிலையில் பரிமாற்றச் சார்பு (TR) உள்ளது
+	A graphics state has a transfer function (TR2) other than Default	ஒரு வரைகலை நிலையில் Default அல்லாத பரிமாற்றச் சார்பு (TR2) உள்ளது
+	A graphics state has the rendering intent {}, which isn't a standard one	ஒரு வரைகலை நிலையின் காட்சியாக்க நோக்கம் {}, இது தரநிலையான ஒன்று அல்ல
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	ஒரு வரைகலை நிலை {} கலப்பு முறையைப் பயன்படுத்துகிறது; ISO 32000-1 இதை வரையறுக்கவில்லை
+	A halftone has a HalftoneName	ஓர் அரைத்தொனியில் HalftoneName உள்ளது
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	ஓர் அரைத்தொனியில் பரிமாற்றச் சார்பு உள்ளது; முதன்மை அல்லாத நிறமூட்டியின் அரைத்தொனியில் மட்டுமே அது இருக்கலாம்
+	A halftone has type {}: only types 1 and 5 are allowed	ஓர் அரைத்தொனியின் வகை {}: 1, 5 ஆகிய வகைகள் மட்டுமே அனுமதிக்கப்படும்
+	A halftone's HalftoneType is missing or isn't an integer	ஓர் அரைத்தொனியின் HalftoneType இல்லை, அல்லது அது முழு எண் அல்ல
+	A name is longer than 127 bytes	ஒரு பெயர் 127 பைட்டுகளை விட நீளமானது
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	ஒரு மெய்யெண் ±3.403 × 10³⁸ வரம்புக்கு வெளியே உள்ளது, அல்லது பூஜ்ஜியம் அல்லாமல் ±1.175 × 10⁻³⁸-க்குள் உள்ளது
+	A string is longer than 32767 bytes	ஒரு சரம் 32767 பைட்டுகளை விட நீளமானது
+	Add 3D model	3D மாதிரியைச் சேர்
+	An integer is outside the 32-bit range	ஒரு முழு எண் 32-பிட் வரம்புக்கு வெளியே உள்ளது
+	Edit attachment description	இணைப்பின் விளக்கத்தைத் திருத்து
+	Esc leaves full screen	Esc அழுத்தினால் முழுத்திரையிலிருந்து வெளியேறும்
+	Full screen fills the screen with one page at a time	முழுத்திரை ஒரு நேரத்தில் ஒரு பக்கத்தைத் திரை முழுவதும் காட்டும்
+	Import bookmarks	புத்தகக்குறிகளை இறக்குமதி செய்
+	locked field	பூட்டிய புலம்
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	மேனிலைத் தரவு ஸ்ட்ரீம் {object}, பெயர்வெளி {namespace} ஐ {prefix} முன்னொட்டுடன் அல்லாமல் {written} முன்னொட்டுடன் எழுதுகிறது
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	மேனிலைத் தரவு ஸ்ட்ரீம் {object}, பெயர்வெளி {namespace} ஐ {prefix} முன்னொட்டுடன் அல்லாமல், முன்னொட்டு இல்லாமல் எழுதுகிறது
+	No printers match.	எந்த அச்சுப்பொறியும் பொருந்தவில்லை.
+	Page {} has a boundary smaller than 3 or larger than 14400 units	பக்கம் {} இன் எல்லை 3 அலகுகளை விடச் சிறியது அல்லது 14400 அலகுகளை விடப் பெரியது
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	பக்கம் {} இல் வெளிப்படைத்தன்மை உள்ளது, ஆனால் சாதனம் சாராத கலப்பு நிறவெளியோ PDF/A வெளியீட்டு நோக்கமோ இல்லை
+	Prepare grouped text	குழுவாக்கிய உரையைத் தயார்செய்
+	Search printers	அச்சுப்பொறிகளைத் தேடு
+	Separation colour spaces named {} differ in their alternate space or tint transform	{} எனப் பெயரிடப்பட்ட Separation நிறவெளிகள் அவற்றின் மாற்று நிறவெளியிலோ சாயல் மாற்றத்திலோ வேறுபடுகின்றன
+	Skip	தவிர்
+	Some content could not be read for device colour	சாதன நிறத்துக்காகச் சில உள்ளடக்கத்தைப் படிக்க இயலவில்லை
+	Tesseract	Tesseract
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	கோப்பு %PDF-1.0 முதல் %PDF-1.7 வரையிலான தலைப்பு வரியுடன் தொடங்கவில்லை
+	The file header isn't followed by a comment of four bytes above 127	கோப்புத் தலைப்பைத் தொடர்ந்து, 127-க்கு மேற்பட்ட நான்கு பைட்டுகள் கொண்ட குறிப்புரை இல்லை
+	The file identifier (ID) in the trailer isn't two non-empty strings	இறுதிப்பகுதியில் உள்ள கோப்பு அடையாளங்காட்டி (ID) காலியில்லாத இரண்டு சரங்களாக இல்லை
+	The halftone for the colorant {} has no transfer function	{} நிறமூட்டிக்கான அரைத்தொனியில் பரிமாற்றச் சார்பு இல்லை
+	the range selects more than {limit} pages	வரம்பு {limit} பக்கங்களுக்கு மேல் தேர்ந்தெடுக்கிறது
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	ஒரு DeviceN நிறவெளியின் தனி நிறம் {} அதன் Colorants அகராதியில் இல்லை
+	The trailer has no file identifier (ID)	இறுதிப்பகுதியில் கோப்பு அடையாளங்காட்டி (ID) இல்லை
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டக் கொள்கலனில் rdf:Bag இல்லை
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டக் கொள்கலனில் ஒரு rdf:Bag அல்லாமல் {found} உள்ளது
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டம் {schema}, {item} ஐ வெற்று {entry} உள்ளீட்டுடன் விவரிக்கிறது
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டம் {schema}, {item} ஐ {entry} உள்ளீடு இல்லாமல் விவரிக்கிறது
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டம் {schema} இல் வெற்று {entry} உள்ளீடு உள்ளது
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP நீட்டிப்புத் திட்டம் {schema} இல் {entry} உள்ளீடு இல்லை
+	The XMP property {property} in metadata stream {object} should have the value type {type}	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் உள்ள XMP பண்பு {property} க்கு {type} மதிப்பு வகை இருக்க வேண்டும்
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	மேனிலைத் தரவு ஸ்ட்ரீம் {object} இல் {written} என எழுதப்பட்ட XMP பண்பு {property} க்கு {type} மதிப்பு வகை இருக்க வேண்டும்
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	இந்தக் கையொப்பத்தில் சான்றளிப்பு அனுமதிகள் உள்ளன, ஆனால் ஆவணம் இதைத் தன் சான்றளிப்பாகக் குறிப்பிடவில்லை. எனவே இது ஒப்புதல் கையொப்பமாகச் சரிபார்க்கப்படுகிறது.
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	தகவல் மையத் திரையைப் போல, Ctrl+L (macOS-இல் ⌘L) மட்டுமே முழுத்திரையிலிருந்து வெளியேற இதை அணைக்கவும்.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	தொடர்ச்சியான ஸ்க்ரோலிங் போன்ற பக்கக் காட்சியை முழுத்திரையிலும் வைத்திருக்க இதை அணைக்கவும்.

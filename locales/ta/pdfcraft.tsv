@@ -43,7 +43,7 @@
 	`{command}` {when}	`{command}` {when}
 	a bookmark cannot be moved inside itself	ஒரு புத்தகக்குறியைத் தனக்குள்ளேயே நகர்த்த இயலாது
 	A button	ஒரு பொத்தான்
-	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust-இல் எழுதப்பட்ட, தூய அறை முறையிலான திறந்த மூல PDF பயன்பாடு. MIT OR Apache-2.0.
+	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Rust-இல் எழுதப்பட்ட, தூய அறை முறையிலான திறந்த மூல PDF செயலி. MIT OR Apache-2.0.
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	ஒரு நெடுவரிசை மிகக் குறுகியது: பகுதியை அகலமாக்கவும், நெடுவரிசைக்கு அதிகமாக ஒதுக்கவும், அல்லது குறைவான நெடுவரிசைகள் அல்லது குறைந்த நெடுவரிசை இடைவெளியைப் பயன்படுத்தவும்
 	A diagonal CONFIDENTIAL watermark on every page.	ஒவ்வொரு பக்கத்திலும் குறுக்காக "ரகசியம்" எனும் நீர்க்குறி.
 	a document must keep at least one page	ஓர் ஆவணத்தில் குறைந்தது ஒரு பக்கம் இருக்க வேண்டும்
@@ -640,7 +640,7 @@ key	Delete	Delete
 	Discard hidden layer content	மறைந்த அடுக்கு உள்ளடக்கத்தை நீக்கு
 	Discard hidden text	மறைந்த உரையை நீக்கு
 	Discard Objects	பொருட்களை நீக்கு
-	Discard private data of other applications	பிற பயன்பாடுகளின் தனிப்பட்ட தரவை நீக்கு
+	Discard private data of other applications	பிற செயலிகளின் தனிப்பட்ட தரவை நீக்கு
 	Discard this text (Esc)	இந்த உரையை நிராகரி (Esc)
 	Discard User Data	பயனர் தரவை நீக்கு
 	Dismiss	மூடு
@@ -1138,7 +1138,7 @@ certificate	Key usage	விசைப் பயன்பாடு
 	Load document font	ஆவண எழுத்துருவை ஏற்று
 	Load font…	எழுத்துருவை ஏற்று…
 	Loading…	ஏற்றுகிறது…
-	Local cross-PDF links require the desktop app	உள்ளூர் PDF-க்கிடையிலான இணைப்புகளுக்கு டெஸ்க்டாப் பயன்பாடு தேவை
+	Local cross-PDF links require the desktop app	உள்ளூர் PDF-க்கிடையிலான இணைப்புகளுக்கு கணினிச் செயலி தேவை
 	Location: 	இடம்: 
 	Lock comment	கருத்தைப் பூட்டு
 	Locked	பூட்டப்பட்டது
@@ -1193,7 +1193,7 @@ calendar date	May	மே
 	Merged 1 file into {path}	1 கோப்பு {path} இல் இணைக்கப்பட்டது
 	Merged PRs	இணைக்கப்பட்ட PRகள்
 	Merged {n} files into {path}	{n} கோப்புகள் {path} இல் இணைக்கப்பட்டன
-	Merging data files needs the desktop app	தரவுக் கோப்புகளை இணைக்க டெஸ்க்டாப் பயன்பாடு தேவை
+	Merging data files needs the desktop app	தரவுக் கோப்புகளை இணைக்க கணினிச் செயலி தேவை
 	Metadata	மேனிலைத் தரவு
 	metadata	மேனிலைத் தரவு
 	Microsoft Word (.docx)	Microsoft Word (.docx)
@@ -1380,7 +1380,7 @@ animation effects	On	இயக்கத்தில்
 	Open a web page	ஒரு வலைப்பக்கத்தைத் திற
 	Open accessibility report	அணுகல்தன்மை அறிக்கையைத் திற
 	Open arrow	திறந்த அம்பு
-	Open email app	மின்னஞ்சல் பயன்பாட்டைத் திற
+	Open email app	மின்னஞ்சல் செயலியைத் திற
 	Open file	கோப்பைத் திற
 	Open folder	கோப்புறையைத் திற
 	Open in a new tab	புதிய தாவலில் திற
@@ -1501,7 +1501,7 @@ animation effects	On	இயக்கத்தில்
 	PDF/A…	PDF/A…
 	PdfCraft can't check this signature yet: {}.	இந்தக் கையொப்பத்தை PdfCraft இன்னும் சரிபார்க்க இயலாது: {}.
 	PdfCraft didn't shut down normally. These documents had changes that were autosaved:	PdfCraft இயல்பாக மூடப்படவில்லை. இந்த ஆவணங்களில் தானாகச் சேமிக்கப்பட்ட மாற்றங்கள் இருந்தன:
-	PdfCraft is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	PdfCraft வரைகலை செயலி இல்லாமல் வரைகிறது, எனவே மெதுவாக இருக்கலாம். வரைகலை இயக்கியைப் புதுப்பித்தால் உதவலாம்.
+	PdfCraft is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	PdfCraft வரைகலைச் செயலாக்கி இல்லாமல் வரைகிறது, எனவே மெதுவாக இருக்கலாம். வரைகலை இயக்கியைப் புதுப்பித்தால் உதவலாம்.
 	PdfCraft on GitHub	GitHub-இல் PdfCraft
 	PdfCraft web page	PdfCraft இணையப் பக்கம்
 	PdfCraft works offline. No telemetry, no account, and no cloud processing unless you add a provider.	PdfCraft இணையம் இல்லாமல் செயல்படும். டெலிமெட்ரி இல்லை, கணக்கு தேவையில்லை, நீங்கள் வழங்குநரைச் சேர்த்தால் மட்டுமே கிளவுட் செயலாக்கம் நடைபெறும்.
@@ -1524,7 +1524,7 @@ animation effects	On	இயக்கத்தில்
 	Pin tools to Home	கருவிகளை முகப்பில் பொருத்து
 	Pin your favorite tools here for quick access.	விரைவான அணுகலுக்கு உங்களுக்குப் பிடித்த கருவிகளை இங்கே பொருத்தவும்.
 	Pinned	பொருத்தப்பட்டது
-	Pinned folders need the desktop app	பொருத்தப்பட்ட கோப்புறைகளுக்கு டெஸ்க்டாப் பயன்பாடு தேவை
+	Pinned folders need the desktop app	பொருத்தப்பட்ட கோப்புறைகளுக்கு கணினிச் செயலி தேவை
 	Pinned Tools	பொருத்தப்பட்ட கருவிகள்
 	Pinned {folder} to Home	{folder} முகப்பில் பொருத்தப்பட்டது
 	Pinned {tool} to Home	{tool} முகப்பில் பொருத்தப்பட்டது
@@ -1578,7 +1578,7 @@ animation effects	On	இயக்கத்தில்
 	Printing	அச்சிடுதல்
 	Printing allowed	அச்சிடுதல் அனுமதிக்கப்படுகிறது
 	Privacy	தனியுரிமை
-	Private data of other applications	பிற பயன்பாடுகளின் தனிப்பட்ட தரவு
+	Private data of other applications	பிற செயலிகளின் தனிப்பட்ட தரவு
 	Producer	உருவாக்கி
 	product (x)	பெருக்குத்தொகை (x)
 	Properties…	பண்புகள்…
@@ -1775,7 +1775,7 @@ calendar weekday	Sa	ச
 	Sanitize document	ஆவணத்தைத் தூய்மையாக்கு
 	Sanitize Documents	ஆவணங்களைத் தூய்மையாக்கு
 	Sanitize document…	ஆவணத்தைத் தூய்மையாக்கு…
-	Sanitizing removes hidden information from the document: metadata, file attachments, comments, form fields (flattened), hidden text and layers, bookmarks, links, actions and scripts, and private application data.	தூய்மையாக்குதல் ஆவணத்திலிருந்து மறைந்துள்ள தகவலை நீக்குகிறது: மேனிலைத் தரவு, கோப்பு இணைப்புகள், கருத்துகள், படிவப் புலங்கள் (தட்டையாக்கி), மறைந்த உரை மற்றும் அடுக்குகள், புத்தகக்குறிகள், இணைப்புகள், செயல்கள் மற்றும் ஸ்கிரிப்ட்கள், பயன்பாட்டின் தனிப்பட்ட தரவு.
+	Sanitizing removes hidden information from the document: metadata, file attachments, comments, form fields (flattened), hidden text and layers, bookmarks, links, actions and scripts, and private application data.	தூய்மையாக்குதல் ஆவணத்திலிருந்து மறைந்துள்ள தகவலை நீக்குகிறது: மேனிலைத் தரவு, கோப்பு இணைப்புகள், கருத்துகள், படிவப் புலங்கள் (தட்டையாக்கி), மறைந்த உரை மற்றும் அடுக்குகள், புத்தகக்குறிகள், இணைப்புகள், செயல்கள் மற்றும் ஸ்கிரிப்ட்கள், செயலியின் தனிப்பட்ட தரவு.
 	Save & Close	சேமித்து மூடு
 	Save (M4)	சேமி (M4)
 	Save ({key})	சேமி ({key})
@@ -1911,7 +1911,7 @@ key	Shift	Shift
 	Shift- or Ctrl/Command-click to select several fields.	பல புலங்களைத் தேர்ந்தெடுக்க Shift- அல்லது Ctrl/Command-சொடுக்கு.
 	Shift-click to select several objects. Drag empty space to select an area.	பல பொருட்களைத் தேர்ந்தெடுக்க Shift-சொடுக்கு. ஒரு பகுதியைத் தேர்ந்தெடுக்க வெற்றிடத்தை இழுக்கவும்.
 	ships in milestone {m}	மைல்கல் {m} இல் வெளியாகும்
-	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	தாவல் பட்டைக்குப் பதிலாகச் சாளரப் பொத்தான்களுக்கு அடிப்படைத் தலைப்புப் பட்டையைக் காட்டு. GNOME பயன்பாடுகளுக்குத் தலைப்புப் பட்டைகளை வரைவதில்லை, எனவே இது அதன் தீமைப் பின்பற்றாது.
+	Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	தாவல் பட்டைக்குப் பதிலாகச் சாளரப் பொத்தான்களுக்கு அடிப்படைத் தலைப்புப் பட்டையைக் காட்டு. GNOME செயலிகளுக்குத் தலைப்புப் பட்டைகளை வரைவதில்லை, எனவே இது அதன் தீமைப் பின்பற்றாது.
 	Show a field	புலத்தைக் காட்டு
 	Show a notice when a document is secured	ஆவணம் பாதுகாக்கப்பட்டிருக்கும்போது அறிவிப்பைக் காட்டு
 	Show all	அனைத்தையும் காட்டு
@@ -2519,7 +2519,7 @@ calendar weekday	We	பு
 	{who} in this document tried to open an address PdfCraft won't open: {e}.	இந்த ஆவணத்தில் உள்ள {who}, PdfCraft திறக்காத ஒரு முகவரியைத் திறக்க முயன்றது: {e}.
 	{who} in this document tried to open an address PdfCraft won't open: {e}. Only web (http, https) and email (mailto) links open from documents.	இந்த ஆவணத்தில் உள்ள {who}, PdfCraft திறக்காத ஒரு முகவரியைத் திறக்க முயன்றது: {e}. ஆவணங்களிலிருந்து வலை (http, https) மற்றும் மின்னஞ்சல் (mailto) இணைப்புகள் மட்டுமே திறக்கும்.
 	{who} in this document wants to open this address in your browser:	இந்த ஆவணத்தில் உள்ள {who} இந்த முகவரியை உங்கள் உலாவியில் திறக்க விரும்புகிறது:
-	{who} in this document wants to open your email app with this address:	இந்த ஆவணத்தில் உள்ள {who} இந்த முகவரியுடன் உங்கள் மின்னஞ்சல் பயன்பாட்டைத் திறக்க விரும்புகிறது:
+	{who} in this document wants to open your email app with this address:	இந்த ஆவணத்தில் உள்ள {who} இந்த முகவரியுடன் உங்கள் மின்னஞ்சல் செயலியைத் திறக்க விரும்புகிறது:
 	{who}, certificate issued by an unknown issuer.	{who}, சான்றிதழை வழங்கியவர் அறியப்படாத வழங்குநர்.
 	{who}, certificate issued by {issuer}.	{who}, சான்றிதழை வழங்கியவர் {issuer}.
 	{words} on {pages}	{pages} இல் {words}

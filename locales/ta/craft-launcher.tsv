@@ -13,9 +13,9 @@
 
 	A new version is available. Would you like to relaunch with the updated version?	புதிய பதிப்பு கிடைக்கிறது. புதுப்பிக்கப்பட்ட பதிப்புடன் மீண்டும் தொடங்க விரும்புகிறீர்களா?
 	All releases	அனைத்து வெளியீடுகள்
-	App	பயன்பாடு
-column	App	பயன்பாடு
-	App details	பயன்பாட்டு விவரங்கள்
+	App	செயலி
+column	App	செயலி
+	App details	செயலி விவரங்கள்
 @id	app.download	{os}-க்குப் பதிவிறக்கு
 @id	app.github	GitHub களஞ்சியம்
 @id	app.install	நிறுவு
@@ -28,10 +28,10 @@ column	App	பயன்பாடு
 @id	app.update	{v}-க்குப் புதுப்பி
 @id	app.website	இணையதளம்
 @id	appearance.theme	தோற்றம்
-	Apps are placed inside this folder.	பயன்பாடுகள் இந்தக் கோப்புறைக்குள் சேமிக்கப்படும்.
-	Apps on this computer	இந்தக் கணினியில் உள்ள பயன்பாடுகள்
-	Apps you can install	நீங்கள் நிறுவக்கூடிய பயன்பாடுகள்
-	Apps you hid	நீங்கள் மறைத்த பயன்பாடுகள்
+	Apps are placed inside this folder.	செயலிகள் இந்தக் கோப்புறைக்குள் சேமிக்கப்படும்.
+	Apps on this computer	இந்தக் கணினியில் உள்ள செயலிகள்
+	Apps you can install	நீங்கள் நிறுவக்கூடிய செயலிகள்
+	Apps you hid	நீங்கள் மறைத்த செயலிகள்
 month	Apr	ஏப்.
 	Arch package (.pkg.tar.zst)	Arch தொகுப்பு (.pkg.tar.zst)
 	ArtCraft Launcher	ArtCraft Launcher
@@ -50,7 +50,7 @@ month	Aug	ஆக.
 	Checked {ago} · using {sources}	{ago} சரிபார்க்கப்பட்டது · {sources} மூலம்
 	Checking for updates…	புதுப்பிப்புகளைத் தேடுகிறது…
 	Checking…	சரிபார்க்கிறது…
-	Classic apps	கிளாசிக் பயன்பாடுகள்
+	Classic apps	கிளாசிக் செயலிகள்
 	Click to enlarge	பெரிதாக்க கிளிக் செய்யவும்
 	Click to reverse the order	வரிசையைத் தலைகீழாக்க கிளிக் செய்யவும்
 	Click to sort by this column	இந்த நெடுவரிசையின்படி வரிசைப்படுத்த கிளிக் செய்யவும்
@@ -79,7 +79,7 @@ month	Dec	டிச.
 	Downloads for {platform}	{platform}-க்கான பதிவிறக்கங்கள்
 	Downloads the new version, replaces this one and opens it again	புதிய பதிப்பைப் பதிவிறக்கி, இதை மாற்றிவிட்டு, மீண்டும் திறக்கும்
 	Enlarge picture	படத்தைப் பெரிதாக்கு
-	Every Craft app	அனைத்து Craft பயன்பாடுகளும்
+	Every Craft app	அனைத்து Craft செயலிகளும்
 	Features	அம்சங்கள்
 month	Feb	பிப்.
 @id	filter.all	அனைத்தும்
@@ -94,8 +94,8 @@ month	Feb	பிப்.
 @id	help.discord	Discord
 @id	help.github	GitHub
 @id	help.website	இணையதளம்
-	Hidden Apps	மறைக்கப்பட்ட பயன்பாடுகள்
-	Hide App	பயன்பாட்டை மறை
+	Hidden Apps	மறைக்கப்பட்ட செயலிகள்
+	Hide App	செயலியை மறை
 photocraft	Image editing	படத் திருத்தம்
 	Include pre-releases (betas and release candidates)	முன்வெளியீடுகளைச் சேர் (பீட்டா மற்றும் வெளியீட்டு வேட்பாளர் பதிப்புகள்)
 	Inspired by	ஈர்க்கப்பட்டது
@@ -103,12 +103,12 @@ photocraft	Image editing	படத் திருத்தம்
 	Install cancelled	நிறுவல் ரத்துசெய்யப்பட்டது
 	Install cancelled. The download is kept for the next try.	நிறுவல் ரத்துசெய்யப்பட்டது. அடுத்த முயற்சிக்காகப் பதிவிறக்கம் வைக்கப்பட்டுள்ளது.
 	Install folder	நிறுவல் கோப்புறை
-	Install new apps as	புதிய பயன்பாடுகளை இவ்வாறு நிறுவு
+	Install new apps as	புதிய செயலிகளை இவ்வாறு நிறுவு
 	Installed	நிறுவப்பட்டது
 column	Installed	நிறுவப்பட்டது
 filter	Installed	நிறுவப்பட்டவை
 	installed	நிறுவப்பட்டது
-	Installed apps with a newer version	புதிய பதிப்பு உள்ள நிறுவப்பட்ட பயன்பாடுகள்
+	Installed apps with a newer version	புதிய பதிப்பு உள்ள நிறுவப்பட்ட செயலிகள்
 	Installed version	நிறுவப்பட்ட பதிப்பு
 	Installed · latest {latest}	நிறுவப்பட்டது · சமீபத்தியது {latest}
 	Installed · up to date	நிறுவப்பட்டது · புதுப்பித்த நிலையில்
@@ -146,18 +146,18 @@ month	May	மே
 effectcraft	Motion graphics and visual effects	இயக்கவரைகலை மற்றும் காட்சி விளைவுகள்
 	NEW	புதியது
 	New	புதியது
-	New apps	புதிய பயன்பாடுகள்
+	New apps	புதிய செயலிகள்
 	New installs use this folder. Updates stay in their current location.	புதிய நிறுவல்கள் இந்தக் கோப்புறையைப் பயன்படுத்தும். புதுப்பிப்புகள் அவற்றின் தற்போதைய இடத்திலேயே இருக்கும்.
 	Newest release	மிகப் புதிய வெளியீடு
 	Next picture (→)	அடுத்த படம் (→)
-	No apps match	பொருந்தும் பயன்பாடுகள் இல்லை
+	No apps match	பொருந்தும் செயலிகள் இல்லை
 	No downloads for this system	இந்த அமைப்புக்குப் பதிவிறக்கங்கள் இல்லை
 	No notes were published with this release.	இந்த வெளியீட்டுடன் குறிப்புகள் எதுவும் வெளியிடப்படவில்லை.
 	No release published yet	இன்னும் வெளியீடு எதுவும் வெளியிடப்படவில்லை
 	Not available here	இங்கு கிடைக்கவில்லை
 	Not checked yet	இன்னும் சரிபார்க்கப்படவில்லை
 	Not installed	நிறுவப்படவில்லை
-	Notify me when an installed app has an update	நிறுவப்பட்ட பயன்பாட்டுக்குப் புதுப்பிப்பு இருக்கும்போது எனக்குத் தெரிவி
+	Notify me when an installed app has an update	நிறுவப்பட்ட செயலிக்குப் புதுப்பிப்பு இருக்கும்போது எனக்குத் தெரிவி
 month	Nov	நவ.
 month	Oct	அக்.
 	Only when I ask	நான் கேட்கும்போது மட்டும்
@@ -190,12 +190,12 @@ column	Released	வெளியிடப்பட்டது
 	Retry update to {version}	{version}-க்கான புதுப்பிப்பை மீண்டும் முயல்
 	RPM package (.rpm)	RPM தொகுப்பு (.rpm)
 	Running in the background	பின்னணியில் இயங்குகிறது
-	Search apps	பயன்பாடுகளைத் தேடு
+	Search apps	செயலிகளைத் தேடு
 month	Sep	செப்.
 @id	settings.open	அமைப்புகள்
 @id	settings.quit	ArtCraft Launcher-இலிருந்து வெளியேறு
-	Show apps as a table	பயன்பாடுகளை அட்டவணையாகக் காட்டு
-	Show apps as cards	பயன்பாடுகளை அட்டைகளாகக் காட்டு
+	Show apps as a table	செயலிகளை அட்டவணையாகக் காட்டு
+	Show apps as cards	செயலிகளை அட்டைகளாகக் காட்டு
 	Show ArtCraft Launcher	ArtCraft Launcher-ஐக் காட்டு
 	Show in Explorer	Explorer-இல் காட்டு
 	Show in Files	கோப்பில் காட்டு
@@ -215,8 +215,8 @@ gridcraft	Spreadsheets and data	விரிதாள்கள் மற்ற�
 	System default	கணினி இயல்புநிலை
 	System package (recommended)	கணினி தொகுப்பு (பரிந்துரைக்கப்படுகிறது)
 	Tarball (.tar.gz)	Tar காப்பகம் (.tar.gz)
-	The app will be moved to the Trash. Your documents and settings stay.	பயன்பாடு குப்பைக்கு நகர்த்தப்படும். உங்கள் ஆவணங்களும் அமைப்புகளும் அப்படியே இருக்கும்.
-	The app will be removed. Your documents and settings stay.	பயன்பாடு நீக்கப்படும். உங்கள் ஆவணங்களும் அமைப்புகளும் அப்படியே இருக்கும்.
+	The app will be moved to the Trash. Your documents and settings stay.	செயலி குப்பைக்கு நகர்த்தப்படும். உங்கள் ஆவணங்களும் அமைப்புகளும் அப்படியே இருக்கும்.
+	The app will be removed. Your documents and settings stay.	செயலி நீக்கப்படும். உங்கள் ஆவணங்களும் அமைப்புகளும் அப்படியே இருக்கும்.
 	The download is still here. It's checked again, then installed.	பதிவிறக்கம் இன்னும் இங்கே உள்ளது. அது மீண்டும் சரிபார்க்கப்பட்டு, பின்னர் நிறுவப்படும்.
 	The system manages install locations here.	இங்கு நிறுவல் இடங்களைக் கணினி நிர்வகிக்கிறது.
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	இந்தக் குறிப்புகள் பெறப்படவில்லை (GitHub-இன் கோரிக்கை வரம்பு எட்டப்பட்டது). அவை வெளியீட்டுப் பக்கத்தில் உள்ளன.
@@ -224,12 +224,12 @@ gridcraft	Spreadsheets and data	விரிதாள்கள் மற்ற�
 @id	tray.close_to_tray	சாளரத்தை மூடும்போது தட்டில் தொடர்ந்து இயங்கு
 @id	tray.login_item	நான் உள்நுழையும்போது ArtCraft Launcher-ஐத் தொடங்கு
 @id	tray.show_on_current_desktop	தற்போதைய டெஸ்க்டாப்பில் சாளரத்தைக் காட்டு
-	Unhide App	பயன்பாட்டைக் காட்டு
+	Unhide App	செயலியைக் காட்டு
 	Uninstall	நிறுவல் நீக்கு
 	Uninstall cancelled	நிறுவல் நீக்கம் ரத்துசெய்யப்பட்டது
 	Uninstall {name}?	{name}-ஐ நிறுவல் நீக்கவா?
 	Uninstall…	நிறுவல் நீக்கு…
-	Update 1 app	1 பயன்பாட்டைப் புதுப்பி
+	Update 1 app	1 செயலியைப் புதுப்பி
 	Update all ({count})	அனைத்தையும் புதுப்பி ({count})
 	Update and restart	புதுப்பித்து மறுதொடக்கம் செய்
 	Update available	புதுப்பிப்பு கிடைக்கிறது
@@ -240,7 +240,7 @@ gridcraft	Spreadsheets and data	விரிதாள்கள் மற்ற�
 @id	update.check_auto	புதுப்பிப்புகளைத் தானாகச் சரிபார்
 @id	update.notify	நிறுவப்பட்ட பயன்பாட்டுக்குப் புதுப்பிப்பு இருக்கும்போது எனக்குத் தெரிவி
 @id	update.prereleases	முன்வெளியீடுகளைச் சேர் (பீட்டா மற்றும் வெளியீட்டு வேட்பாளர் பதிப்புகள்)
-	Updates always use the format an app was installed with.	ஒரு பயன்பாடு எந்த வடிவத்தில் நிறுவப்பட்டதோ, புதுப்பிப்புகள் எப்போதும் அதே வடிவத்தையே பயன்படுத்தும்.
+	Updates always use the format an app was installed with.	ஒரு செயலி எந்த வடிவத்தில் நிறுவப்பட்டதோ, புதுப்பிப்புகள் எப்போதும் அதே வடிவத்தையே பயன்படுத்தும்.
 	Updating…	புதுப்பிக்கிறது…
 	Use default	இயல்புநிலையைப் பயன்படுத்து
 vectorcraft	Vector illustration	திசையன் விளக்கப்படம்
@@ -252,7 +252,7 @@ filmcraft	Video editing, color and sound	வீடியோ திருத்�
 @id	view.grid	கட்டம்
 @id	view.table	அட்டவணை
 	Visit getartcraft.com	getartcraft.com-ஐப் பார்வையிடு
-	Waiting for another app…	மற்றொரு பயன்பாட்டிற்காகக் காத்திருக்கிறது…
+	Waiting for another app…	மற்றொரு செயலிக்காகக் காத்திருக்கிறது…
 	Waiting for other installs…	பிற நிறுவல்களுக்காகக் காத்திருக்கிறது…
 	Website (coming soon)	இணையதளம் (விரைவில்)
 	What's new	புதிய அம்சங்கள்
@@ -277,7 +277,7 @@ wordcraft	Writing and document design	எழுத்து மற்றும�
 @msg	{name} was removed	{name} நீக்கப்பட்டது
 	{name} {version}	{name} {version}
 	{name} {v} is available	{name} {v} கிடைக்கிறது
-@plural	{n} app|{n} apps	{n} பயன்பாடு|{n} பயன்பாடுகள்
+@plural	{n} app|{n} apps	{n} செயலி|{n} செயலிகள்
 @plural	{n} day ago|{n} days ago	{n} நாள் முன்|{n} நாட்கள் முன்
 @plural	{n} h ago|{n} h ago	{n} மணி முன்|{n} மணி முன்
 @plural	{n} min ago|{n} min ago	{n} நிமிடம் முன்|{n} நிமிடம் முன்
@@ -286,4 +286,4 @@ wordcraft	Writing and document design	எழுத்து மற்றும�
 	{version} installed → {latest} released	{version} நிறுவப்பட்டது → {latest} வெளியிடப்பட்டது
 	⊞  Grid	⊞  கட்டம்
 	☰  Table	☰  அட்டவணை
-	🔍  Search apps	🔍  பயன்பாடுகளைத் தேடு
+	🔍  Search apps	🔍  செயலிகளைத் தேடு

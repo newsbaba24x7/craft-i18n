@@ -176,7 +176,7 @@
 	Apple ProRes 4444	Apple ProRes 4444
 	Apple ProRes 4444 with Alpha	Apple ProRes 4444 ஆல்பாவுடன்
 	Apple ProRes 4444 XQ	Apple ProRes 4444 XQ
-	Application shortcuts work whatever panel has focus	எந்தப் பலகம் கவனத்தில் இருந்தாலும் பயன்பாட்டுக் குறுக்குவழிகள் செயல்படும்
+	Application shortcuts work whatever panel has focus	எந்தப் பலகம் கவனத்தில் இருந்தாலும் செயலிக் குறுக்குவழிகள் செயல்படும்
 	Apply a cut at each detected cut point	கண்டறியப்பட்ட ஒவ்வொரு வெட்டுப் புள்ளியிலும் வெட்டைப் பயன்படுத்து
 	Apply Audio Transition	ஆடியோ மாற்றத்தைப் பயன்படுத்து
 	Apply Default Audio Transition	இயல்புநிலை ஆடியோ மாற்றத்தைப் பயன்படுத்து
@@ -564,7 +564,7 @@
 	Composite In Front	முன்புறத்தில் கம்போசிட் செய்
 	Composite in Linear Color	நேரியல் நிறத்தில் கம்போசிட் செய்
 	Composite on Original	அசல் மீது கம்போசிட் செய்
-	Composite on the GPU when available	கிடைக்கும்போது வரைகலை செயலியில் கம்போசிட் செய்
+	Composite on the GPU when available	கிடைக்கும்போது வரைகலைச் செயலாக்கியில் கம்போசிட் செய்
 	Composite Using	இதைப் பயன்படுத்தி கம்போசிட் செய்
 	Composite Video	கம்போசிட் வீடியோ
 	Compound Blur	கூட்டு மங்கல்
@@ -814,7 +814,7 @@
 	Easing	மென்மையாக்கம்
 	Echo	எதிரொலி
 	Echo Glow	எதிரொலி ஒளிர்வு
-	Echo Operator	எதிரொலிச் செயலி
+	Echo Operator	எதிரொலி இயக்கி
 	Echo Time (seconds)	எதிரொலி நேரம் (வினாடிகள்)
 	Echoes	எதிரொலிகள்
 	Edge Color	விளிம்பு நிறம்
@@ -882,7 +882,7 @@
 	Exciter Amount	எக்சைட்டர் அளவு
 	Exciter Mode	எக்சைட்டர் பயன்முறை
 	Exclude Unused Clips	பயன்படுத்தாத துண்டுகளை விலக்கு
-	Existing XMP files written by other applications are left unchanged.	பிற பயன்பாடுகள் எழுதிய ஏற்கெனவே உள்ள XMP கோப்புகள் மாற்றப்படாது.
+	Existing XMP files written by other applications are left unchanged.	பிற செயலிகள் எழுதிய ஏற்கெனவே உள்ள XMP கோப்புகள் மாற்றப்படாது.
 	Exit Trim Mode	ஒதுக்கு பயன்முறையிலிருந்து வெளியேறு
 	Expand All Tracks	அனைத்து தடங்களையும் விரி
 	Expander	எக்ஸ்பாண்டர்
@@ -970,7 +970,7 @@
 	FilmCraft Graphics Template	FilmCraft வரைகலை வார்ப்புரு
 	FilmCraft Help…	FilmCraft உதவி…
 	FilmCraft hit an error	FilmCraft ஒரு பிழையைச் சந்தித்தது
-	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft மீதமுள்ள RAM ஐ மற்ற பயன்பாடுகளுக்காக காலியாக வைத்திருக்கிறது.
+	FilmCraft keeps the rest of the RAM free for other applications.	FilmCraft மீதமுள்ள RAM ஐ மற்ற செயலிகளுக்காக காலியாக வைத்திருக்கிறது.
 	FilmCraft on getartcraft.com	getartcraft.com இல் FilmCraft
 	FilmCraft on GitHub	GitHub இல் FilmCraft
 	FilmCraft Project	FilmCraft திட்டம்
@@ -1111,8 +1111,8 @@
 	Go to Split	பிளவுக்குச் செல்
 	Golden Dusk	தங்க அந்தி
 	Golden Hour	தங்க நேரம்
-	GPU acceleration is unavailable; preview renders on the CPU	வரைகலை செயலியின் முடுக்கம் கிடைக்கவில்லை; முன்னோட்டம் கணினிச் செயலியில் ரெண்டர் செய்யப்படுகிறது
-	GPU Rendering	வரைகலை செயலியில் ரெண்டரிங்
+	GPU acceleration is unavailable; preview renders on the CPU	வரைகலைச் செயலாக்கியின் முடுக்கம் கிடைக்கவில்லை; முன்னோட்டம் கணினிச் செயலாக்கியில் ரெண்டர் செய்யப்படுகிறது
+	GPU Rendering	வரைகலைச் செயலாக்கியில் ரெண்டரிங்
 	Grab bag	பலவகை
 	Gradient Angle	நிறப் படித்திறன் கோணம்
 	Gradient End	நிறப் படித்திறன் முடிவு
@@ -1709,7 +1709,7 @@
 	No events.	நிகழ்வுகள் இல்லை.
 	No export preset named `{name}`	`{name}` என்ற பெயரில் ஏற்றுமதி முன்னமைவு இல்லை
 	No Fields (Progressive Scan)	புலங்கள் இல்லை (தொடர் வருடல்)
-	no GPU adapter: the CPU compositor is used	வரைகலைச் செயலியின் இணைப்பி இல்லை: கணினிச் செயலியில் கம்போசிட்டர் பயன்படுத்தப்படுகிறது
+	no GPU adapter: the CPU compositor is used	வரைகலைச் செயலாக்கியின் இணைப்பி இல்லை: கணினிச் செயலாக்கியில் கம்போசிட்டர் பயன்படுத்தப்படுகிறது
 	no Japanese font is installed on this system; the interface stays in English	இந்த சிஸ்டத்தில் ஜப்பானிய எழுத்துரு நிறுவப்படவில்லை; இடைமுகம் ஆங்கிலத்திலேயே இருக்கும்
 	no Korean font is installed on this system; the interface stays in English	இந்த சிஸ்டத்தில் கொரிய எழுத்துரு நிறுவப்படவில்லை; இடைமுகம் ஆங்கிலத்திலேயே இருக்கும்
 	No markers. Press M to add one.	குறிப்பான்கள் இல்லை. ஒன்றைச் சேர்க்க M ஐ அழுத்தவும்.
@@ -1852,7 +1852,7 @@
 	Pan	நகர்த்து
 	Pan (Y Axis)	நகர்த்து (Y அச்சு)
 	Pan / balance (drag; double-click: centre)	நகர்த்து / சமநிலை (இழுக்கவும்; இரட்டைச் சொடுக்கு: மையம்)
-	Panel shortcuts override application shortcuts while that panel has focus	அந்தப் பலகம் கவனத்தில் இருக்கும்போது பலகக் குறுக்குவழிகள் பயன்பாட்டுக் குறுக்குவழிகளை மேலெழுதும்
+	Panel shortcuts override application shortcuts while that panel has focus	அந்தப் பலகம் கவனத்தில் இருக்கும்போது பலகக் குறுக்குவழிகள் செயலிக் குறுக்குவழிகளை மேலெழுதும்
 	Panel Wipe	பலக துடைப்பழிவு
 	Panner	ஒலி திசை மாற்றி
 	Panner - Ambisonics	ஒலி திசை மாற்றி - ஆம்பிசோனிக்ஸ்
@@ -2023,7 +2023,7 @@
 	Radial Wipe (Legacy)	வட்ட வடிவ சரிவு துடைப்பழிவு (பழைய பதிப்பு)
 	Radio Announcer	வானொலி அறிவிப்பாளர்
 	Radio Voice	வானொலிக் குரல்
-	RAM reserved for other applications	பிற பயன்பாடுகளுக்காக ஒதுக்கப்பட்ட RAM
+	RAM reserved for other applications	பிற செயலிகளுக்காக ஒதுக்கப்பட்ட RAM
 	Ramp	சரிவு
 	Ramp Shape	சரிவு வடிவம்
 	Random Seed	சீரற்ற விதை
@@ -2918,12 +2918,12 @@
 	Warm Voice	வெதுவெதுப்பான குரல்
 	Warm, soft late-afternoon light	மாலை நேரத்தின் வெதுவெதுப்பான, மென்மையான ஒளி
 	Warnings and Errors	எச்சரிக்கைகள் மற்றும் பிழைகள்
-	Warp Stabilizer	வளைவு நிலைப்படுத்தி
+	Warp Stabilizer	வளைப்பு நிலைப்படுத்தி
 	WAV, stereo 48 kHz 16-bit PCM	WAV, இருவழித் தடம், 48 kHz 16 பிட் PCM
 	WAV, stereo 48 kHz 24-bit PCM	WAV, இருவழித் தடம், 48 kHz 24 பிட் PCM
 	Wave Height	அலை உயரம்
 	Wave Speed	அலை வேகம்
-	Wave Warp	அலை வளைவு
+	Wave Warp	அலை வளைப்பு
 	Wave Width	அலை அகலம்
 	Waveform	அலைவடிவம்
 	Waveform (Luma)	அலைவடிவம் (லூமா)

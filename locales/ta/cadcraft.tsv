@@ -149,7 +149,7 @@
 	Command Line History Lines	கட்டளை வரலாற்று வரிகள்
 	Command Reference	கட்டளைக் குறிப்புதவி
 	Compare Drawings...	வரைபடங்களை ஒப்பிடு...
-	Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust.	கணினி உதவி வடிவமைப்பும் வரைவும்: தூய Rust இல் எழுதப்பட்ட, சுயமாக உருவாக்கப்பட்ட திறந்த மூல CAD பயன்பாடு.
+	Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust.	கணினி உதவி வடிவமைப்பும் வரைவும்: தூய Rust இல் எழுதப்பட்ட, சுயமாக உருவாக்கப்பட்ட திறந்த மூல CAD செயலி.
 	Concentric	ஒருமைய
 	Constraint Bars	கட்டுப்பாட்டுப் பட்டைகள்
 	Constraint Settings	கட்டுப்பாட்டு அமைப்புகள்
@@ -537,7 +537,7 @@
 	Oblique	சாய்வான
 	Offset	இணைநகல்
 	On/Off	இயக்கு/நிறுத்து
-	One of the Crafting Apps by the ArtCraft team and community.	ArtCraft குழுவும் சமூகமும் உருவாக்கிய Crafting Apps பயன்பாடுகளில் ஒன்று.
+	One of the Crafting Apps by the ArtCraft team and community.	ArtCraft குழுவும் சமூகமும் உருவாக்கிய Crafting Apps செயலிகளில் ஒன்று.
 	Only in this drawing: {n}	இந்த வரைபடத்தில் மட்டும்: {n}
 	Only in {name}: {n}	{name} இல் மட்டும்: {n}
 	Oops	நீக்கிய பொருட்களை மீட்டெடு
@@ -1097,7 +1097,7 @@
 	Indicate selection area	தேர்வுப் பகுதியைக் காட்டு
 	Inverted	தலைகீழ்
 	Island detection	தீவு கண்டறிதல்
-	Load Application...	பயன்பாட்டை ஏற்று...
+	Load Application...	செயலியை ஏற்று...
 	Multiline text	பல்வரி உரை
 	New block	புதிய தொகுதி
 	Object grouping	பொருள் குழுவாக்கம்

@@ -499,7 +499,7 @@ numerals	Arabic	அரபு
 	Compare Documents	ஆவணங்களை ஒப்பிடு
 	Compare to	ஒப்பிட வேண்டிய மதிப்பு
 	Compared: {changes} changes	ஒப்பிடப்பட்டது: {changes} மாற்றங்கள்
-	Comparing with another file needs the desktop app.	வேறொரு கோப்புடன் ஒப்பிட டெஸ்க்டாப் பயன்பாடு தேவை.
+	Comparing with another file needs the desktop app.	வேறொரு கோப்புடன் ஒப்பிட கணினிச் செயலி தேவை.
 	Comparison settings	ஒப்பீட்டு அமைப்புகள்
 	Compress Pictures	படங்களைச் சுருக்கு
 	Compress punctuation at the start of a line	வரியின் தொடக்கத்திலுள்ள நிறுத்தற்குறிகளைச் சுருக்கு
@@ -849,7 +849,7 @@ numerals	Context	சூழல்
 	Even Banded Rows	இரட்டைப்படைப் பட்டை வரிசைகள்
 	Even Page	இரட்டைப்படைப் பக்கம்
 	Every change is recorded as a tracked change.	ஒவ்வொரு மாற்றமும் கண்காணிக்கப்படும் மாற்றமாகப் பதிவுசெய்யப்படும்.
-	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	ஒவ்வொரு கட்டளையும் ஸ்கிரிப்டுகளுக்கும் AI முகவர்களுக்கும் கிடைக்கும்: MCP சேவையகத்திற்கு `wordcraft-cli mcp` ஐ இயக்கவும், அல்லது JSON கட்டுப்பாட்டுச் சேனலுக்கு `--control <port>` உடன் பயன்பாட்டைத் தொடங்கவும்.
+	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	ஒவ்வொரு கட்டளையும் ஸ்கிரிப்டுகளுக்கும் AI முகவர்களுக்கும் கிடைக்கும்: MCP சேவையகத்திற்கு `wordcraft-cli mcp` ஐ இயக்கவும், அல்லது JSON கட்டுப்பாட்டுச் சேனலுக்கு `--control <port>` உடன் செயலியைத் தொடங்கவும்.
 	Every field needs a name.	ஒவ்வொரு புலத்துக்கும் ஒரு பெயர் தேவை.
 	Everyone	அனைவரும்
 	Exactly	சரியாக
@@ -1094,7 +1094,7 @@ numerals	Hindi	இந்தி
 	Immersive\nReader	ஆழ்நிலை\nவாசிப்பான்
 	Imported 1 source	1 மூலம் இறக்குமதி செய்யப்பட்டது
 	Imported {n} sources	{n} மூலங்கள் இறக்குமதி செய்யப்பட்டன
-	In Default apps, choose WordCraft for the document types you want it to open.	இயல்புநிலைப் பயன்பாடுகள் என்பதில், WordCraft திறக்க வேண்டிய ஆவண வகைகளுக்கு அதைத் தேர்ந்தெடுக்கவும்.
+	In Default apps, choose WordCraft for the document types you want it to open.	இயல்புநிலைச் செயலிகள் என்பதில், WordCraft திறக்க வேண்டிய ஆவண வகைகளுக்கு அதைத் தேர்ந்தெடுக்கவும்.
 	In equations, typing a name after a backslash replaces it with its symbol.	சமன்பாடுகளில், பின்சாய்வுக்கோட்டுக்குப் பிறகு ஒரு பெயரைத் தட்டச்சு செய்தால், அது அதன் குறியீட்டால் மாற்றப்படும்.
 	In Front of Text	உரைக்கு முன்னால்
 	In Line with Text	உரையுடன் வரிக்குள்
@@ -1252,7 +1252,7 @@ numerals	Hindi	இந்தி
 	Language Preferences…	மொழி விருப்பத்தேர்வுகள்…
 	Large\nOperator	பெரிய\nசெயற்குறி
 	Largest Only	பெரிய பக்கம் மட்டும்
-	Lasso Select	லாஸ்ஸோ தேர்வு
+	Lasso Select	லாசோ தேர்வு
 	Last Column	கடைசி நெடுவரிசை
 	Last Name	குடும்பப் பெயர்
 	Last Record	கடைசிப் பதிவு
@@ -1646,7 +1646,7 @@ spacing	Open	விசாலமான
 	OpenDocument Text (*.odt)	OpenDocument உரை (*.odt)
 	Opening print dialog…	அச்சு உரையாடல் பெட்டியைத் திறக்கிறது…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	இனிமேல் .docx, .doc, .rtf, .odt கோப்புகளையும் Word வார்ப்புருக்களையும் WordCraft-இல் திறக்கும்.
-	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	அமைப்புகள் › இயல்புநிலைப் பயன்பாடுகள் பகுதியைத் திறக்கும்; அங்கு .docx மற்றும் பிற ஆவண வகைகளுக்கு WordCraft-ஐத் தேர்ந்தெடுக்கலாம்.
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	அமைப்புகள் › இயல்புநிலைச் செயலிகள் பகுதியைத் திறக்கும்; அங்கு .docx மற்றும் பிற ஆவண வகைகளுக்கு WordCraft-ஐத் தேர்ந்தெடுக்கலாம்.
 	Operator	செயற்குறி
 	Operator Structures	செயற்குறிக் கட்டமைப்புகள்
 	Operators	செயற்குறிகள்
@@ -2646,7 +2646,7 @@ preview	Title	தலைப்பு
 #	WordArt	
 	WordArt Styles	WordArt பாணிகள்
 #	WordCraft	
-	WordCraft is now the default app for Word documents.	Word ஆவணங்களுக்கான இயல்புநிலைப் பயன்பாடு இப்போது WordCraft.
+	WordCraft is now the default app for Word documents.	Word ஆவணங்களுக்கான இயல்புநிலைச் செயலி இப்போது WordCraft.
 	WordCraft {version} is currently the newest version available.	WordCraft {version} தான் தற்போது கிடைக்கும் மிகப் புதிய பதிப்பு.
 	Words only	சொற்கள் மட்டும்
 	Wrap Text	உரையைச் சுற்றவை

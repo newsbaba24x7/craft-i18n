@@ -139,7 +139,7 @@
 	Apply To All	அனைத்திற்கும் பயன்படுத்து
 	Apply to All	அனைத்திற்கும் பயன்படுத்து
 	Apply\nTo All	அனைத்திற்கும்\nபயன்படுத்து
-	Arcs	வளைவுகள்
+	Arcs	வில்வளைவுகள்
 	Arrow at end	முடிவில் அம்புக்குறி
 	Arrow at start	தொடக்கத்தில் அம்புக்குறி
 	Arrows at both ends	இரு முனைகளிலும் அம்புக்குறிகள்
@@ -195,7 +195,7 @@
 	Briefing	சுருக்க விளக்கம்
 	Brightness {pct}	பிரகாசம் {pct}
 	Bring\nForward	முன்னே\nகொண்டுவா
-	Browse for Themes needs the desktop app for now	தோற்றங்களை உலாவ, தற்போதைக்கு டெஸ்க்டாப் பயன்பாடு தேவை
+	Browse for Themes needs the desktop app for now	தோற்றங்களை உலாவ, தற்போதைக்கு கணினிச் செயலி தேவை
 	Browse for Themes…	தோற்றங்களைத் தேடி உலாவு…
 	Browsed at a kiosk (full screen)	கியோஸ்கில் பார்வையிடப்படுவது (முழுத்திரை)
 	Browsed by an individual (window)	தனிநபரால் உலாவப்படுவது (சாளரம்)
@@ -246,8 +246,8 @@
 	Choose a slide to show it, or press G to return.	காட்ட ஒரு படவில்லையைத் தேர்ந்தெடுக்கவும், அல்லது திரும்பிச் செல்ல G ஐ அழுத்தவும்.
 	Choose a SmartArt Graphic	SmartArt வரைகலையைத் தேர்ந்தெடு
 	Choose where to save	சேமிக்க வேண்டிய இடத்தைத் தேர்ந்தெடுக்கவும்
-	Choosing a presentation to reuse needs the desktop app	மீண்டும் பயன்படுத்த ஒரு விளக்கக்காட்சியைத் தேர்ந்தெடுக்க டெஸ்க்டாப் பயன்பாடு தேவை
-	Choosing a sound file needs the desktop app	ஒலிக் கோப்பைத் தேர்வுசெய்ய டெஸ்க்டாப் பயன்பாடு தேவை
+	Choosing a presentation to reuse needs the desktop app	மீண்டும் பயன்படுத்த ஒரு விளக்கக்காட்சியைத் தேர்ந்தெடுக்க கணினிச் செயலி தேவை
+	Choosing a sound file needs the desktop app	ஒலிக் கோப்பைத் தேர்வுசெய்ய கணினிச் செயலி தேவை
 	Circle In	வட்டம் உள்ளே
 	Circle Out	வட்டம் வெளியே
 	Clear All Formatting	அனைத்து வடிவமைப்பையும் அழி
@@ -274,7 +274,7 @@
 	Command Palette	கட்டளைத் தட்டு
 	Commit Composition	இயற்றிய உள்ளீட்டை உறுதிசெய்
 	Community Links	சமூக இணைப்புகள்
-	Compare needs the desktop app for now	ஒப்பிடுவதற்குத் தற்போதைக்கு டெஸ்க்டாப் பயன்பாடு தேவை
+	Compare needs the desktop app for now	ஒப்பிடுவதற்குத் தற்போதைக்கு கணினிச் செயலி தேவை
 	Compare this presentation with a revised copy from Review › Compare.	மதிப்பாய்வு › ஒப்பிடு என்பதிலிருந்து, இந்த விளக்கக்காட்சியைத் திருத்தப்பட்ட நகல் ஒன்றுடன் ஒப்பிடவும்.
 	Compared with {name}	{name} உடன் ஒப்பிடப்பட்டது
 	Compared with {}	{} உடன் ஒப்பிடப்பட்டது
@@ -839,7 +839,7 @@
 	open the presentation to compare first	ஒப்பிட வேண்டிய விளக்கக்காட்சியை முதலில் திறக்கவும்
 	Opened the presentation as a PDF to print	அச்சிடுவதற்காக விளக்கக்காட்சி PDF ஆகத் திறக்கப்பட்டது
 	Opening {name}…	{name} ஐத் திறக்கிறது…
-	Opens in PowerPoint and other presentation apps	PowerPoint மற்றும் பிற விளக்கக்காட்சிப் பயன்பாடுகளில் திறக்கும்
+	Opens in PowerPoint and other presentation apps	PowerPoint மற்றும் பிற விளக்கக்காட்சிச் செயலிகளில் திறக்கும்
 	Opens on any device with a PDF viewer	PDF பார்வையாளர் உள்ள எந்தச் சாதனத்திலும் திறக்கும்
 	Orbit	சுழற்றிப் பார்
 	Order Objects	பொருட்களை வரிசைப்படுத்துதல்
@@ -894,7 +894,7 @@
 	Photo\nAlbum	புகைப்படத்\nதொகுப்பு
 	Pick a design for this slide. Ideas are generated on your device.	இந்தப் படவில்லைக்கு ஒரு வடிவமைப்பைத் தேர்ந்தெடுக்கவும். யோசனைகள் உங்கள் சாதனத்திலேயே உருவாக்கப்படுகின்றன.
 	Pick a graphic; type one item per line.	ஒரு வரைகலையைத் தேர்ந்தெடுக்கவும்; ஒரு வரிக்கு ஒரு உருப்படியைத் தட்டச்சு செய்யவும்.
-	picking a SmartArt picture needs the desktop app	SmartArt படத்தைத் தேர்ந்தெடுக்க டெஸ்க்டாப் பயன்பாடு தேவை
+	picking a SmartArt picture needs the desktop app	SmartArt படத்தைத் தேர்ந்தெடுக்க கணினிச் செயலி தேவை
 	Picture	படம்
 	Picture (PNG)	படம் (PNG)
 	Picture Border	பட எல்லை
@@ -1038,7 +1038,7 @@
 	Return to the audience window to resume the connection.	இணைப்பைத் தொடர, பார்வையாளர் சாளரத்துக்குத் திரும்பவும்.
 	Reuse Slides	படவில்லைகளை மீண்டும் பயன்படுத்து
 	Reuse Slides (Keep Source Formatting)…	படவில்லைகளை மீண்டும் பயன்படுத்து (மூல வடிவமைப்பை வைத்திரு)…
-	Reuse Slides needs the desktop app	படவில்லைகளை மீண்டும் பயன்படுத்த டெஸ்க்டாப் பயன்பாடு தேவை
+	Reuse Slides needs the desktop app	படவில்லைகளை மீண்டும் பயன்படுத்த கணினிச் செயலி தேவை
 	Reuse Slides…	படவில்லைகளை மீண்டும் பயன்படுத்து…
 	Reveal	வெளிப்படுதல்
 	Revisions	திருத்தங்கள்
@@ -1306,7 +1306,7 @@
 	The presentation has no sections. Add one with Home › Section.	விளக்கக்காட்சியில் பிரிவுகள் எதுவும் இல்லை. முகப்பு › பிரிவு மூலம் ஒன்றைச் சேர்க்கவும்.
 	The presentation keeps its own file	விளக்கக்காட்சி தன் சொந்தக் கோப்பிலேயே இருக்கும்
 	The slide titles and bullet text as plain text	படவில்லைத் தலைப்புகளும் புள்ளி உரையும், எளிய உரையாக
-	The slide titles and bullet text for word processors	படவில்லைத் தலைப்புகளும் புள்ளி உரையும், சொல் செயலிகளுக்காக
+	The slide titles and bullet text for word processors	படவில்லைத் தலைப்புகளும் புள்ளி உரையும், சொல் செயலாக்கிகளுக்காக
 	The spelling check is complete. No issues found.	எழுத்தாக்கச் சரிபார்ப்பு முடிந்தது. சிக்கல்கள் எதுவும் கண்டறியப்படவில்லை.
 	Theme Colors	தோற்ற நிறங்கள்
 	Themes	தோற்றங்கள்

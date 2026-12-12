@@ -569,7 +569,7 @@
 	Painting is paused while a bake is shown. Cancel the bake or wait for it to finish.	சுடுதல் காட்டப்படும்போது வண்ணம் தீட்டுதல் இடைநிறுத்தப்படும். சுடுதலை ரத்துசெய்யவும் அல்லது அது முடியும்வரை காத்திருக்கவும்.
 	Pan	நகர்த்தல்
 	Parallax occlusion (height channel)	இடமாறு மறைவு (உயரச் சேனல்)
-	Parameters change in the desktop app, with MaterialCraft installed	MaterialCraft நிறுவியிருந்தால், அளவுருக்கள் டெஸ்க்டாப் செயலியில் மாறும்
+	Parameters change in the desktop app, with MaterialCraft installed	MaterialCraft நிறுவியிருந்தால், அளவுருக்கள் கணினிச் செயலியில் மாறும்
 	Partial mask values follow the layer's height: high parts show first	பகுதி மறைப்பு மதிப்புகள் அடுக்கின் உயரத்தைப் பின்பற்றும்: உயர்ந்த பகுதிகள் முதலில் தெரியும்
 	Particle brush (slides down the surface)	துகள் தூரிகை (மேற்பரப்பில் கீழே சறுக்கும்)
 	Particle brush: particles slide down the surface	துகள் தூரிகை: துகள்கள் மேற்பரப்பில் கீழே சறுக்கும்
@@ -686,7 +686,7 @@
 	Save view as camera	காட்சியைக் கேமராவாகச் சேமி
 	Saved UI layout {path}	இடைமுகத் தளவமைப்பு {path} சேமிக்கப்பட்டது
 	Saved {path}	{path} சேமிக்கப்பட்டது
-	Saving UI layouts to files is available in the desktop app	இடைமுகத் தளவமைப்புகளைக் கோப்புகளாகச் சேமிப்பது டெஸ்க்டாப் செயலியில் கிடைக்கும்
+	Saving UI layouts to files is available in the desktop app	இடைமுகத் தளவமைப்புகளைக் கோப்புகளாகச் சேமிப்பது கணினிச் செயலியில் கிடைக்கும்
 	Saving uses the other cores and at most this share of the free RAM. At least one core always works.	சேமிப்பு மற்ற கோர்களையும், காலியான RAM-இல் அதிகபட்சம் இந்தப் பங்கையும் பயன்படுத்தும். குறைந்தது ஒரு கோர் எப்போதும் இயங்கும்.
 	Scale / tiling	அளவு விகிதம் / ஓடுகளாக்கல்
 	Scaling Divisor	அளவு வகுத்தி

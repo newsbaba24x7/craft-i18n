@@ -187,7 +187,7 @@
 @msg	a layer couldn't be read	ஓர் அடுக்கைப் படிக்க முடியவில்லை
 	A legacy .ai file holds one artboard: each artboard you check is saved as a separate file.	பழைய .ai கோப்பில் ஒரு கலைப்பலகை உள்ளது: நீங்கள் குறிக்கும் ஒவ்வொரு கலைப்பலகையும் தனிக் கோப்பாகச் சேமிக்கப்படும்.
 @msg	a linked image can't become a gradient mesh: embed it first	இணைக்கப்பட்ட படத்தை சாய்வு வலையாக மாற்ற முடியாது: முதலில் அதை உட்பொதிக்கவும்
-	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	குறைந்த மதிப்பு தீற்றை நெருக்கமாகப் பின்தொடரும்; அதிக மதிப்பு குறைவான புள்ளிகளையும் மென்மையான வளைவுகளையும் தரும்.
+	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	குறைந்த மதிப்பு தீற்றை நெருக்கமாகப் பின்தொடரும்; அதிக மதிப்பு குறைவான புள்ளிகளையும் மென்மையான வளைவுக்கோடுகளையும் தரும்.
 @msg	a mask has more than one art block	ஒரு முகமூடியில் ஒன்றுக்கு மேற்பட்ட ஓவியத் தொகுதி உள்ளது
 	A new preset starting from the selected one	தேர்ந்தெடுத்ததிலிருந்து தொடங்கும் ஒரு புதிய முன்னமைவு
 @msg	a page is missing	ஒரு பக்கம் காணவில்லை
@@ -350,11 +350,11 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Apply {name}	“{name}” பாணியைப் பயன்படுத்து
 	Approximate path	பாதையை தோராயமாக்கு
 	Arabic	அரபு
-	Arc Lower…	கீழ் வளைவு…
-	Arc Tool	வளைவு கருவி
-	Arc Upper…	மேல் வளைவு…
-	Arch…	வளைவுச் சட்டம்…
-	Arc…	வளைவு…
+	Arc Lower…	கீழ் வில்வளைவு…
+	Arc Tool	வில்வளைவுக் கருவி
+	Arc Upper…	மேல் வில்வளைவு…
+	Arch…	வளைவமைப்பு…
+	Arc…	வில்வளைவு…
 	Area / Path Type	பரப்பு / பாதை உரை
 	Area Graph Tool	பரப்பு வரைபடக் கருவி
 	Area Text Objects	பரப்பு உரைப் பொருட்கள்
@@ -568,7 +568,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Changed since the last Refresh.	கடைசிப் புதுப்பித்தலுக்குப் பிறகு மாறியுள்ளது.
 	Changes allowed:	அனுமதிக்கப்பட்ட மாற்றங்கள்:
 	Changes made since it was last saved will be lost.	கடைசியாகச் சேமித்ததிலிருந்து செய்த மாற்றங்கள் இழக்கப்படும்.
-	Changes the reference app's preferences	குறிப்புப் பயன்பாட்டின் விருப்பங்களை மாற்றுகிறது
+	Changes the reference app's preferences	குறிப்புச் செயலியின் விருப்பங்களை மாற்றுகிறது
 	Changing these settings changes how raster effects look when exported, flattened or expanded.	இந்த அமைப்புகளை மாற்றினால், ஏற்றுமதி, தட்டையாக்கல் அல்லது விரிவாக்கும்போது ராஸ்டர் விளைவுகளின் தோற்றம் மாறும்.
 	Channel 1	சேனல் 1
 	Channel 2	சேனல் 2
@@ -591,7 +591,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Checked	தேர்ந்தெடுக்கப்பட்டது
 	Chevron	அம்புக்குறி வடிவம்
 @msg	choice must be "merge" or "add", not `{choice}`	choice "merge" அல்லது "add" ஆக இருக்க வேண்டும், `{choice}` அல்ல
-@msg	Choose a circle or a perfect arc	ஒரு வட்டம் அல்லது சரியான வளைவைத் தேர்ந்தெடுக்கவும்
+@msg	Choose a circle or a perfect arc	ஒரு வட்டம் அல்லது சரியான வில்வளைவைத் தேர்ந்தெடுக்கவும்
 @msg	choose a destination folder	ஓர் இலக்கு கோப்புறையைத் தேர்ந்தெடுக்கவும்
 @msg	choose a direction to divide in	பிரிக்க ஒரு திசையைத் தேர்ந்தெடுக்கவும்
 	Choose a folder	ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்
@@ -1060,7 +1060,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Drag art here, or select it and click +. Hold Alt for one asset of several objects.	ஓவியத்தை இங்கே இழுக்கவும், அல்லது அதைத் தேர்ந்தெடுத்து + ஐச் சொடுக்கவும். பல பொருட்களுக்கு ஒரே சொத்தாக Alt ஐப் பிடிக்கவும்.
 	Drag art or swatches here, or use + to add the selection's colors and text styles.	ஓவியங்களையோ வண்ண மாதிரிகளையோ இங்கே இழுக்கவும், அல்லது தேர்வின் நிறங்களையும் உரை பாணிகளையும் சேர்க்க + ஐப் பயன்படுத்தவும்.
 	Drag onto art to apply this appearance	இந்தத் தோற்றத்தைப் பயன்படுத்த ஓவியத்தின் மேல் இழுக்கவும்
-	Drag out from a circle or arc for its radius, inwards for its diameter.	ஆரத்திற்கு வட்டம் அல்லது வளைவிலிருந்து வெளியே இழுக்கவும், விட்டத்திற்கு உள்நோக்கி இழுக்கவும்.
+	Drag out from a circle or arc for its radius, inwards for its diameter.	ஆரத்திற்கு வட்டம் அல்லது வில்வளைவிலிருந்து வெளியே இழுக்கவும், விட்டத்திற்கு உள்நோக்கி இழுக்கவும்.
 	Drag out from a corner, or click two straight lines, then click to place.	ஒரு மூலையிலிருந்து வெளியே இழுக்கவும், அல்லது இரண்டு நேர் கோடுகளைச் சொடுக்கி, பிறகு வைக்க சொடுக்கவும்.
 	Drag out from a segment, or click two points, then click to place.	ஒரு பகுதியிலிருந்து வெளியே இழுக்கவும், அல்லது இரண்டு புள்ளிகளைச் சொடுக்கி, பிறகு வைக்க சொடுக்கவும்.
 	Drag rings to rotate. Shift snaps to 15°.	சுழற்ற வளையங்களை இழுக்கவும். Shift 15° படிகளுக்கு பொருந்தும்.
@@ -1155,7 +1155,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Em Box Bottom/Left	Em பெட்டி கீழ்/இடது
 	Em Box Center	Em பெட்டி மையம்
 	Em Box Top/Right	Em பெட்டி மேல்/வலது
-	Embed Fonts (for other applications)	எழுத்துருக்களை உட்பொதி (பிற பயன்பாடுகளுக்காக)
+	Embed Fonts (for other applications)	எழுத்துருக்களை உட்பொதி (பிற செயலிகளுக்காக)
 	Embed Fonts (Glyphs Used)	எழுத்துருக்களை உட்பொதி (பயன்படுத்திய குறியெழுத்துகள்)
 	Embed ICC Profile	ICC சுயவிவரத்தை உட்பொதி
 	Embed ICC Profiles	ICC சுயவிவரங்களை உட்பொதி
@@ -1369,7 +1369,7 @@ file-filter	All readable files	படிக்கக்கூடிய அனை
 	Flare Tool Options	ஒளிக்கீற்றுக் கருவி விருப்பங்கள்
 	Flat Angle	தட்டையான கோணம்
 	Flat Blunt	தட்டையான மழுங்கல்
-	Flat Curve	தட்டையான வளைவு
+	Flat Curve	தட்டையான வளைவுக்கோடு
 	Flat Fan	தட்டையான விசிறி
 	Flat Image	தட்டையான படம்
 	Flat Logo	தட்டையான லோகோ
@@ -1495,7 +1495,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	Graphic Style Options…	வரைகலை பாணி விருப்பங்கள்…
 	Graphic Styles	வரைகலை பாணிகள்
 	Graphic Styles Options	வரைகலை பாணிகள் விருப்பங்கள்
-	Graphics Processor	வரைகலைச் செயலி
+	Graphics Processor	வரைகலைச் செயலாக்கி
 	Graphics: {adapter}	வரைகலை: {adapter}
 	Gravity	ஈர்ப்பு
 	Grays	சாம்பல்கள்
@@ -2095,11 +2095,11 @@ lighting	Light	ஒளி
 	Needs a key	ஒரு விசை தேவை
 	Needs Attention Only	கவனம் தேவைப்படுபவை மட்டும்
 	Needs dialogs	உரையாடல் பெட்டிகள் தேவை
-	Needs features only the reference app has	குறிப்புப் பயன்பாட்டில் மட்டுமே உள்ள அம்சங்கள் தேவை
+	Needs features only the reference app has	குறிப்புச் செயலியில் மட்டுமே உள்ள அம்சங்கள் தேவை
 	Needs files	கோப்புகள் தேவை
 	Needs menu commands	மெனு கட்டளைகள் தேவை
 	Needs nothing beyond plain JavaScript	வெறும் JavaScript தவிர வேறெதுவும் தேவையில்லை
-	Needs the desktop app	டெஸ்க்டாப் பயன்பாடு தேவை
+	Needs the desktop app	கணினிச் செயலி தேவை
 	Needs the document model	ஆவண மாதிரி தேவை
 	Needs the script language's own objects or directives	ஸ்கிரிப்ட் மொழியின் சொந்தப் பொருட்கள் அல்லது உத்தரவுகள் தேவை
 	Negative	எதிர்மறை
@@ -2156,7 +2156,7 @@ lighting	Light	ஒளி
 @msg	no active document	செயலில் உள்ள ஆவணம் இல்லை
 @msg	no active perspective plane	செயலில் உள்ள முன்னோக்குத் தளம் இல்லை
 @msg	no anchor points selected	நங்கூரப் புள்ளிகள் எதுவும் தேர்ந்தெடுக்கப்படவில்லை
-@msg	no app to open files here	இங்கே கோப்புகளைத் திறக்க பயன்பாடு இல்லை
+@msg	no app to open files here	இங்கே கோப்புகளைத் திறக்க செயலி இல்லை
 @msg	no artboard	கலைப்பலகை இல்லை
 @msg	no artboard {i} (0-based; the document has {_1})	கலைப்பலகை {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {_1} உள்ளது)
 @msg	no artboard {i} (0-based; the document has {count})	கலைப்பலகை {i} இல்லை (0 இலிருந்து எண்ணப்படும்; ஆவணத்தில் {count} உள்ளது)
@@ -2298,7 +2298,7 @@ lighting	Light	ஒளி
 @msg	not a font file	எழுத்துரு கோப்பு அல்ல
 @msg	not a graphic style library (format `{_1}`)	வரைகலை பாணி நூலகம் அல்ல (வடிவம் `{_1}`)
 @msg	not a PSD file	PSD கோப்பு அல்ல
-	Not a script for the reference app	குறிப்புப் பயன்பாட்டுக்கான ஸ்கிரிப்ட் அல்ல
+	Not a script for the reference app	குறிப்புச் செயலிக்கான ஸ்கிரிப்ட் அல்ல
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	குறுக்குவழித் தொகுப்பு அல்ல: உரை சாய்வுப் பெயர் மற்றும் திறக்கும் பிரேஸுடன் தொடங்கவில்லை
 @msg	not a stored central record	சேமிக்கப்பட்ட மைய பதிவு அல்ல
 @msg	not a valid plug-in module: {0}	சரியான செருகுநிரல் தொகுதி அல்ல: {0}
@@ -2452,7 +2452,7 @@ lighting	Light	ஒளி
 	Opened with {} note(s): {}	{} குறிப்பு(கள்) உடன் திறக்கப்பட்டது: {}
 @msg	Opened {url}	{url} திறக்கப்பட்டது
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	திறக்கும்போது VectorCraft இன்னும் படிக்க முடியாதவை ({what}) விடப்பட்டன, எனவே அதை மாற்றினால் அவை என்றென்றும் இழக்கப்படும். வைத்திருக்க வேறு பெயரில் சேமிக்கவும்.
-	Opens files in other apps	பிற பயன்பாடுகளில் கோப்புகளைத் திறக்கும்
+	Opens files in other apps	பிற செயலிகளில் கோப்புகளைத் திறக்கும்
 	Opens network connections	பிணைய இணைப்புகளைத் திறக்கும்
 	Optical Margin Alignment	ஒளியியல் ஓர சீரமைப்பு
 	Optimize for fast web view	விரைவான இணைய பார்வைக்கு உகப்பாக்கு
@@ -2684,8 +2684,8 @@ file-filter	PDF-compatible .ai	PDF-இணக்கமான .ai
 	Preview (1 inch on the page)	முன்காட்சி (பக்கத்தில் 1 அங்குலம்)
 	Preview All Layers	அனைத்து அடுக்குகளையும் முன்காட்சி காண்
 	Preview in Browser	உலாவியில் முன்காட்சி காண்
-	Preview in Browser needs the desktop app (the web downloads files instead)	உலாவியில் முன்காட்சிக்கு டெஸ்க்டாப் பயன்பாடு தேவை (இணையத்தில் கோப்புகள் பதிவிறக்கப்படும்)
-@msg	Preview in Browser needs the desktop app (the web downloads files instead)	உலாவியில் முன்காட்சிக்கு டெஸ்க்டாப் பயன்பாடு தேவை (இணையத்தில் கோப்புகள் பதிவிறக்கப்படும்)
+	Preview in Browser needs the desktop app (the web downloads files instead)	உலாவியில் முன்காட்சிக்கு கணினிச் செயலி தேவை (இணையத்தில் கோப்புகள் பதிவிறக்கப்படும்)
+@msg	Preview in Browser needs the desktop app (the web downloads files instead)	உலாவியில் முன்காட்சிக்கு கணினிச் செயலி தேவை (இணையத்தில் கோப்புகள் பதிவிறக்கப்படும்)
 	Preview Mode	முன்காட்சிப் பயன்முறை
 	Preview the document as it is now	ஆவணத்தை இப்போது உள்ளபடியே முன்காட்சி காண்
 	Previous Artboard	முந்தைய கலைப்பலகை
@@ -3010,7 +3010,7 @@ diagnostics	render	காட்சியாக்கு
 	Round Blunt	வட்ட மழுங்கல்
 	Round Cap	வட்ட முனை
 	Round Corners…	மூலைகளை வட்டமாக்கு…
-	Round Curve	வட்ட வளைவு
+	Round Curve	வட்ட வளைவுக்கோடு
 	Round Fan	வட்ட விசிறி
 	Round Join	வட்ட இணைப்பு
 	Round Point	வட்ட முனை
@@ -3256,7 +3256,7 @@ diagnostics	render	காட்சியாக்கு
 @msg	selection has no bounds	தேர்வுக்கு எல்லைகள் இல்லை
 	Selection Only	தேர்வு மட்டும்
 	Send to Current Layer	தற்போதைய அடுக்கிற்கு அனுப்பு
-	Sends messages to other apps	பிற பயன்பாடுகளுக்குச் செய்திகளை அனுப்பும்
+	Sends messages to other apps	பிற செயலிகளுக்குச் செய்திகளை அனுப்பும்
 @msg	Sent to {_1}	{_1} க்கு அனுப்பப்பட்டது
 	Sentence case	வாக்கிய எழுத்து
 	Separate colors into rows	நிறங்களை வரிசைகளாகப் பிரி
@@ -3427,7 +3427,7 @@ diagnostics	render	காட்சியாக்கு
 	Smooth	மென்மையாக்கு
 	Smooth Color	மென்மையான நிறம்
 	Smooth Tool	மென்மையாக்கும் கருவி
-	Snap Curves To Lines	வளைவுகளை கோடுகளுடன் பொருத்து
+	Snap Curves To Lines	வளைவுக்கோடுகளைக் கோடுகளுடன் பொருத்து
 	Snap Options	பொருத்தும் விருப்பங்கள்
 	Snap to Glyph	குறியெழுத்துடன் பொருத்து
 	Snap to Pixel	பிக்சலுடன் பொருத்து
@@ -3639,7 +3639,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the art on them differs from the page's in {_1}% of it	அவற்றின் ஓவியம் பக்கத்தின் ஓவியத்திலிருந்து அதன் {_1}% இல் வேறுபடுகிறது
 @msg	the art on them differs from the page's in {_1}% of it: they come from its editing data all the same	அவற்றின் ஓவியம் பக்கத்தின் ஓவியத்திலிருந்து அதன் {_1}% இல் வேறுபடுகிறது: இருந்தாலும் அவை அதன் திருத்தத் தரவிலிருந்தே வருகின்றன
 @msg	the artboard to fit must be a positive size up to {_1} pt	பொருத்த வேண்டிய கலைப்பலகை {_1} pt வரையிலான நேர்மறை அளவாக இருக்க வேண்டும்
-@msg	the background worker stopped	பின்னணிச் செயலி நின்றுவிட்டது
+@msg	the background worker stopped	பின்னணிச் செயலாக்கி நிறுத்தப்பட்டது
 @msg	the blend has no spine	கலப்பில் முதுகெலும்பு இல்லை
 	The bounds of the visible art.	தெரியும் ஓவியத்தின் எல்லைகள்.
 	The cell shows the type object's text as HTML.	கலம் உரைப் பொருளின் உரையை HTML ஆகக் காட்டுகிறது.
@@ -3674,7 +3674,7 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	the file's layers weren't read from its editing data ({_1}): they come from its PDF part	கோப்பின் அடுக்குகள் அதன் திருத்தத் தரவிலிருந்து படிக்கப்படவில்லை ({_1}): அவை அதன் PDF பகுதியிலிருந்து வருகின்றன
 @msg	the file's preview header points outside the file	கோப்பின் முன்காட்சித் தலைப்பு கோப்புக்கு வெளியே சுட்டுகிறது
 @msg	the files come to more than 1 GB: add fewer at a time	கோப்புகள் மொத்தம் 1 GB க்கு மேல்: ஒரு முறைக்கு குறைவாகச் சேர்க்கவும்
-@msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	முதலில் முயன்ற வரைகலைச் செயலியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே VectorCraft {summary} இல் மீண்டும் தொடங்கியது
+@msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	முதலில் முயன்ற வரைகலைச் செயலாக்கியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே VectorCraft {summary} இல் மீண்டும் தொடங்கியது
 @msg	The graphics were lost and couldn't be restarted.	வரைகலைகள் இழக்கப்பட்டன, அவற்றை மறுதொடக்கம் செய்ய முடியவில்லை.
 @msg	The graphics were lost and have been restarted	வரைகலைகள் இழக்கப்பட்டு மறுதொடக்கம் செய்யப்பட்டன
 @msg	the guide is on a hidden or locked layer	வழிகாட்டி மறைக்கப்பட்ட அல்லது பூட்டப்பட்ட அடுக்கில் உள்ளது
@@ -3685,8 +3685,8 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	The image was traced at {_1} × {_2} pixels, scaled down from {_3} × {_4} ({_5} megapixels at most).	படம் {_3} × {_4} இலிருந்து குறைக்கப்பட்டு {_1} × {_2} பிக்சல்களில் தடமறியப்பட்டது (அதிகபட்சம் {_5} மெகாபிக்சல்கள்).
 @msg	the image's pixels can't be read	படத்தின் பிக்சல்களைப் படிக்க முடியவில்லை
 @msg	the image's pixels don't match its size	படத்தின் பிக்சல்கள் அதன் அளவுடன் பொருந்தவில்லை
-@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	சாளரம் தோன்றுவதற்கு முன் VectorCraft இன் கடைசித் தொடக்கம் {name} இல் முடிந்தது, எனவே அது {summary} இல் தொடங்கியது. அந்த வரைகலைச் செயலியை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
-@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	வரைகலைச் செயலிகளைப் பட்டியலிடும்போது VectorCraft இன் கடைசித் தொடக்கம் முடிந்தது, எனவே அது OpenGL மட்டும் கொண்டு {summary} இல் தொடங்கியது. பிற வரைகலைப் பின்தளங்களை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
+@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	சாளரம் தோன்றுவதற்கு முன் VectorCraft இன் கடைசித் தொடக்கம் {name} இல் முடிந்தது, எனவே அது {summary} இல் தொடங்கியது. அந்த வரைகலைச் செயலாக்கியை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
+@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	வரைகலைச் செயலாக்கிகளைப் பட்டியலிடும்போது VectorCraft இன் கடைசித் தொடக்கம் முடிந்தது, எனவே அது OpenGL மட்டும் கொண்டு {summary} இல் தொடங்கியது. பிற வரைகலைப் பின்தளங்களை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
 @msg	the layer has no objects to clip by	அடுக்கில் வெட்ட பொருட்கள் இல்லை
 @msg	the layer or group is locked	அடுக்கு அல்லது குழு பூட்டப்பட்டுள்ளது
 @msg	the layer to flatten into is hidden	தட்டையாக்க வேண்டிய அடுக்கு மறைக்கப்பட்டுள்ளது
@@ -3746,14 +3746,14 @@ file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்�
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	இந்தக் கோப்பு PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்டது, அதன் திருத்தத் தரவைப் படிக்க முடியவில்லை ({why})
 @msg	this file's PostScript couldn't be read ({why}): {what}	இந்தக் கோப்பின் PostScript ஐப் படிக்க முடியவில்லை ({why}): {what}
 @msg	this format holds one artboard: export several as PDF or with document.exportForScreens	இந்த வடிவம் ஒரு கலைப்பலகையை மட்டுமே வைத்திருக்கும்: பலவற்றை PDF ஆகவோ document.exportForScreens மூலமாகவோ ஏற்றுமதி செய்யவும்
-@msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	இது DWG வரைபடம், இதைப் படிக்க முடியாது: CAD பயன்பாட்டிலிருந்து ASCII DXF ஆகச் சேமித்து அதைத் திறக்கவும்
+@msg	this is a DWG drawing, which can't be read: save it from the CAD app as an ASCII DXF and open that	இது DWG வரைபடம், இதைப் படிக்க முடியாது: CAD செயலியிலிருந்து ASCII DXF ஆகச் சேமித்து அதைத் திறக்கவும்
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	இது ஒரு PostScript கோப்பு (பழைய வடிவத்தில் அல்லது PDF இணக்கத்தன்மை இல்லாமல் சேமிக்கப்பட்ட .ai, அல்லது ஒரு EPS கோப்பு), PDF அல்ல: கோப்பு › திற மற்றும் கோப்பு › இடு ஆகியவை அதை EPS ஆகப் படிக்கும்
 @msg	this is not a PostScript file	இது ஒரு PostScript கோப்பு அல்ல
 @msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	இது தட்டை நிறச் சின்னம் அல்ல ({_1}% திடப் பகுதிகள் சில தட்டை நிறங்களுடன் பொருந்துகின்றன), எனவே தட்டை சின்னப் பயன்முறை அதன் சாய்வுகளைத் திட்டுகளாக மாற்றிவிடும்: அதற்குப் பதிலாக நிறப் பயன்முறையைப் பயன்படுத்தவும்
 	This library is empty	இந்த நூலகம் காலியாக உள்ளது
 	This library is empty.	இந்த நூலகம் காலியாக உள்ளது.
 	This panel is on the roadmap (see the parity plan).	இந்தப் பலகம் வழித்திட்டத்தில் உள்ளது (சமநிலைத் திட்டத்தைப் பார்க்கவும்).
-@msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	இந்த PostScript கோப்பைப் படிக்க முடியவில்லை ({why}): அதை உருவாக்கிய பயன்பாட்டில் PDF அல்லது SVG ஆகச் சேமிக்கவும்
+@msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	இந்த PostScript கோப்பைப் படிக்க முடியவில்லை ({why}): அதை உருவாக்கிய செயலியில் PDF அல்லது SVG ஆகச் சேமிக்கவும்
 @msg	This shortcut file is in a form VectorCraft can't read.	இந்தக் குறுக்குவழிக் கோப்பு VectorCraft படிக்க முடியாத வடிவில் உள்ளது.
 	This system has no screen color sampler	இந்த அமைப்பில் திரை நிற மாதிரி எடுப்பான் இல்லை
 @msg	this system has no screen color sampler	இந்த அமைப்பில் திரை நிற மாதிரி எடுப்பான் இல்லை
@@ -4026,7 +4026,7 @@ diagnostics	ui	இடைமுகம்
 	VectorCraft Defaults	VectorCraft இயல்புநிலைகள்
 	VectorCraft didn't quit normally last time. These documents had unsaved changes:	கடைசி முறை VectorCraft சரியாக மூடப்படவில்லை. இந்த ஆவணங்களில் சேமிக்கப்படாத மாற்றங்கள் இருந்தன:
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft ஆவணங்கள்: ஒரு பூட்டப்பட்ட பொருள், கோப்பு மாறும்போது புதுப்பிக்கப்படும்.
-@msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft பிற பயன்பாடுகளின் அல்லது கணினியின் கோப்புறைகளைத் தேடாது: {path}
+@msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft பிற செயலிகளின் அல்லது கணினியின் கோப்புறைகளைத் தேடாது: {path}
 @msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	VectorCraft Users இல் உள்ள Shared அல்லது Public கோப்புறையைத் தேடாது: {path}
 @msg	VectorCraft failed to start: {e}	VectorCraft தொடங்கத் தவறிவிட்டது: {e}
 	VectorCraft Generic CMYK (SWOP-like)	VectorCraft பொது CMYK (SWOP போன்றது)
@@ -4036,7 +4036,7 @@ diagnostics	ui	இடைமுகம்
 	VectorCraft read this script without running it.	VectorCraft இந்த ஸ்கிரிப்டை இயக்காமல் படித்தது.
 	VectorCraft Swatches (.vcswatches)	VectorCraft வண்ண மாதிரிகள் (.vcswatches)
 file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
-@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	VectorCraft இன் Fonts கோப்புறை இங்கே அமைக்கப்படவில்லை: டெஸ்க்டாப் பயன்பாடும் vectorcraft-cli உம் அதை அமைக்கின்றன
+@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	VectorCraft இன் Fonts கோப்புறை இங்கே அமைக்கப்படவில்லை: கணினிச் செயலியும் vectorcraft-cli உம் அதை அமைக்கின்றன
 	Vectors	திசையன்கள்
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	பதிப்பு {0} கோப்புகளை அழுத்த முடியாது: பதிப்பு {COMPRESSED_SINCE} மற்றும் அதற்குப் பிந்தையவை மட்டுமே அழுத்தப்பட்ட கோப்புகளைத் திறக்கும்
 	Version {version} — open-source vector illustration in pure Rust.	பதிப்பு {version}: தூய Rust இல் திறந்த மூல திசையன் ஓவியம்.
@@ -4144,7 +4144,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 @msg	{command} didn't create an object	{command} ஒரு பொருளை உருவாக்கவில்லை
 	{count} file(s) in {folder}{note}. Show the package folder?	{folder}{note} இல் {count} கோப்பு(கள்). தொகுப்புக் கோப்புறையைக் காட்டவா?
 	{count} folder(s) or file(s) couldn't be read	{count} கோப்புறை(கள்) அல்லது கோப்பு(கள்) படிக்க முடியவில்லை
-	{count} folder(s) skipped, such as other apps' and the system's folders and hidden ones	பிற பயன்பாடுகள் மற்றும் கணினியின் கோப்புறைகள் மற்றும் மறைக்கப்பட்டவை போன்ற {count} கோப்புறை(கள்) தவிர்க்கப்பட்டன
+	{count} folder(s) skipped, such as other apps' and the system's folders and hidden ones	பிற செயலிகள் மற்றும் கணினியின் கோப்புறைகள் மற்றும் மறைக்கப்பட்டவை போன்ற {count} கோப்புறை(கள்) தவிர்க்கப்பட்டன
 	{count} linked file(s) not found	{count} இணைக்கப்பட்ட கோப்பு(கள்) கிடைக்கவில்லை
 	{count} linked image(s) changed on disk. Show the new versions?	வட்டில் {count} இணைக்கப்பட்ட படம்(கள்) மாறின. புதிய பதிப்புகளைக் காட்டவா?
 	{count} linked image(s) changed since this document was saved. Show the new versions?	இந்த ஆவணம் சேமிக்கப்பட்டதிலிருந்து {count} இணைக்கப்பட்ட படம்(கள்) மாறின. புதிய பதிப்புகளைக் காட்டவா?
@@ -4157,7 +4157,7 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	{file}, line {line}	{file}, வரி {line}
 	{folders} folder(s) and {files} file(s) searched	{folders} கோப்புறை(கள்) மற்றும் {files} கோப்பு(கள்) தேடப்பட்டன
 	{format} Options	{format} விருப்பங்கள்
-@msg	{id} opens another app: only the person at the keyboard can run it	{id} மற்றொரு பயன்பாட்டைத் திறக்கிறது: விசைப்பலகையில் இருக்கும் நபர் மட்டுமே இதை இயக்க முடியும்
+@msg	{id} opens another app: only the person at the keyboard can run it	{id} மற்றொரு செயலியைத் திறக்கிறது: விசைப்பலகையில் இருக்கும் நபர் மட்டுமே இதை இயக்க முடியும்
 @msg	{key} must be a finite coordinate	{key} ஒரு வரம்புக்குட்பட்ட ஆயத்தொலைவாக இருக்க வேண்டும்
 	{kind} Gradient	{kind} சாய்வு
 	{kind} Style Options…	{kind} பாணி விருப்பங்கள்…
@@ -4211,3 +4211,6 @@ file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
 	“{name}” already exists. Replace it?	“{name}” ஏற்கனவே உள்ளது. அதை மாற்றவா?
 @msg	“{name}” is not a file	“{name}” ஒரு கோப்பு அல்ல
 	⚠ {chord} was already used by {names} — it has been removed there.	⚠ {chord} ஏற்கனவே {names} ஆல் பயன்படுத்தப்பட்டது — அங்கிருந்து அகற்றப்பட்டது.
+	Arc	வில்வளைவு
+	Curve	வளைவுக்கோடு
+	Curves…	வளைவுக்கோடுகள்…

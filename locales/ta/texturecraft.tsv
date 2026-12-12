@@ -743,7 +743,7 @@
 	Skew Correction Method	சாய்வுத் திருத்த முறை
 	Slope Blur	சரிவு மங்கல்
 	Slope scale	சரிவு அளவு விகிதம்
-	Smart masks	ஸ்மார்ட் மறைப்புகள்
+	Smart masks	திறன்மிகு மறைப்புகள்
 	Smart material saved to {path}	ஸ்மார்ட் பொருள் {path} இல் சேமிக்கப்பட்டது
 	Smart materials	ஸ்மார்ட் பொருள்கள்
 	Smooth	மென்மையான
@@ -897,3 +897,99 @@
 	{n} control points. Click the mesh (or the 2D view) to add points and drag them to adjust; click the first point to close the path. Enter paints it with the brush (a closed, filled path fills its inside), Esc cancels.	{n} கட்டுப்பாட்டுப் புள்ளிகள். புள்ளிகளைச் சேர்க்க வலைப்பின்னலை (அல்லது 2D காட்சியை) சொடுக்கி, சரிசெய்ய அவற்றை இழுக்கவும்; பாதையை மூட முதல் புள்ளியைச் சொடுக்கவும். Enter அதைத் தூரிகையால் தீட்டும் (மூடிய, நிரப்பிய பாதை அதன் உள்ளே நிரப்பும்), Esc ரத்துசெய்யும்.
 	{n} items share a shortcut; the first one listed wins.	{n} உருப்படிகள் ஒரு குறுக்குவழியைப் பகிர்கின்றன; பட்டியலில் முதலில் உள்ளது வெல்லும்.
 	{pattern} (scale {scale}, seed {seed})	{pattern} (அளவு விகிதம் {scale}, விதை {seed})
+	A layout named {name} already exists. Replace it?	{name} என்ற பெயரில் ஒரு தளவமைப்பு ஏற்கனவே உள்ளது. அதை மாற்றவா?
+	Aligned	சீரமைக்கப்பட்டது
+	Alt+click: show only this layer. Alt+Shift+click: without its mask.	Alt+சொடுக்கு: இந்த அடுக்கை மட்டும் காட்டு. Alt+Shift+சொடுக்கு: அதன் மறைப்பு இல்லாமல்.
+	Apply smart mask {name}	திறன்மிகு மறைப்பு {name} ஐப் பயன்படுத்துதல்
+	Back view	பின் காட்சி
+	Bottom view	கீழ்க் காட்சி
+	Brush flow (left/right) and angle (up/down)	தூரிகை ஓட்டம் (இடது/வலது), கோணம் (மேல்/கீழ்)
+	Brush size (left/right) and hardness (up/down)	தூரிகை அளவு (இடது/வலது), கடினத்தன்மை (மேல்/கீழ்)
+	Brush size (wheel up smaller, down larger)	தூரிகை அளவு (சக்கரம் மேலே சிறிதாக்கும், கீழே பெரிதாக்கும்)
+	Brush size and hardness in fine steps	தூரிகை அளவும் கடினத்தன்மையும் நுண்ணிய படிகளில்
+	Channels dragged	இழுக்கப்படும் சேனல்கள்
+	Click (Path tool)	சொடுக்கு (பாதைக் கருவி)
+	Click the first point (Path tool)	முதல் புள்ளியைச் சொடுக்கு (பாதைக் கருவி)
+	Click the model to place the symmetry plane there (Esc cancels)	சமச்சீர் தளத்தை அங்கே வைக்க மாதிரியைச் சொடுக்கவும் (Esc ரத்துசெய்யும்)
+	Clone on {layer}	{layer} இல் குளோன் செய்தல்
+	Clone: pick the point to copy from	குளோன்: நகலெடுக்க வேண்டிய புள்ளியைத் தேர்ந்தெடு
+	Copy mask to clipboard	மறைப்பைக் கிளிப்போர்டுக்கு நகலெடு
+	Create smart mask	திறன்மிகு மறைப்பை உருவாக்கு
+	Ctrl + LMB drag	Ctrl + LMB இழுப்பு
+	Ctrl + RMB drag	Ctrl + RMB இழுப்பு
+	Ctrl + Shift + LMB	Ctrl + Shift + LMB
+	Ctrl + Shift + RMB drag	Ctrl + Shift + RMB இழுப்பு
+	Ctrl + wheel	Ctrl + சக்கரம்
+	Delete the layout {name}?	{name} தளவமைப்பை நீக்கவா?
+	Delete the template "{name}"? Its file is removed and this cannot be undone.	"{name}" வார்ப்புருவை நீக்கவா? அதன் கோப்பு நீக்கப்படும், இதைச் செயல்தவிர்க்க முடியாது.
+	Discard changes	மாற்றங்களை நிராகரி
+	Draw snapped straight lines	ஒட்டிய நேர்கோடுகளை வரை
+	Edit path {n}	பாதை {n} திருத்தம்
+	Erase mask of {layer}	{layer} இன் மறைப்பில் அழித்தல்
+	Erase on {layer}	{layer} இல் அழித்தல்
+	Esc (Path tool)	Esc (பாதைக் கருவி)
+	Export mask to file...	மறைப்பைக் கோப்புக்கு ஏற்றுமதி செய்...
+	File not found	கோப்பு கிடைக்கவில்லை
+	Finish or cancel the path first; it is in the 2D view	முதலில் பாதையை முடிக்கவும் அல்லது ரத்துசெய்யவும்; அது 2D காட்சியில் உள்ளது
+	Finish or cancel the path first; it is in the 3D view	முதலில் பாதையை முடிக்கவும் அல்லது ரத்துசெய்யவும்; அது 3D காட்சியில் உள்ளது
+	Frame texture set	இழையமைப்புத் தொகுப்பைக் காட்சியில் பொருத்து
+	Front view	முன் காட்சி
+	Keep editing	தொடர்ந்து திருத்து
+	LMB drag on a point (Path tool)	ஒரு புள்ளியின் மீது LMB இழுப்பு (பாதைக் கருவி)
+	Left view	இடது காட்சி
+	MASK: {layer}	மறைப்பு: {layer}
+	Manage layouts...	தளவமைப்புகளை நிர்வகி...
+	Mask copied to the clipboard	மறைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது
+	My smart masks	என் திறன்மிகு மறைப்புகள்
+	Name of the layout	தளவமைப்பின் பெயர்
+	Navigation buttons	வழிசெலுத்தல் பொத்தான்கள்
+	No saved layouts	சேமித்த தளவமைப்புகள் இல்லை
+	Not aligned: every stroke starts at the source. V + click sets a new source.	சீரமைக்கப்படவில்லை: ஒவ்வொரு தீற்றும் மூலத்திலிருந்து தொடங்கும். V + சொடுக்கு புதிய மூலத்தை அமைக்கும்.
+	On: the offset from the first stroke is kept. Off: every stroke starts at the source point.	இயக்கத்தில்: முதல் தீற்றிலிருந்து உள்ள இடப்பெயர்ச்சி தக்கவைக்கப்படும். முடக்கத்தில்: ஒவ்வொரு தீற்றும் மூலப் புள்ளியிலிருந்து தொடங்கும்.
+	Orbit (3D view)	சுழற்றிப் பார் (3D காட்சி)
+	Orbit: press and drag to turn the view around the model	சுழற்றிப் பார்: மாதிரியைச் சுற்றிக் காட்சியைத் திருப்ப அழுத்தி இழுக்கவும்
+	Paint a straight line from where the last stroke ended	கடைசித் தீற்று முடிந்த இடத்திலிருந்து நேர்கோடு தீட்டு
+	Paint mask of {layer}	{layer} இன் மறைப்பில் தீட்டல்
+	Paint on {layer}	{layer} இல் தீட்டல்
+	Pan: press and drag to move the view	நகர்த்தல்: காட்சியை நகர்த்த அழுத்தி இழுக்கவும்
+	Path: add a point; on the curve it inserts one	பாதை: ஒரு புள்ளியைச் சேர்க்கும்; வளைவுக்கோட்டின் மீது இடையில் ஒன்றைச் செருகும்
+	Path: apply it with the brush	பாதை: தூரிகையால் அதைத் தீட்டு
+	Path: cancel it	பாதை: அதை ரத்துசெய்
+	Path: close it (needs 3 points)	பாதை: அதை மூடு (3 புள்ளிகள் தேவை)
+	Path: move the point	பாதை: புள்ளியை நகர்த்து
+	Path: remove the selected or last point	பாதை: தேர்ந்தெடுத்த அல்லது கடைசிப் புள்ளியை நீக்கு
+	Pick point	புள்ளியைத் தேர்ந்தெடு
+	Position X	நிலை X
+	Position Y	நிலை Y
+	Projection mask of {layer}	{layer} இன் மறைப்பில் வீழ்ப்பு
+	Projection on {layer}	{layer} இல் வீழ்ப்பு
+	Projection paints in the 3D view	வீழ்ப்பு 3D காட்சியில் தீட்டுகிறது
+	Quick mask stroke	விரைவு மறைப்புத் தீற்று
+	RMB drag	RMB இழுப்பு
+	Reset panel layout	பலகத் தளவமைப்பை மீட்டமை
+	Right view	வலது காட்சி
+	Right-click a layer > Create smart mask	ஓர் அடுக்கை வலது சொடுக்கு > திறன்மிகு மறைப்பை உருவாக்கு
+	Save current layout as...	தற்போதைய தளவமைப்பை இவ்வாறு சேமி...
+	Saved layout {name}	{name} தளவமைப்பு சேமிக்கப்பட்டது
+	Shift + LMB	Shift + LMB
+	Shift + RMB drag	Shift + RMB இழுப்பு
+	Smart mask saved to {path}	திறன்மிகு மறைப்பு {path} இல் சேமிக்கப்பட்டது
+	Smudge on {layer}	{layer} இல் தேய்த்தல்
+	Solo layer	தனி அடுக்கு
+	Solo layer without its mask	மறைப்பு இல்லாமல் தனி அடுக்கு
+	Solo: {layer}	தனி: {layer}
+	Solo: {layer} (mask ignored)	தனி: {layer} (மறைப்பு புறக்கணிக்கப்பட்டது)
+	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	'{name}' இழையமைப்புத் தொகுப்பு தீட்டுவதற்குச் செயலில் இல்லை. இழையமைப்புத் தொகுப்புகள் பட்டியலில் அதைத் தேர்ந்தெடுக்கவும்.
+	That name is taken	அந்தப் பெயர் ஏற்கனவே பயன்பாட்டில் உள்ளது
+	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	"{name}" வார்ப்புருவின் கடைசித் திருத்தம் சேமிக்கப்படவில்லை: {error}. வேறொன்றுக்கு மாறினால் அது கைவிடப்படும்.
+	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	இவை தூரிகையின் பொருள் சேனல்கள்; தீட்டு எழுதுவதும் பொருள் தாவல் காட்டுவதும் இவையே. தேர்ந்தெடுத்த அடுக்கில் இல்லாத சேனல் தவிர்க்கப்படும்.
+	Top view	மேல் காட்சி
+	Turn the environment light (3D view)	சூழல் ஒளியைச் சுழற்று (3D காட்சி)
+	Write 1 minus the value in this channel	இந்தச் சேனலில் 1 இலிருந்து மதிப்பைக் கழித்து எழுது
+	Zoom: press and drag up to move closer, down to move away	பெரிதாக்கம்: அருகே செல்ல அழுத்தி மேலே இழுக்கவும், விலகிச் செல்லக் கீழே இழுக்கவும்
+	Zoom: press and drag up to zoom in, down to zoom out	பெரிதாக்கம்: பெரிதாக்க அழுத்தி மேலே இழுக்கவும், சிறிதாக்கக் கீழே இழுக்கவும்
+	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: தேர்ந்தெடுத்த அடுக்கின் மறைப்பை மாற்று (அல்லது அதைக் குவியலில் உள்ள ஓர் அடுக்கின் மீது இழுக்கவும்)
+	{key} + LMB	{key} + LMB
+	{key} + LMB drag	{key} + LMB இழுப்பு
+	{key} + MMB drag	{key} + MMB இழுப்பு
+	{key} + RMB drag	{key} + RMB இழுப்பு

@@ -20,7 +20,7 @@
 	3D mesh	3D வலைப்பின்னல்
 	3D MESH	3D வலைப்பின்னல்
 	3D meshes	3D வலைப்பின்னல்கள்
-	3D texture painting: layers, masks, smart materials, mesh map baking and export.	3D இழையமைப்பு ஓவியம்: அடுக்குகள், மறைப்புகள், ஸ்மார்ட் பொருள்கள், வலைப்பின்னல் வரைபடச் சுடுதல், ஏற்றுமதி.
+	3D texture painting: layers, masks, smart materials, mesh map baking and export.	3D இழையமைப்பு ஓவியம்: அடுக்குகள், மறைப்புகள், திறன்மிகு பொருள்கள், வலைப்பின்னல் வரைபடச் சுடுதல், ஏற்றுமதி.
 	3D view only	3D காட்சி மட்டும்
 	3D/2D views	3D/2D காட்சிகள்
 	A click fills what is under it; a dragged rectangle fills what it selects as it grows	சொடுக்கினால் அதன் கீழுள்ளது நிரம்பும்; இழுத்த செவ்வகம் வளரும்போது அது தேர்ந்தெடுப்பதை நிரப்பும்
@@ -50,7 +50,7 @@
 	Add output	வெளியீட்டைச் சேர்
 	Add paint	வண்ணத்தைச் சேர்
 	Add paint layer	வண்ண அடுக்கைச் சேர்
-	Add smart material from the shelf	அலமாரியிலிருந்து ஸ்மார்ட் பொருளைச் சேர்
+	Add smart material from the shelf	அலமாரியிலிருந்து திறன்மிகு பொருளைச் சேர்
 	Add to the layer content	அடுக்கின் உள்ளடக்கத்தில் சேர்
 	Add to the mask	மறைப்பில் சேர்
 	Add white mask	வெள்ளை மறைப்பைச் சேர்
@@ -85,7 +85,7 @@
 	Auto Tonemapping	தானியங்கு தொனிப் பொருத்தம்
 	Automatic (from the mesh UVs)	தானியங்கி (வலைப்பின்னலின் UV களிலிருந்து)
 	Autosave every	தானியங்கு சேமிப்பு இடைவெளி
-	Autosaves, smart materials, presets, templates and UI layouts go to the data folder. A new folder applies on restart; files already saved stay where they are.	தானியங்கு சேமிப்புகள், ஸ்மார்ட் பொருள்கள், முன்னமைவுகள், வார்ப்புருக்கள், இடைமுகத் தளவமைப்புகள் ஆகியவை தரவுக் கோப்புறையில் சேரும். புதிய கோப்புறை மறுதொடக்கத்தில் நடைமுறைக்கு வரும்; ஏற்கெனவே சேமித்த கோப்புகள் இருந்த இடத்திலேயே இருக்கும்.
+	Autosaves, smart materials, presets, templates and UI layouts go to the data folder. A new folder applies on restart; files already saved stay where they are.	தானியங்கு சேமிப்புகள், திறன்மிகு பொருள்கள், முன்னமைவுகள், வார்ப்புருக்கள், இடைமுகத் தளவமைப்புகள் ஆகியவை தரவுக் கோப்புறையில் சேரும். புதிய கோப்புறை மறுதொடக்கத்தில் நடைமுறைக்கு வரும்; ஏற்கெனவே சேமித்த கோப்புகள் இருந்த இடத்திலேயே இருக்கும்.
 	Average Normals	சராசரி இயல்புகள்
 	Axis	அச்சு
 	Axis position	அச்சு நிலை
@@ -205,7 +205,7 @@
 	Count	எண்ணிக்கை
 	Count per stamp	ஒரு முத்திரைக்கான எண்ணிக்கை
 	Crate	மரப்பெட்டி
-	Create smart material	ஸ்மார்ட் பொருளை உருவாக்கு
+	Create smart material	திறன்மிகு பொருளை உருவாக்கு
 	Ctrl+right-drag in a view sets the size and hardness, Ctrl+left-drag the flow and angle.	காட்சியில் Ctrl+வலது இழுப்பு அளவையும் கடினத்தன்மையையும், Ctrl+இடது இழுப்பு ஓட்டத்தையும் கோணத்தையும் அமைக்கும்.
 	Cube	கனசதுரம்
 	Current layer	தற்போதைய அடுக்கு
@@ -502,7 +502,7 @@
 	Move up	மேலே நகர்த்து
 	Moves the surface by the height channel on a finer copy of the mesh, at the height to normal strength (viewport only: painting follows the base surface)	உயரச் சேனலைக் கொண்டு வலைப்பின்னலின் நுண்ணிய நகலில், உயரத்திலிருந்து இயல்பு வலிமைக்கேற்ப மேற்பரப்பை நகர்த்தும் (காட்சிப்புலத்தில் மட்டும்: வண்ணம் தீட்டுதல் அடிப்படை மேற்பரப்பைப் பின்பற்றும்)
 	My brushes	எனது தூரிகைகள்
-	My smart materials	என் ஸ்மார்ட் பொருள்கள்
+	My smart materials	என் திறன்மிகு பொருள்கள்
 	Name each file after its texture set, like Body_normal.png	ஒவ்வொரு கோப்புக்கும் அதன் இழையமைப்புத் தொகுப்பின் பெயரை இடு, Body_normal.png போல
 	New project	புதிய திட்டம்
 	New project...	புதிய திட்டம்...
@@ -666,7 +666,7 @@
 	Restore every default shortcut	ஒவ்வோர் இயல்புநிலைக் குறுக்குவழியையும் மீட்டமை
 	Return to Painting Mode	வண்ணம் தீட்டும் முறைக்குத் திரும்பு
 	Return to this step	இந்தப் படிக்குத் திரும்பு
-	Right-click a layer > Create smart material	ஓர் அடுக்கை வலது சொடுக்கு > ஸ்மார்ட் பொருளை உருவாக்கு
+	Right-click a layer > Create smart material	ஓர் அடுக்கை வலது சொடுக்கு > திறன்மிகு பொருளை உருவாக்கு
 	Rotation (degrees)	சுழற்சி (பாகைகள்)
 	Roughness	கரடுமுரடு
 	Roughness from glossiness	பளபளப்பிலிருந்து கரடுமுரடு
@@ -744,8 +744,8 @@
 	Slope Blur	சரிவு மங்கல்
 	Slope scale	சரிவு அளவு விகிதம்
 	Smart masks	திறன்மிகு மறைப்புகள்
-	Smart material saved to {path}	ஸ்மார்ட் பொருள் {path} இல் சேமிக்கப்பட்டது
-	Smart materials	ஸ்மார்ட் பொருள்கள்
+	Smart material saved to {path}	திறன்மிகு பொருள் {path} இல் சேமிக்கப்பட்டது
+	Smart materials	திறன்மிகு பொருள்கள்
 	Smooth	மென்மையான
 	Smudge	தேய்ப்பு
 	Soft light	மென்மையான ஒளி

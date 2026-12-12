@@ -18,6 +18,7 @@
 	 (not checked)	 (சரிபார்க்கப்படவில்லை)
 	 (notes)	 (குறிப்புகள்)
 	 — Edited	 — திருத்தப்பட்டது
+	(missing)	(காணவில்லை)
 	(no spelling suggestions)	(எழுத்தாக்கப் பரிந்துரைகள் இல்லை)
 	(not checked)	(சரிபார்க்கப்படவில்லை)
 	+ Add	+ சேர்
@@ -29,6 +30,8 @@
 	1 picture with title	தலைப்புடன் 1 படம்
 	1 slide per page	ஒரு பக்கத்துக்கு 1 படவில்லை
 	1.5 lines	1.5 வரிகள்
+	100% Stacked Bar	100% அடுக்கப்பட்ட பட்டை
+	100% Stacked Column	100% அடுக்கப்பட்ட நெடுவரிசை
 	2 pictures	2 படங்கள்
 	2 pictures with title	தலைப்புடன் 2 படங்கள்
 	2 slides per page	ஒரு பக்கத்துக்கு 2 படவில்லைகள்
@@ -190,8 +193,10 @@
 	Bounce Left	இடப்புறத் துள்ளல்
 	Bounce Right	வலப்புறத் துள்ளல்
 	Box	பெட்டி
+	Box and Whisker	பெட்டி மற்றும் மீசை
 	Box In	பெட்டி உள்ளே
 	Box Out	பெட்டி வெளியே
+	Brick Scene	செங்கல் காட்சியமைப்பு
 	Briefing	சுருக்க விளக்கம்
 	Brightness {pct}	பிரகாசம் {pct}
 	Bring\nForward	முன்னே\nகொண்டுவா
@@ -199,6 +204,7 @@
 	Browse for Themes…	தோற்றங்களைத் தேடி உலாவு…
 	Browsed at a kiosk (full screen)	கியோஸ்கில் பார்வையிடப்படுவது (முழுத்திரை)
 	Browsed by an individual (window)	தனிநபரால் உலாவப்படுவது (சாளரம்)
+	Bubble	குமிழி
 	Bulleted	புள்ளியிடப்பட்டது
 	Bullets	புள்ளிகள்
 	Bullets and Numbering	புள்ளிகள் மற்றும் எண்ணிடல்
@@ -214,6 +220,7 @@
 	Capitalize names of days	கிழமைகளின் பெயர்களைப் பெரிய எழுத்தில் தொடங்கு
 	Caps	முனைகள்
 	Captions under pictures	படங்களின் கீழ் படவிளக்கங்கள்
+	Cartoon	கேலிச்சித்திரம்
 	Cell Margins	கல ஓரங்கள்
 	Center Tab	மையத் தாவல்
 	Centered shadow	மைய நிழல்
@@ -255,22 +262,37 @@
 	Click	சொடுக்கு
 	Click a colour in the picture to make it transparent	ஒரு நிறத்தை ஒளிபுகும்படி செய்ய, படத்தில் அந்த நிறத்தைச் சொடுக்கவும்
 	Click a symbol to insert it at the insertion point.	செருகும் புள்ளியில் ஒரு சின்னத்தைச் செருக, அதைச் சொடுக்கவும்.
+	Click icon to add chart	விளக்கப்படத்தைச் சேர்க்கப் படவுருவைச் சொடுக்கவும்
+	Click icon to add media	ஊடகத்தைச் சேர்க்கப் படவுருவைச் சொடுக்கவும்
+	Click icon to add picture	படத்தைச் சேர்க்கப் படவுருவைச் சொடுக்கவும்
+	Click icon to add SmartArt graphic	SmartArt வரைகலையைச் சேர்க்கப் படவுருவைச் சொடுக்கவும்
+	Click icon to add table	அட்டவணையைச் சேர்க்கப் படவுருவைச் சொடுக்கவும்
 	Click the preview to zoom.	பெரிதாக்க முன்னோட்டத்தைச் சொடுக்கவும்.
 	Click the slide to take the colour under the pointer	சுட்டியின் கீழுள்ள நிறத்தை எடுக்க, படவில்லையைச் சொடுக்கவும்
 	Click the slide to zoom in. Esc cancels.	பெரிதாக்க, படவில்லையைச் சொடுக்கவும். Esc ரத்துசெய்யும்.
 	Click to add first slide	முதல் படவில்லையைச் சேர்க்கச் சொடுக்கவும்
 	Click to add notes	குறிப்புகளைச் சேர்க்கச் சொடுக்கவும்
+	Click to add subtitle	துணைத்தலைப்பைச் சேர்க்கச் சொடுக்கவும்
 	Click to add text	உரையைச் சேர்க்கச் சொடுக்கவும்
+	Click to add title	தலைப்பைச் சேர்க்கச் சொடுக்கவும்
 	Click to change this one; Shift-click to change all	இதை மட்டும் மாற்றச் சொடுக்கவும்; அனைத்தையும் மாற்ற Shift அழுத்திச் சொடுக்கவும்
 	Clock	கடிகாரம்
 	Clockwise	கடிகாரச் சுழற்சித் திசையில்
 	Close Master View	முதன்மைக் காட்சியை மூடு
 	Close Path	பாதையை மூடு
 	Close\nMaster View	முதன்மைப் பார்வையை\nமூடு
+	Clustered Bar	குழுவாக்கப்பட்ட பட்டை
+	Clustered Column	குழுவாக்கப்பட்ட நெடுவரிசை
 	Collapse the Ribbon	ரிப்பனைச் சுருக்கு
 	Color Pulse	நிறத் துடிப்பு
+	Colorful	வண்ணமயமான
+	Colorful Range - Accent Colors 2 to 3	வண்ணமயமான வீச்சு - அழுத்த நிறங்கள் 2 முதல் 3 வரை
+	Colorful Range - Accent Colors 3 to 4	வண்ணமயமான வீச்சு - அழுத்த நிறங்கள் 3 முதல் 4 வரை
+	Colorful Range - Accent Colors 4 to 5	வண்ணமயமான வீச்சு - அழுத்த நிறங்கள் 4 முதல் 5 வரை
+	Colorful Range - Accent Colors 5 to 6	வண்ணமயமான வீச்சு - அழுத்த நிறங்கள் 5 முதல் 6 வரை
 	Columns…	நெடுவரிசைகள்…
 	Comb	சீப்பு
+	Combo	கலவை
 	Command Palette	கட்டளைத் தட்டு
 	Commit Composition	இயற்றிய உள்ளீட்டை உறுதிசெய்
 	Community Links	சமூக இணைப்புகள்
@@ -286,8 +308,10 @@
 	Compress Pictures	படங்களைச் சுருக்கு
 	Compression options	சுருக்க விருப்பங்கள்
 	Connect Shapes	வடிவங்களை இணை
+	Content	உள்ளடக்கம்
 	Contract	சுருக்கு
 	Contrast {pct}	மாறுபாடு {pct}
+	Convert to Diagram	வரைபடமாக மாற்று
 	Convert to Shapes	வடிவங்களாக மாற்று
 	Convert to SmartArt	SmartArt ஆக மாற்று
 	Convert to Text	உரையாக மாற்று
@@ -300,6 +324,7 @@
 	Correct TWo INitial CApitals	தொடக்க இரு பெரிய எழுத்துகளைச் சரிசெய்
 	Corrections	திருத்தங்கள்
 	Couldn't create a private print preview: {e}	தனிப்பட்ட அச்சு முன்காட்சியை உருவாக்க இயலவில்லை: {e}
+	Couldn't save AutoRecover information: {error}	தானியங்கு மீட்புத் தகவலைச் சேமிக்க முடியவில்லை: {error}
 	Counter Clockwise	கடிகாரச் சுழற்சிக்கு எதிர்த் திசையில்
 	Counterclockwise	கடிகாரச் சுழற்சிக்கு எதிர்த் திசையில்
 	Cover	மூடுதல்
@@ -357,6 +382,8 @@
 	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft ஒரு PDF வழியாக அச்சிடுகிறது: அது பதிவிறக்கப்படும்; பின்னர் உங்கள் உலாவியிலிருந்தோ PDF பார்வையாளரிலிருந்தோ அச்சிடலாம்.
 	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft ஒரு PDF வழியாக அச்சிடுகிறது: அது உங்கள் PDF பார்வையாளரில் திறக்கும்; அங்கே அச்சுப்பொறியைத் தேர்ந்தெடுக்கலாம்.
 	DeckCraft's own format: everything is kept	DeckCraft இன் சொந்த வடிவம்: அனைத்தும் தக்கவைக்கப்படும்
+	Decorative Text	அலங்கார உரை
+	Decorative Text style {n}	அலங்கார உரைப் பாணி {n}
 	Decrease List Level	பட்டியல் மட்டத்தைக் குறை
 	Decrease {label}	{label} ஐக் குறை
 	Default tab stops (in):	இயல்புநிலைத் தாவல் நிறுத்தங்கள் (in):
@@ -385,6 +412,11 @@
 	Diagonal Down Right	வலக்கீழ் மூலைவிட்டம்
 	Diagonal Up Border	மேல்நோக்கிய மூலைவிட்ட எல்லை
 	Diagonal Up Right	வலமேல் மூலைவிட்டம்
+	Diagram	வரைபடம்
+	Diagram Design	வரைபட வடிவமைப்பு
+	Diagram items	வரைபட உருப்படிகள்
+	Diagram Styles	வரைபடப் பாணிகள்
+	Diagram text	வரைபட உரை
 	Diamond In	சாய்சதுரம் உள்ளே
 	Diamond Out	சாய்சதுரம் வெளியே
 	Diamonds From Bottom	சாய்சதுரங்கள் கீழிருந்து
@@ -406,6 +438,7 @@
 	Distribute Rows	வரிசைகளைச் சமமாகப் பகிர்
 	Distribute Vertically	செங்குத்தாகப் பகிர்
 	Distributed	பரவலாகச் சீரமை
+	Divot	குழிவு
 	Do not Autofit	தானாகப் பொருத்த வேண்டாம்
 	Do not check spelling or grammar	எழுத்துக்கூட்டலையோ இலக்கணத்தையோ சரிபார்க்க வேண்டாம்
 	Do you want to save the changes you made to {what}?	{what} இல் நீங்கள் செய்த மாற்றங்களைச் சேமிக்க விரும்புகிறீர்களா?
@@ -417,6 +450,7 @@
 	Double	இரட்டை
 	Double Left	இரட்டை இடப்புறம்
 	Double Right	இரட்டை வலப்புறம்
+	Doughnut	வளையம்
 	Download the file	கோப்பைப் பதிவிறக்கவும்
 	Downward diagonal	கீழ்நோக்கு மூலைவிட்டம்
 	Drape	போர்த்துதல்
@@ -445,6 +479,7 @@
 	Email address:	மின்னஞ்சல் முகவரி:
 	Ember	கனல்
 	Emphasis	அழுத்தம்
+	End	முடிவு
 	End arrow	முடிவு அம்புக்குறி
 	End of slide show	படக்காட்சியின் முடிவு
 	End of slide show, click to exit.	படக்காட்சி முடிந்தது. வெளியேறச் சொடுக்கவும்.
@@ -474,6 +509,7 @@
 	Field Notes	களக் குறிப்புகள்
 	Fill & Line	நிரப்பு & கோடு
 	Fill Color	நிரப்பு நிறம்
+	Filled Radar	நிரப்பிய ரேடார்
 	Find what:	தேட வேண்டியது:
 	Find whole words only	முழுச் சொற்களை மட்டும் தேடு
 	First Column	முதல் நெடுவரிசை
@@ -501,6 +537,7 @@
 	Footer text:	அடிப்பகுதி உரை:
 	Footers	அடிப்பகுதிகள்
 	For rectangles and rounded rectangles	செவ்வகங்களுக்கும் வட்டமூலைச் செவ்வகங்களுக்கும் உரியது
+	Foreground	முன்புறம்
 	Format	வடிவமை
 	Format Background	பின்னணியை வடிவமை
 	Format Background…	பின்னணியை வடிவமை…
@@ -512,6 +549,7 @@
 	Format\nPane	வடிவமைப்புப்\nபலகம்
 	Forward 0.25 seconds	0.25 வினாடி முன்னோக்கி
 	Fracture	உடைதல்
+	Fragment	துண்டம்
 	Frame shape	சட்டக வடிவம்
 	Frame Slides	படவில்லைகளுக்குச் சட்டகமிடு
 	Freeform	கட்டற்றது
@@ -539,10 +577,17 @@
 	Glitter	மினுமினுப்பு
 	Go to	அங்கு செல்
 	Go to Slide	படவில்லைக்குச் செல்
+	Go to slide	படவில்லைக்குச் செல்
 	Go to slide {n}	படவில்லை {n} க்குச் செல்
 	Grab bag	கலவைப் பை
 	Gradient bar	நிறச்சாய்வுப் பட்டை
 	Gradient fill	நிறச்சாய்வு நிரப்பு
+	Gradient Range - Accent 1	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 1
+	Gradient Range - Accent 2	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 2
+	Gradient Range - Accent 3	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 3
+	Gradient Range - Accent 4	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 4
+	Gradient Range - Accent 5	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 5
+	Gradient Range - Accent 6	நிறச்சாய்வு வீச்சு - அழுத்த நிறம் 6
 	Gradient stop {n}	நிறச்சாய்வு நிறுத்தம் {n}
 	Gradient stop {}	நிறச்சாய்வு நிறுத்தம் {}
 	Gradient stops	நிறச்சாய்வு நிறுத்தங்கள்
@@ -555,6 +600,7 @@
 	Group Objects	பொருட்களைக் குழுவாக்குதல்
 	Grow & Turn	வளர்ந்து சுழலுதல்
 	Grow/Shrink	வளர்தல்/சுருங்குதல்
+	Half	பாதி
 	Handout Master	முதன்மைக் கையேடு
 	Handout Placeholders	கையேட்டு ஒதுக்கிடங்கள்
 	Handout\nMaster	முதன்மைக்\nகையேடு
@@ -566,6 +612,7 @@
 	Handouts (9 slides per page)	கையேடுகள் (ஒரு பக்கத்துக்கு 9 படவில்லைகள்)
 	Hanging	தொங்கல்
 	Harbor	துறைமுகம்
+	Has animation or transition	அசைவூட்டம் அல்லது மாற்றம் உள்ளது
 	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): உயர் வரையறைத் திரைகளுக்கு நல்ல தரம்
 	Header &\nFooter	தலைப்பகுதி &\nஅடிப்பகுதி
 	Header and Footer	தலைப்பகுதி மற்றும் அடிப்பகுதி
@@ -622,6 +669,7 @@
 	Ink to\nMath	மையிலிருந்து\nகணிதம்
 	Ink to\nShape	மையிலிருந்து\nவடிவம்
 	Ink to\nText	மையிலிருந்து\nஉரை
+	Inner	உட்புறம்
 	Inner shadow	உள் நிழல்
 	Insert Above	மேலே செருகு
 	Insert Below	கீழே செருகு
@@ -646,16 +694,19 @@
 	Insert\nRight	வலப்புறம்\nசெருகு
 	Inserted {} slides	{} படவில்லைகள் செருகப்பட்டன
 	Insert…	செருகு…
+	Inset	உள்விளிம்பு
 	Inside Borders	உள் எல்லைகள்
 	Inside Horizontal Border	உள் கிடைமட்ட எல்லை
 	Inside Vertical Border	உள் செங்குத்து எல்லை
 	Inspect Presentation	விளக்கக்காட்சியை ஆய்வுசெய்
+	Intense Effect	தீவிர விளைவு
 	Interface language:	இடைமுக மொழி:
 	Interface size	இடைமுக அளவு
 	Join our community on Discord	Discord-இல் எங்கள் சமூகத்தில் இணையுங்கள்
 	Join the ArtCraft community on Discord	Discord-இல் ArtCraft சமூகத்தில் இணையுங்கள்
 	Join type	இணைப்பு வகை
 	JPEG image (current slide)	JPEG படம் (தற்போதைய படவில்லை)
+	JPEG images (all slides)	JPEG படங்கள் (அனைத்துப் படவில்லைகளும்)
 	JPEG Picture (*.jpg)	JPEG படம் (*.jpg)
 	Justify low	இருபுறமும் சீரமை (குறைவு)
 	Keep Mouse Cursor Visible	சுட்டிக் குறியைத் தெரியும்படி வை
@@ -692,6 +743,7 @@
 	Line Spacing	வரி இடைவெளி
 	Line spacing must be a number	வரி இடைவெளி ஓர் எண்ணாக இருக்க வேண்டும்
 	Line Spacing Options…	வரி இடைவெளி விருப்பங்கள்…
+	Line with Markers	குறிப்பான்களுடன் கோடு
 	Link…	இணைப்பு…
 	Lock aspect ratio	தோற்ற விகிதத்தைப் பூட்டு
 	Long Dash	நீள் கீற்று
@@ -704,16 +756,20 @@
 	Loops	வளையங்கள்
 	Loose	தளர்வான
 	Manage Presentation	விளக்கக்காட்சியை நிர்வகி
+	Map	நில வரைபடம்
 	Margins (pt)	ஓரங்கள் (pt)
 	Mark all text in the presentation as:	விளக்கக்காட்சியிலுள்ள எல்லா உரையையும் இம்மொழியாகக் குறி:
 	Mark as decorative	அலங்காரமாகக் குறி
 	Mark selected text as:	தேர்ந்தெடுத்த உரையை இம்மொழியாகக் குறி:
+	Masters	முதன்மைகள்
 	Match case	பெரிய/சிறிய எழுத்துப் பொருத்தம்
 	Match {n} of {total} on slide {slide} (notes).	படவில்லை {slide} இன் குறிப்புகளில், {total} பொருத்தங்களில் {n} ஆவது.
 	Match {n} of {total} on slide {slide}.	படவில்லை {slide} இல், {total} பொருத்தங்களில் {n} ஆவது.
 	Maximize content (else ensure fit)	உள்ளடக்கத்தை அதிகபட்சமாக்கு (இல்லையெனில் பொருந்துவதை உறுதிசெய்)
 	Meadow	புல்வெளி
+	Measurement units	அளவீட்டு அலகுகள்
 	Measurement units:	அளவீட்டு அலகுகள்:
+	Media	ஊடகம்
 	Media control	ஊடகக் கட்டுப்பாடு
 	Media position	ஊடக நிலை
 	Medium (960 px wide)	நடுத்தரம் (960 px அகலம்)
@@ -721,6 +777,8 @@
 	Merge\nCells	கலங்களை\nஒன்றிணை
 	Merge\nShapes	வடிவங்களை\nஒன்றிணை
 	Mirror type	கண்ணாடிப் பிம்ப வகை
+	Missing alternative text	மாற்று உரை இல்லை
+	Missing slide title	படவில்லைத் தலைப்பு இல்லை
 	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OR Apache-2.0 · © 2026 ArtCraft குழுவும் DeckCraft பங்களிப்பாளர்களும்
 	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	மாதப் பெயர்களும் AM/PM உம் ஆங்கிலத்துக்கு மட்டுமே பட்டியலிடப்படுகின்றன. பிற மொழிகளில் எண் வடிவத் தேதியும் 24 மணி நேர முறை நேரமும் பட்டியலிடப்படும்.
 	More Brightness	பிரகாசம் கூடுதல்
@@ -744,6 +802,7 @@
 	Move Section Up	பிரிவை மேலே நகர்த்து
 	Move Slide	படவில்லையை நகர்த்து
 	Multiple	பல
+	Mute	ஒலியடக்கு
 	Narrow	குறுகிய
 	Narrow horizontal	குறுகிய கிடைமட்டம்
 	Narrow vertical	குறுகிய செங்குத்து
@@ -848,6 +907,7 @@
 	Other Sound…	பிற ஒலி…
 	Out	வெளியே
 	Out with Bounce	துள்ளலுடன் வெளியே
+	Outer	வெளிப்புறம்
 	Outer shadow	வெளி நிழல்
 	Outline (*.txt)	புறவரி (*.txt)
 	Outline (.txt)	புறவரி (.txt)
@@ -907,6 +967,7 @@
 	Pictures	படங்கள்
 	Pictures are already at or below that resolution	படங்கள் ஏற்கெனவே அந்தத் தெளிவுத்திறனில் அல்லது அதைவிடக் குறைவாக உள்ளன
 	Pictures in album	ஆல்பத்தில் உள்ள படங்கள்
+	Pie	பை
 	Pitch	முன்மொழிவு
 	Plan\nBuild\nLaunch	திட்டமிடல்\nஉருவாக்கம்\nவெளியீடு
 	Play Across Slides	படவில்லைகள் முழுவதும் இயக்கு
@@ -931,14 +992,17 @@
 	PNG images (current slide)	PNG படங்கள் (தற்போதைய படவில்லை)
 	PNG Picture (*.png)	PNG படம் (*.png)
 	Point Type	புள்ளி வகை
+	Polished	மெருகூட்டப்பட்டது
 	Portrait Orientation	உருவத்தோற்றத் திசையமைவு
 	Position and Size	நிலை & அளவு
 	Position Objects	பொருட்களை நிலைப்படுத்துதல்
 	Post	இடு
 	Poster Frame	முகப்புச் சட்டகம்
+	Powder	தூள்
 	PowerPoint Presentation (*.pptx)	PowerPoint விளக்கக்காட்சி (*.pptx)
 	PowerPoint Presentation (.pptx)	PowerPoint விளக்கக்காட்சி (.pptx)
 	Present	வழங்கு
+	Presentation Views	விளக்கக்காட்சிக் காட்சிகள்
 	Presentations	விளக்கக்காட்சிகள்
 	Presentations and slide shows, rebuilt from scratch in pure Rust.	விளக்கக்காட்சிகளும் படக்காட்சிகளும், தூய Rust-இல் அடியிலிருந்து மீண்டும் உருவாக்கப்பட்டவை.
 	Presentations you open show up here. Use Open to browse for one.	நீங்கள் திறக்கும் விளக்கக்காட்சிகள் இங்கே தோன்றும். ஒன்றைத் தேடி உலாவ, திற என்பதைப் பயன்படுத்தவும்.
@@ -971,6 +1035,7 @@
 	Quick Access Toolbar	விரைவு அணுகல் கருவிப்பட்டி
 	Quick Styles	விரைவுப் பாணிகள்
 	Quick\nStyles	விரைவுப்\nபாணிகள்
+	Radar	ரேடார்
 	Random Bars	சீரற்ற பட்டைகள்
 	Reading the file: {secs:.0} s	கோப்பைப் படிக்கிறது: {secs:.0} s
 	Reading View	வாசிப்புப் பார்வை
@@ -997,6 +1062,7 @@
 	Remove More (looser)	அதிகமாக அகற்று (தளர்வாக)
 	Remove Section	பிரிவை அகற்று
 	Remove Section & Slides	பிரிவையும் படவில்லைகளையும் அகற்று
+	Remove Section && Slides	பிரிவையும் படவில்லைகளையும் நீக்கு
 	Remove Shape	வடிவத்தை அகற்று
 	Remove stop	நிறுத்தத்தை நீக்கு
 	Remove the picture style	படப் பாணியை அகற்று
@@ -1059,6 +1125,7 @@
 	Rotate Right 90°	வலப்புறம் 90° சுழற்று
 	Rotate with shape	வடிவத்துடன் சுழற்று
 	Rotation (°):	சுழற்சி (°):
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	சுழற்சி {rot}°, ஒளிர்வு {brightness}, மாறுபாடு {contrast}
 	Round Dot	வட்டப் புள்ளி
 	Rounded	வட்டமான
 	Run program:	நிரலை இயக்கு:
@@ -1079,6 +1146,7 @@
 	Scale width (%):	அகல அளவு விகிதம் (%):
 	Scale X	X அளவு விகிதம்
 	Scale Y	Y அளவு விகிதம்
+	Scatter	சிதறல்
 	Scheme name	திட்டத்தின் பெயர்
 	Screenshot	திரைப்பிடிப்பு
 	Screenshot (not available yet)	திரைப்பிடிப்பு (இன்னும் கிடைக்கவில்லை)
@@ -1097,6 +1165,7 @@
 	Seek	நிலைக்குத் தாவு
 	Segment Type	பகுதி வகை
 	Select a chart first.	முதலில் ஒரு விளக்கப்படத்தைத் தேர்ந்தெடுக்கவும்.
+	Select a Diagram graphic to edit its text.	உரையைத் திருத்த ஒரு வரைபட வரைகலையைத் தேர்ந்தெடுக்கவும்.
 	Select a picture to rotate it or change brightness and contrast	ஒரு படத்தைச் சுழற்றவோ அதன் பிரகாசத்தையும் மாறுபாட்டையும் மாற்றவோ அதைத் தேர்ந்தெடுக்கவும்
 	Select a shape to format it.	வடிவமைக்க ஒரு வடிவத்தைத் தேர்ந்தெடுக்கவும்.
 	Select a SmartArt graphic to edit its text.	உரையைத் திருத்த ஒரு SmartArt வரைகலையைத் தேர்ந்தெடுக்கவும்.
@@ -1143,6 +1212,7 @@
 	Shred	துண்டாக்கல்
 	Shrink & Turn	சுருங்கிச் சுழலுதல்
 	Shrink text on overflow	உரை நிரம்பி வழிந்தால் சுருக்கு
+	Simple Fill	எளிய நிரப்பு
 	Simple, white	எளிய, வெள்ளை
 	Sine Wave	சைன் அலை
 	Single	ஒற்றை
@@ -1163,17 +1233,24 @@
 	Slide Number	படவில்லை எண்
 	Slide number	படவில்லை எண்
 	Slide Show	படக்காட்சி
+	Slide show	படக்காட்சி
 	Slide Size	படவில்லை அளவு
 	Slide Sorter	படவில்லை வரிசைப்படுத்தி
 	Slide text	படவில்லை உரை
 	Slide timings recorded.	படவில்லை நேரக்கணிப்புகள் பதிவுசெய்யப்பட்டன.
 	Slide title	படவில்லைத் தலைப்பு
 	Slide Zoom	படவில்லைப் பெரிதாக்கம்
+	Slide {number}	படவில்லை {number}
 	Slide {n}	படவில்லை {n}
+	Slide {n} of {N}	படவில்லை {n} / {N}
 	Slide {n} of {total}	படவில்லை {n} / {total}
 	Slide {n}: {issue}	படவில்லை {n}: {issue}
 	Slide {n}: {issue} — {name}	படவில்லை {n}: {issue} — {name}
 	Slide {n}: “{word}”	படவில்லை {n}: “{word}”
+	Slide {slide}   Total {total}	படவில்லை {slide}   மொத்தம் {total}
+	Slide {slide} changed	படவில்லை {slide} மாற்றப்பட்டது
+	Slide {slide} deleted	படவில்லை {slide} நீக்கப்பட்டது
+	Slide {slide} of {count}	படவில்லை {slide} / {count}
 	Slide {}	படவில்லை {}
 	Slide {} changed	படவில்லை {} மாற்றப்பட்டது
 	Slide {} deleted	படவில்லை {} நீக்கப்பட்டது
@@ -1191,6 +1268,7 @@
 	Slides Per\nPage: {}	ஒரு பக்கத்துக்குப்\nபடவில்லைகள்: {}
 	Slides sized for:	இதற்கேற்ற படவில்லை அளவு:
 	Slides:	படவில்லைகள்:
+	Slides: choose a range from 1 to {n}	படவில்லைகள்: 1 முதல் {n} வரை ஒரு வீச்சைத் தேர்ந்தெடுக்கவும்
 	Slide…	படவில்லை…
 	Small (640 px wide)	சிறியது (640 px அகலம்)
 	Small caps	சிறிய பெரிய எழுத்துகள்
@@ -1211,6 +1289,7 @@
 	Snap objects to grid	பொருள்களைக் கட்டத்துடன் பொருத்து
 	Snap objects to other objects	பொருள்களைப் பிற பொருள்களுடன் பொருத்து
 	Soft Edges	மென் விளிம்புகள்
+	Solid	திடம்
 	Solid diamond	திடச் சாய்சதுரம்
 	Solid fill	திட நிரப்பு
 	Solid line	திடக் கோடு
@@ -1237,6 +1316,10 @@
 	Split\nCells	கலங்களைப்\nபிரி
 	Spring	சுருள்வில்
 	Square Dot	சதுரப் புள்ளி
+	Stacked Area	அடுக்கப்பட்ட பரப்பு
+	Stacked Bar	அடுக்கப்பட்ட பட்டை
+	Stacked Column	அடுக்கப்பட்ட நெடுவரிசை
+	Stacked Line	அடுக்கப்பட்ட கோடு
 	Stairs Down	கீழிறங்கும் படிகள்
 	Standard (4:3)	நிலையானது (4:3)
 	Standard Colors	நிலையான நிறங்கள்
@@ -1249,6 +1332,7 @@
 	Start:	தொடக்கம்:
 	Stealth end	கூர் அம்பு முனை
 	Still opening {name}	{name} இன்னும் திறக்கப்படுகிறது
+	Stock	பங்கு
 	Stop Editing Text	உரையைத் திருத்துவதை நிறுத்து
 	Stopped opening {}	{} ஐத் திறப்பது நிறுத்தப்பட்டது
 	Straight Point	நேர் புள்ளி
@@ -1259,7 +1343,10 @@
 	Style {i}	பாணி {i}
 	Style {n}	பாணி {n}
 	Subtle	நுட்பமானவை
+	Subtle Effect	மெல்லிய விளைவு
 	Summary Zoom	சுருக்கப் பெரிதாக்கம்
+	Sunset	சூரியன் மறைவு
+	Surface	மேற்பரப்பு
 	Swedish	ஸ்வீடிஷ்
 	Switch	இடமாற்றம்
 	Swivel	சுழல்தல்
@@ -1321,6 +1408,7 @@
 	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	இந்த விளக்கக்காட்சியில் தனிப்பயன் காட்சிகள் இல்லை (படக்காட்சி ▸ தனிப்பயன் படக்காட்சி).
 	This presentation has unsaved changes. Revert goes back to the saved file.	இந்த விளக்கக்காட்சியில் சேமிக்கப்படாத மாற்றங்கள் உள்ளன. முந்தைய நிலைக்குத் திரும்பு என்பது சேமித்த கோப்புக்குத் திரும்பச் செல்லும்.
 	This slide has no animations	இந்தப் படவில்லையில் அசைவூட்டங்கள் இல்லை
+	This slide has no title placeholder.	இந்தப் படவில்லையில் தலைப்பு ஒதுக்கிடம் இல்லை.
 	Three a page leaves lines for notes	பக்கத்துக்கு மூன்று என்றால், குறிப்புகளுக்கான வரிகளும் இருக்கும்
 	Through Black	கருப்பின் வழியாக
 	Through Black From Left	கருப்பு வழியாக இடமிருந்து
@@ -1378,12 +1466,14 @@
 	Volume	தொகுதி
 	Vortex	நீர்ச்சுழல்
 	Waiting for the audience window…	பார்வையாளர் சாளரத்துக்காகக் காத்திருக்கிறது…
+	Waterfall	நீர்வீழ்ச்சி
 	Wavy	அலையான
 	Web (150 ppi): good for web pages and projectors	இணையம் (150 ppi): இணையப் பக்கங்களுக்கும் புரொஜெக்டர்களுக்கும் ஏற்றது
 	Web Page or File	இணையப் பக்கம் அல்லது கோப்பு
 	Wedge	ஆப்பு
 	Wheel	சக்கரம்
 	White on	வெள்ளை இயக்கத்தில்
+	White Outline	வெள்ளை வெளிக்கோடு
 	Whole presentation	முழு விளக்கக்காட்சி
 	Whoosh	வீச்சொலி
 	Wide	அகலமான
@@ -1406,6 +1496,7 @@
 	Wrap text in shape	வடிவத்துக்குள் உரையை மடக்கு
 	X Rotation	X சுழற்சி
 	Y Rotation	Y சுழற்சி
+	Your name (comments)	உங்கள் பெயர் (கருத்துகள்)
 	Your name (comments):	உங்கள் பெயர் (கருத்துகளுக்கு):
 	Z Rotation	Z சுழற்சி
 	Zig zag	ஜிக்ஜாக்
@@ -1418,16 +1509,22 @@
 	{char}  Bullet	{char}  புள்ளிக்குறி
 	{color} hex	{color} ஹெக்ஸ்
 	{kind} (click to change)	{kind} (மாற்றச் சொடுக்கவும்)
+	{label} color	{label} நிறம்
 	{label} value	{label} மதிப்பு
+	{language} (not checked)	{language} (சரிபார்க்கப்படவில்லை)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} படவில்லை)|{name} ({n} படவில்லைகள்)
 	{name} options	{name} விருப்பங்கள்
+	{name} Slide Master	{name} முதன்மைப் படவில்லை
 @plural	{n} Column|{n} Columns	{n} நெடுவரிசை|{n} நெடுவரிசைகள்
 @plural	{n} contributor|{n} contributors	{n} பங்களிப்பாளர்|{n} பங்களிப்பாளர்கள்
 	{n} slides per page	ஒரு பக்கத்துக்கு {n} படவில்லைகள்
 @plural	{n} Slide|{n} Slides	{n} படவில்லை|{n} படவில்லைகள்
 	{path} — this file can't be found	{path} — இந்தக் கோப்பைக் கண்டறிய முடியவில்லை
+	{radius} pt glow	{radius} pt ஒளிர்வு
+	{radius} pt soft edges	{radius} pt மென் விளிம்புகள்
 	{r} pt glow	{r} pt ஒளிர்வு
 	{r} pt soft edges	{r} pt மென் விளிம்புகள்
+	{title} — Edited	{title} — திருத்தப்பட்டது
 	{} of {}	{} / {}
 	— Edited	— திருத்தப்பட்டது
 	“{from}” isn't used explicitly.	“{from}” வெளிப்படையாகப் பயன்படுத்தப்படவில்லை.
